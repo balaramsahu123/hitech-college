@@ -1,0 +1,227 @@
+/* ===== GLOBAL ===== */
+.about-page {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #2d2d2d;
+}
+
+/* ===== HERO ===== */
+.about-hero {
+  background: linear-gradient(135deg, #4a0e2e, #6b1d3f);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* underline */
+.underline {
+  width: 70px;
+  height: 4px;
+  background: #d4af37;
+  margin: auto;
+}
+
+/* ===== HISTORY ===== */
+.about-history {
+  background: #f5f6f8;
+  padding: 110px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.history-container {
+  max-width: 850px;
+  text-align: center;
+}
+
+.section-tag {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: #d4af37;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.history-title {
+  font-size: 2.8rem;
+  color: #4a0e2e;
+  margin-bottom: 25px;
+}
+
+/* justified text */
+.history-text {
+  font-size: 1.05rem;
+  color: #6b7280;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* ===== DIRECTOR ===== */
+.about-director {
+  background: #f2f4f7;
+  padding: 100px 20px;
+}
+
+.director-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* card */
+.director-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* icon */
+.director-icon {
+  width: 90px;
+  height: 90px;
+  background: #1f4b6e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.director-icon i {
+  color: #fff;
+  font-size: 32px;
+}
+
+.director-card h3 {
+  font-size: 20px;
+  color: #1f4b6e;
+  margin-bottom: 5px;
+}
+
+.director-card p {
+  color: #ff7a00;
+  font-weight: 600;
+}
+
+/* content */
+.director-content {
+  flex: 1;
+}
+
+.director-content h2 {
+  font-size: 32px;
+  color: #1f4b6e;
+  margin: 10px 0 20px;
+}
+
+/* justified text */
+.director-content p {
+  color: #5a6a7a;
+  line-height: 1.9;
+  margin-bottom: 15px;
+  font-size: 16px;
+  text-align: justify;
+}
+
+/* ===== MISSION & VISION ===== */
+.about-mv {
+  display: flex;
+  gap: 30px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.mv-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  border-bottom: 4px solid #d4af37;
+}
+
+.mv-card h2 {
+  color: #4a0e2e;
+  margin-bottom: 15px;
+}
+
+.mv-card ul {
+  padding-left: 20px;
+}
+
+.mv-card li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* justified text */
+.mv-card p {
+  text-align: justify;
+  line-height: 1.8;
+  color: #4a4a4a;
+}
+
+/* ===== TIMELINE ===== */
+.about-milestones {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.timeline-item {
+  background: #fff;
+  padding: 20px;
+  border-left: 4px solid #d4af37;
+}
+
+/* justified text */
+.timeline-item p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .history-title {
+    font-size: 2rem;
+  }
+
+  .director-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* keep justified on mobile too */
+  .history-text,
+  .director-content p,
+  .mv-card p,
+  .timeline-item p {
+    text-align: justify;
+  }
+}
