@@ -79,3 +79,20 @@
     font-size: 20px;
   }
 }
+
+
+
+
+.calendar-download {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.download-btn {
+  padding: 8px 14px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
