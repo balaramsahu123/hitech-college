@@ -1,9 +1,212 @@
-import React from 'react'
+import React from 'react';
+import { FaBookOpen, FaUniversity, FaBriefcase, FaAward } from "react-icons/fa";
 
-function Home() {
+import '../css/Home.css';
+
+const Home = () => {
   return (
-    <div>Home</div>
-  )
-}
+    <div className="home-page">
+      {/* Hero Section */}
+      <section className="hero-section">
+  <div className="hero-overlay"></div>
 
-export default Home
+  <div className="container hero-container">
+    <div className="hero-content">
+      <div className="admissions-badge">
+        <span>🎓 Admissions Open 2026-27</span>
+      </div>
+
+      <h1 className="hero-title">
+        Shaping Futures <br />
+        <span className="highlight">Through Excellence</span> <br />
+        in Education
+      </h1>
+
+      <p className="hero-description">
+        Discover world-class education, cutting-edge research, and a vibrant campus life at
+        ATC Institute of Technology. Join thousands of successful alumni.
+      </p>
+
+      <div className="hero-buttons">
+        <button className="btn btn-primary">
+          Apply Now →
+        </button>
+        <button className="btn btn-secondary">
+          Learn More →
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section className="atc-about">
+      <div className="atc-about-container">
+
+        {/* TOP CARDS */}
+        <div className="atc-about-top-cards">
+          <div className="atc-about-card">
+            <FaBookOpen className="atc-about-icon" />
+            <h3>15+ Courses</h3>
+            <p>UG & PG Programs</p>
+          </div>
+
+          <div className="atc-about-card">
+            <FaUniversity className="atc-about-icon" />
+            <h3>Modern Campus</h3>
+            <p>State-of-the-art Facilities</p>
+          </div>
+
+          <div className="atc-about-card">
+            <FaBriefcase className="atc-about-icon" />
+            <h3>90% Placement</h3>
+            <p>Top Companies Recruit</p>
+          </div>
+
+          <div className="atc-about-card">
+            <FaAward className="atc-about-icon" />
+            <h3>NAAC Accredited</h3>
+            <p>Quality Assured</p>
+          </div>
+        </div>
+
+        {/* MAIN CONTENT */}
+        <div className="atc-about-content">
+
+          {/* LEFT */}
+          <div className="atc-about-left">
+            <span className="atc-about-tag">ABOUT US</span>
+
+            <h2 className="atc-about-title">
+              A Legacy of Academic Excellence
+            </h2>
+
+            <p className="atc-about-text">
+              Established in 1990, ATC Institute of Technology has been a beacon of quality
+              education for over three decades.
+            </p>
+
+            <p className="atc-about-text">
+              With state-of-the-art infrastructure, experienced faculty, and a student-centric
+              approach, we prepare our students for the challenges of tomorrow.
+            </p>
+
+            <button className="atc-about-btn">
+              Read More →
+            </button>
+          </div>
+
+          {/* RIGHT */}
+          <div className="atc-about-right">
+            <div className="atc-about-stat">
+              <h3>5000+</h3>
+              <p>Students Enrolled</p>
+            </div>
+
+            <div className="atc-about-stat">
+              <h3>200+</h3>
+              <p>Faculty Members</p>
+            </div>
+
+            <div className="atc-about-stat">
+              <h3>90%</h3>
+              <p>Placement Rate</p>
+            </div>
+
+            <div className="atc-about-stat">
+              <h3>150+</h3>
+              <p>Recruiting Companies</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section className="atc-notice-section">
+      <div className="atc-notice-container">
+
+        <h2 className="atc-notice-title">
+          Notices & Academic Calendar
+        </h2>
+
+        <div className="atc-notice-grid">
+
+          {/* LEFT - NOTICES */}
+          <div className="atc-notice-card">
+            <h3 className="atc-card-title">
+              <FaBell /> Latest Notices
+            </h3>
+
+            <div className="atc-notice-list">
+
+              <div className="atc-notice-item">
+                <span>Apr 8, 2026</span>
+                <p>End Semester Examination Schedule Released</p>
+              </div>
+
+              <div className="atc-notice-item active">
+                <span>Apr 5, 2026</span>
+                <p>Admission Open for Academic Year 2026-27</p>
+              </div>
+
+              <div className="atc-notice-item">
+                <span>Apr 2, 2026</span>
+                <p>Workshop on AI & Machine Learning — Register Now</p>
+              </div>
+
+              <div className="atc-notice-item">
+                <span>Mar 28, 2026</span>
+                <p>Annual Cultural Fest — Dates Announced</p>
+              </div>
+
+            </div>
+
+            <a href="#" className="atc-link">
+              View All Notices →
+            </a>
+          </div>
+
+          {/* RIGHT - CALENDAR */}
+          <div className="atc-notice-card">
+            <h3 className="atc-card-title">
+              <FaCalendarAlt /> Academic Calendar
+            </h3>
+
+            <div className="atc-calendar-list">
+
+              <div className="atc-calendar-item">
+                <div className="month">April</div>
+                <p>End Semester Examinations</p>
+              </div>
+
+              <div className="atc-calendar-item">
+                <div className="month">May</div>
+                <p>Summer Vacation Begins</p>
+              </div>
+
+              <div className="atc-calendar-item">
+                <div className="month">June</div>
+                <p>New Academic Session Starts</p>
+              </div>
+
+              <div className="atc-calendar-item">
+                <div className="month">July</div>
+                <p>Orientation & Induction Programs</p>
+              </div>
+
+            </div>
+
+            <a href="#" className="atc-link">
+              Full Calendar →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+      
+    </div>
+  );
+};
+
+export default Home;
