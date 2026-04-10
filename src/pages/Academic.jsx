@@ -1,9 +1,22 @@
-import React from 'react'
+import { useState } from "react";
+import AcademicHero from "../components/acadamic_component/AcademicHero";
+import AcademicTabs from "../components/acadamic_component/AcademicTabs";
+import AcademicContent from "../components/acadamic_component/AcademicContent";
 
-function Academic() {
+const Academic = () => {
+  const [activeTab, setActiveTab] = useState(0);
+
   return (
-    <div>Academic</div>
-  )
-}
+    <>
+      {/* Header already created */}
+      
+      <AcademicHero />
+      <AcademicTabs onTabChange={setActiveTab} />
+      <AcademicContent activeTab={activeTab} />
 
-export default Academic
+      {/* Footer already created */}
+    </>
+  );
+};
+
+export default Academic;
