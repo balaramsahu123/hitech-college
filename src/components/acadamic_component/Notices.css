@@ -1,0 +1,47 @@
+.notice-section {
+  padding: 30px 20px;
+}
+
+.notice-section h2 {
+  margin-bottom: 20px;
+  color: #1f4e6d;
+}
+
+.notice-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.tag {
+  background: #ffe5d0;
+  color: #ff7a00;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.notice-content {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.notice-content h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.notice-content p {
+  margin: 0;
+  font-size: 12px;
+  color: #777;
+}
+
+.arrow {
+  font-size: 18px;
+}

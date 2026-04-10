@@ -1,0 +1,29 @@
+.syllabus-section {
+  padding: 30px 20px;
+}
+
+.syllabus-section h2 {
+  color: #1f4e6d;
+  margin-bottom: 20px;
+}
+
+.syllabus-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.syllabus-card h4 {
+  margin: 0;
+}
+
+.syllabus-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #777;
+}
