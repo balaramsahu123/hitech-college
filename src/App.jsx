@@ -5,7 +5,7 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 import AboutUs from './pages/AboutUs';
 import Academic from './pages/Academic';
-// import Approvals from './pages/Approvals';
+import Approvals from './pages/Approvals';
 // import Clubs from './pages/Clubs';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -28,8 +28,8 @@ const App = () => {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutUs />} />
             <Route path="/academic" element={<Academic />} />
-           {/* <Route path="/approvals" element={<Approvals />} />
-            <Route path="/clubs" element={<Clubs />} />
+            <Route path="/approvals" element={<Approvals />} />
+           {/* <Route path="/clubs" element={<Clubs />} />
             <Route path="/faculty" element={<FacultyStaff />} />
             <Route path="/student-life" element={<StudentLife />} />
             <Route path="/examination" element={<Examination />} />
