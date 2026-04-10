@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaBookOpen, FaUniversity, FaBriefcase, FaAward } from "react-icons/fa";
+import { FaBookOpen, FaUniversity, FaBriefcase, FaAward , FaBell, FaCalendarAlt} from "react-icons/fa";
 
 import '../css/Home.css';
 
