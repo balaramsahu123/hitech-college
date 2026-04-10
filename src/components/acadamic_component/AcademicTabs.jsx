@@ -8,21 +8,14 @@ const tabs = [
   "IDP & Reports",
 ];
 
-const AcademicTabs = ({ onTabChange }) => {
-  const [active, setActive] = useState(0);
-
-  const handleClick = (index) => {
-    setActive(index);
-    onTabChange(index);
-  };
-
+const AcademicTabs = ({ activeTab, setActiveTab }) => {
   return (
     <div className="tabs-container">
       {tabs.map((tab, index) => (
         <button
           key={index}
-          className={`tab ${active === index ? "active" : ""}`}
-          onClick={() => handleClick(index)}
+          className={`tab ${activeTab === index ? "active" : ""}`}
+          onClick={() => setActiveTab(index)}
         >
           {tab}
         </button>
