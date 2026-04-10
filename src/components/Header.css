@@ -1,0 +1,290 @@
+/* Header.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: #003366;
+  color: white;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Main Header */
+.main-header {
+  background-color: white;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo-area h1 {
+  color: #003366;
+  margin-bottom: 5px;
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
+}
+
+.tagline {
+  color: #666;
+  font-style: italic;
+  font-size: clamp(0.75rem, 3vw, 0.9rem);
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 1001;
+}
+
+.hamburger span {
+  width: 30px;
+  height: 3px;
+  background-color: #003366;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Navigation */
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+  white-space: nowrap;
+}
+
+.nav-menu li a:hover {
+  color: #003366;
+}
+
+/* News Bar */
+.news-bar {
+  background-color: #ffcc00;
+  padding: 10px 0;
+  font-size: 14px;
+  position: relative;
+  z-index: 999;
+}
+
+.news-bar .container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.news-label {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.news-ticker {
+  flex: 1;
+  overflow: hidden;
+}
+
+marquee {
+  color: #333;
+}
+
+/* Mobile Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 998;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .nav-menu {
+    gap: 12px;
+  }
+  
+  .nav-menu li a {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: white;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+    padding: 80px 20px 20px;
+    transition: right 0.3s ease;
+    z-index: 999;
+    overflow-y: auto;
+  }
+
+  .navbar.active {
+    right: 0;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-menu li {
+    border-bottom: 1px solid #eee;
+  }
+
+  .nav-menu li a {
+    display: block;
+    padding: 12px 0;
+    font-size: 16px;
+    white-space: normal;
+  }
+
+  .contact-info {
+    justify-content: center;
+    font-size: 12px;
+    gap: 15px;
+  }
+
+  .logo-area {
+    text-align: center;
+    flex: 1;
+  }
+
+  .header-wrapper {
+    position: relative;
+  }
+
+  .news-bar .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .news-label {
+    white-space: normal;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .top-bar {
+    padding: 5px 0;
+  }
+
+  .main-header {
+    padding: 15px 0;
+  }
+
+  .logo-area h1 {
+    font-size: 1rem;
+  }
+
+  .tagline {
+    font-size: 0.7rem;
+  }
+
+  .news-bar {
+    font-size: 12px;
+  }
+}
+
+/* Desktop hover effects */
+@media screen and (min-width: 769px) {
+  .nav-menu li a {
+    position: relative;
+  }
+
+  .nav-menu li a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #003366;
+    transition: width 0.3s ease;
+  }
+
+  .nav-menu li a:hover::after {
+    width: 100%;
+  }
+}

@@ -1,0 +1,255 @@
+/* Footer.css */
+.footer {
+  background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
+  color: #ffffff;
+  padding: 50px 0 0;
+  margin-top: 50px;
+}
+
+.container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Footer Grid Layout */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Footer Sections */
+.footer-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* College Title */
+.footer-title {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #ffcc00;
+}
+
+.footer-title span {
+  display: block;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+.footer-description {
+  line-height: 1.6;
+  color: #d0d0d0;
+  font-size: 0.95rem;
+}
+
+/* Section Headings */
+.footer-heading {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+  color: #ffcc00;
+}
+
+.footer-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background-color: #ffcc00;
+  border-radius: 2px;
+}
+
+/* Links Lists */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #d0d0d0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  position: relative;
+}
+
+.footer-links a::before {
+  content: '›';
+  position: absolute;
+  left: -15px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ffcc00;
+  transform: translateX(5px);
+}
+
+.footer-links a:hover::before {
+  opacity: 1;
+  left: -20px;
+}
+
+/* Contact Section */
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.contact-icon {
+  font-size: 1.2rem;
+  min-width: 25px;
+  color: #ffcc00;
+}
+
+.footer-contact a {
+  color: #d0d0d0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: #ffcc00;
+}
+
+/* Copyright Section */
+.footer-bottom {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: #b0b0b0;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .footer-grid {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 40px 0 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .footer-title {
+    font-size: 1.5rem;
+  }
+
+  .footer-title span {
+    font-size: 1rem;
+  }
+
+  .footer-heading {
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    text-align: center;
+  }
+
+  .footer-heading::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-links a:hover {
+    transform: translateX(0);
+  }
+
+  .footer-links a::before {
+    display: none;
+  }
+
+  .footer-contact li {
+    justify-content: center;
+  }
+
+  .footer-description {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .footer {
+    padding: 30px 0 0;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+    padding: 15px 0;
+  }
+
+  .footer-contact li {
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* Hover Effects */
+.footer-section {
+  transition: transform 0.3s ease;
+}
+
+.footer-section:hover {
+  transform: translateY(-5px);
+}
+
+@media screen and (max-width: 768px) {
+  .footer-section:hover {
+    transform: translateY(-2px);
+  }
+}
