@@ -1,9 +1,64 @@
-import React from 'react';
-import { FaBookOpen, FaUniversity, FaBriefcase, FaAward , FaBell, FaCalendarAlt} from "react-icons/fa";
+import React, { useEffect, useState , useRef } from 'react';
+import { FaBookOpen, FaUniversity, FaBriefcase, 
+    FaAward , FaBell, FaCalendarAlt , FaHome, FaBook,
+     FaDumbbell, FaFlask, FaHeart} from "react-icons/fa";
 
 import '../css/Home.css';
 
 const Home = () => {
+
+  const Counter = ({ target, suffix = "" }) => {
+  const [count, setCount] = useState(0);
+  const [isVisible, setIsVisible] = useState(false);
+  const counterRef = useRef(null);
+
+  // 👇 Detect when element is in viewport
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.5 }
+    );
+
+    if (counterRef.current) {
+      observer.observe(counterRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  // 👇 Start counting only when visible
+  useEffect(() => {
+    if (!isVisible) return;
+
+    let start = 0;
+    const duration = 1500;
+    const increment = target / (duration / 20);
+
+    const timer = setInterval(() => {
+      start += increment;
+      if (start >= target) {
+        setCount(target);
+        clearInterval(timer);
+      } else {
+        setCount(Math.floor(start));
+      }
+    }, 20);
+
+    return () => clearInterval(timer);
+  }, [isVisible, target]);
+
+  return (
+    <h3 ref={counterRef}>
+      {count}
+      {suffix}
+    </h3>
+  );
+};
+
   return (
     <div className="home-page">
       {/* Hero Section */}
@@ -201,6 +256,86 @@ const Home = () => {
           </div>
 
         </div>
+      </div>
+    </section>
+
+     <section className="atc-facility">
+      <div className="atc-facility-container">
+
+        <span className="atc-facility-tag">OUR CAMPUS</span>
+        <h2 className="atc-facility-title">World-Class Facilities</h2>
+
+        <div className="atc-facility-grid">
+
+          <div className="atc-facility-card">
+            <FaHome className="atc-facility-icon" />
+            <h3>Hostel</h3>
+            <p>Comfortable residential facilities for students</p>
+          </div>
+
+          <div className="atc-facility-card">
+            <FaBook className="atc-facility-icon" />
+            <h3>Library</h3>
+            <p>Extensive digital and physical resource collection</p>
+          </div>
+
+          <div className="atc-facility-card">
+            <FaDumbbell className="atc-facility-icon" />
+            <h3>Sports</h3>
+            <p>Indoor & outdoor sports complexes</p>
+          </div>
+
+          <div className="atc-facility-card">
+            <FaFlask className="atc-facility-icon" />
+            <h3>Laboratories</h3>
+            <p>Well-equipped modern laboratories</p>
+          </div>
+
+          <div className="atc-facility-card">
+            <FaHeart className="atc-facility-icon" />
+            <h3>Health Center</h3>
+            <p>24/7 medical facilities on campus</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section className="atc-placement">
+      <div className="atc-placement-container">
+
+        <span className="atc-placement-tag">PLACEMENTS</span>
+        <h2 className="atc-placement-title">
+          Our Placement Record Speaks
+        </h2>
+
+        <div className="atc-placement-grid">
+
+          <div className="atc-placement-item">
+            <Counter target={5000} suffix="+" />
+            <p>Students Enrolled</p>
+          </div>
+
+          <div className="atc-placement-item">
+            <Counter target={200} suffix="+" />
+            <p>Faculty Members</p>
+          </div>
+
+          <div className="atc-placement-item">
+            <Counter target={90} suffix="%" />
+            <p>Placement Rate</p>
+          </div>
+
+          <div className="atc-placement-item">
+            <Counter target={150} suffix="+" />
+            <p>Recruiting Companies</p>
+          </div>
+
+        </div>
+
+        <button className="atc-placement-btn">
+          View Placement Details →
+        </button>
+
       </div>
     </section>
 

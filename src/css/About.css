@@ -20,15 +20,14 @@
 .about-hero p {
   font-size: 1.2rem;
   margin-bottom: 20px;
-  text-align: center;
 }
 
-/* underline */
 .underline {
   width: 70px;
   height: 4px;
   background: #d4af37;
   margin: auto;
+  border-radius: 2px;
 }
 
 /* ===== HISTORY ===== */
@@ -50,6 +49,7 @@
   color: #d4af37;
   margin-bottom: 10px;
   display: inline-block;
+  font-weight: 600;
 }
 
 .history-title {
@@ -58,7 +58,6 @@
   margin-bottom: 25px;
 }
 
-/* justified text */
 .history-text {
   font-size: 1.05rem;
   color: #6b7280;
@@ -82,7 +81,6 @@
   flex-wrap: wrap;
 }
 
-/* card */
 .director-card {
   background: #fff;
   padding: 40px 30px;
@@ -92,7 +90,6 @@
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
-/* icon */
 .director-icon {
   width: 90px;
   height: 90px;
@@ -104,7 +101,7 @@
   margin: 0 auto 20px;
 }
 
-.director-icon i {
+.director-icon svg {
   color: #fff;
   font-size: 32px;
 }
@@ -120,7 +117,6 @@
   font-weight: 600;
 }
 
-/* content */
 .director-content {
   flex: 1;
 }
@@ -131,7 +127,6 @@
   margin: 10px 0 20px;
 }
 
-/* justified text */
 .director-content p {
   color: #5a6a7a;
   line-height: 1.9;
@@ -143,63 +138,126 @@
 /* ===== MISSION & VISION ===== */
 .about-mv {
   display: flex;
-  gap: 30px;
-  padding: 80px 20px;
-  flex-wrap: wrap;
   justify-content: center;
+  gap: 40px;
+  padding: 100px 20px;
+  background: #f3f5f7;
+  flex-wrap: wrap;
 }
 
 .mv-card {
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  width: 400px;
-  border-bottom: 4px solid #d4af37;
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 14px;
+  width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.mv-icon {
+  width: 60px;
+  height: 60px;
+  background: #f4e9dd;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.mv-icon svg {
+  color: #ff7a00;
+  font-size: 22px;
 }
 
 .mv-card h2 {
-  color: #4a0e2e;
-  margin-bottom: 15px;
+  color: #1f4b6e;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
 }
 
 .mv-card ul {
-  padding-left: 20px;
+  list-style: none;
+  padding-left: 0;
 }
 
 .mv-card li {
-  margin-bottom: 10px;
-  line-height: 1.6;
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+  color: #5a6a7a;
 }
 
-/* justified text */
+.mv-card li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #ff7a00;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 9px;
+}
+
 .mv-card p {
   text-align: justify;
   line-height: 1.8;
-  color: #4a4a4a;
+  color: #5a6a7a;
 }
 
-/* ===== TIMELINE ===== */
+/* ===== NEW MILESTONES DESIGN ===== */
 .about-milestones {
-  padding: 80px 20px;
+  padding: 100px 20px;
   text-align: center;
+  background: #f5f6f8;
 }
 
-.timeline {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+.milestone-title {
+  font-size: 2.5rem;
+  color: #1f4b6e;
+  margin: 10px 0 50px;
 }
 
-.timeline-item {
-  background: #fff;
-  padding: 20px;
-  border-left: 4px solid #d4af37;
+.milestone-list {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
 
-/* justified text */
-.timeline-item p {
-  text-align: justify;
+.milestone-item {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.year-box {
+  background: linear-gradient(135deg, #ff7a00, #ff9500);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  width: 90px;
+  height: 90px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 10px 20px rgba(255, 122, 0, 0.3);
+}
+
+.milestone-item p {
+  font-size: 16px;
+  color: #1f4b6e;
   line-height: 1.6;
+  text-align: left;
 }
 
 /* ===== RESPONSIVE ===== */
@@ -217,11 +275,17 @@
     text-align: center;
   }
 
-  /* keep justified on mobile too */
-  .history-text,
-  .director-content p,
-  .mv-card p,
-  .timeline-item p {
-    text-align: justify;
+  .about-mv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mv-card {
+    width: 100%;
+  }
+
+  .milestone-item {
+    flex-direction: column;
+    text-align: center;
   }
 }
