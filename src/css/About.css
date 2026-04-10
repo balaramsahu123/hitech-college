@@ -1,0 +1,268 @@
+/* ===== GLOBAL ===== */
+.about-page {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #2d2d2d;
+}
+
+/* ===== HERO ===== */
+.about-hero {
+  background: linear-gradient(135deg, #4a0e2e, #6b1d3f);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.underline {
+  width: 70px;
+  height: 4px;
+  background: #d4af37;
+  margin: auto;
+  border-radius: 2px;
+}
+
+/* ===== HISTORY ===== */
+.about-history {
+  background: #f5f6f8;
+  padding: 110px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.history-container {
+  max-width: 850px;
+  text-align: center;
+}
+
+.section-tag {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: #d4af37;
+  margin-bottom: 10px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.history-title {
+  font-size: 2.8rem;
+  color: #4a0e2e;
+  margin-bottom: 25px;
+}
+
+.history-text {
+  font-size: 1.05rem;
+  color: #6b7280;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* ===== DIRECTOR ===== */
+.about-director {
+  background: #f2f4f7;
+  padding: 100px 20px;
+}
+
+.director-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.director-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.director-icon {
+  width: 90px;
+  height: 90px;
+  background: #1f4b6e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.director-icon i {
+  color: #fff;
+  font-size: 32px;
+}
+
+.director-card h3 {
+  font-size: 20px;
+  color: #1f4b6e;
+  margin-bottom: 5px;
+}
+
+.director-card p {
+  color: #ff7a00;
+  font-weight: 600;
+}
+
+.director-content {
+  flex: 1;
+}
+
+.director-content h2 {
+  font-size: 32px;
+  color: #1f4b6e;
+  margin: 10px 0 20px;
+}
+
+.director-content p {
+  color: #5a6a7a;
+  line-height: 1.9;
+  margin-bottom: 15px;
+  font-size: 16px;
+  text-align: justify;
+}
+
+/* ===== MISSION & VISION ===== */
+.about-mv {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 100px 20px;
+  background: #f3f5f7;
+  flex-wrap: wrap;
+}
+
+.mv-card {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 14px;
+  width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.mv-icon {
+  width: 55px;
+  height: 55px;
+  background: #f4e9dd;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.mv-icon i {
+  color: #ff7a00;
+  font-size: 20px;
+}
+
+.mv-card h2 {
+  color: #1f4b6e;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.mv-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.mv-card li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+  color: #5a6a7a;
+}
+
+/* bullet dot */
+.mv-card li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #ff7a00;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 9px;
+}
+
+.mv-card p {
+  text-align: justify;
+  line-height: 1.8;
+  color: #5a6a7a;
+}
+
+/* ===== TIMELINE ===== */
+.about-milestones {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.timeline-item {
+  background: #fff;
+  padding: 20px;
+  border-left: 4px solid #d4af37;
+  border-radius: 8px;
+}
+
+.timeline-item h4 {
+  color: #4a0e2e;
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  text-align: justify;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .history-title {
+    font-size: 2rem;
+  }
+
+  .director-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-mv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mv-card {
+    width: 100%;
+  }
+}
