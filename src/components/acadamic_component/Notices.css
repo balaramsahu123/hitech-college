@@ -45,3 +45,54 @@
 .arrow {
   font-size: 18px;
 }
+
+
+.notice-section {
+  padding: 20px;
+}
+
+.notice-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.notice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  cursor: pointer;
+}
+
+.tag {
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.notice-content {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.arrow {
+  font-size: 18px;
+}
+
+.notice-body {
+  padding: 15px;
+  border-top: 1px solid #eee;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
