@@ -101,7 +101,7 @@
   margin: 0 auto 20px;
 }
 
-.director-icon i {
+.director-icon svg {
   color: #fff;
   font-size: 32px;
 }
@@ -160,19 +160,19 @@
 }
 
 .mv-icon {
-  width: 55px;
-  height: 55px;
+  width: 60px;
+  height: 60px;
   background: #f4e9dd;
-  border-radius: 12px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 20px;
 }
 
-.mv-icon i {
+.mv-icon svg {
   color: #ff7a00;
-  font-size: 20px;
+  font-size: 22px;
 }
 
 .mv-card h2 {
@@ -194,7 +194,6 @@
   color: #5a6a7a;
 }
 
-/* bullet dot */
 .mv-card li::before {
   content: "";
   width: 6px;
@@ -212,34 +211,53 @@
   color: #5a6a7a;
 }
 
-/* ===== TIMELINE ===== */
+/* ===== NEW MILESTONES DESIGN ===== */
 .about-milestones {
-  padding: 80px 20px;
+  padding: 100px 20px;
   text-align: center;
+  background: #f5f6f8;
 }
 
-.timeline {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+.milestone-title {
+  font-size: 2.5rem;
+  color: #1f4b6e;
+  margin: 10px 0 50px;
 }
 
-.timeline-item {
-  background: #fff;
-  padding: 20px;
-  border-left: 4px solid #d4af37;
-  border-radius: 8px;
+.milestone-list {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
 
-.timeline-item h4 {
-  color: #4a0e2e;
-  margin-bottom: 8px;
+.milestone-item {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
 
-.timeline-item p {
-  text-align: justify;
+.year-box {
+  background: linear-gradient(135deg, #ff7a00, #ff9500);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  width: 90px;
+  height: 90px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 10px 20px rgba(255, 122, 0, 0.3);
+}
+
+.milestone-item p {
+  font-size: 16px;
+  color: #1f4b6e;
   line-height: 1.6;
-  color: #555;
+  text-align: left;
 }
 
 /* ===== RESPONSIVE ===== */
@@ -264,5 +282,10 @@
 
   .mv-card {
     width: 100%;
+  }
+
+  .milestone-item {
+    flex-direction: column;
+    text-align: center;
   }
 }
