@@ -6,7 +6,7 @@ import Home from './pages/Home';
 import AboutUs from './pages/AboutUs';
 import Academic from './pages/Academic';
 import Approvals from './pages/Approvals';
-// import Clubs from './pages/Clubs';
+import ClubCommittee from './pages/ClubCommittee';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
 // import Examination from './pages/Examination';
@@ -29,8 +29,8 @@ const App = () => {
             <Route path="/about" element={<AboutUs />} />
             <Route path="/academic" element={<Academic />} />
             <Route path="/approvals" element={<Approvals />} />
-           {/* <Route path="/clubs" element={<Clubs />} />
-            <Route path="/faculty" element={<FacultyStaff />} />
+            <Route path="/club-committee" element={<ClubCommittee />} />
+            {/* <Route path="/faculty" element={<FacultyStaff />} />
             <Route path="/student-life" element={<StudentLife />} />
             <Route path="/examination" element={<Examination />} />
             <Route path="/disclosure" element={<Disclosure />} />
@@ -38,7 +38,7 @@ const App = () => {
             <Route path="/grievance" element={<Grievance />} />
             <Route path="/placement" element={<Placement />} />
             <Route path="/faqs" element={<FAQs />} />
-            <Route path="/contact" element={<Contact />} /> */}
+            <Route path="/contact" element={<Contact />} />  */}
           </Routes>
         </main>
         <Footer />
