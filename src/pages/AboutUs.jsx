@@ -53,20 +53,23 @@ const About = () => {
             <div className="director-icon">
               <FaUser />
             </div>
-            <h3>Dr. Rajesh Kumar</h3>
+            <h3> Mr. N. Nanda Rao</h3>
             <p>Director</p>
           </div>
 
           {/* RIGHT CONTENT */}
           <div className="director-content">
-            <span className="section-tag">DIRECTOR'S DESK</span>
+            <span className="section-tag">Chairman’s Message</span>
 
             <h2>A Message from Our Director</h2>
 
             <p>
-              "At HiTech Jeypore College, we believe education is not just about acquiring
-              knowledge but about developing the character, skills, and vision to make
-              a meaningful impact on society."
+              It is an honor to welcome you to HIIT, Jeypore, a distinguished institution of technical education in Jeypore. At HIIT, we are committed to shaping future-ready professionals through a blend of academic excellence, innovation, and practical learning.
+We strive to cultivate a culture of discipline, creativity, and integrity, empowering students to excel in their careers and contribute meaningfully to society. Our focus is on holistic development, ensuring that every student emerges as a confident, skilled, and responsible individual.
+I warmly invite you to join us in our pursuit of knowledge, excellence, and success.
+— Best Regards
+Mr. N. Nanda Rao
+Chairman, HIIT Jeypore
             </p>
 
             <p>
@@ -90,10 +93,12 @@ const About = () => {
           <h2>Our Mission</h2>
 
           <ul>
-            <li>To provide quality education for professional excellence</li>
-            <li>To foster research and innovation</li>
-            <li>To nurture ethical values and social responsibility</li>
-            <li>To build industry partnerships for practical learning</li>
+            <p>HIIT, Jeypore is committed to delivering world-class technical and professional 
+              education aligned with industry and global standards, fostering a culture of 
+              innovation, research, and experiential learning. The institute strives to nurture 
+              responsible, skilled, and ethical professionals with leadership qualities, build strong
+               collaborations with industry and academia, and create a dynamic, inclusive, and student-centric
+                environment that encourages creativity, critical thinking, and lifelong learning.</p>
           </ul>
         </div>
 
@@ -106,8 +111,9 @@ const About = () => {
           <h2>Our Vision</h2>
 
           <p>
-            To be a globally recognized institution of academic excellence that produces
-            innovative leaders and drives social transformation.
+            To emerge as a premier institute of excellence in Jeypore, dedicated to shaping future-ready professionals through
+             innovation, knowledge, and strong ethical values, while contributing to global progress and
+              sustainable societal development.
           </p>
         </div>
 
