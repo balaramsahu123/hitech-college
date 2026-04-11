@@ -1,5 +1,5 @@
 import React from "react";
-import "./clubCommittee.css";
+import "../css/clubCommittee.css";
 
 function ClubCommittee() {
   const committees = [
