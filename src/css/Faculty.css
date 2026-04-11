@@ -25,6 +25,7 @@
   height: 4px;
   background: #ff7a00;
   margin: 15px auto;
+  border-radius: 2px;
 }
 
 /* ===== CONTROLS ===== */
@@ -41,17 +42,19 @@
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #ccc;
+  outline: none;
 }
 
 .faculty-controls select {
   padding: 12px;
   border-radius: 10px;
+  border: 1px solid #ccc;
 }
 
-/* ===== GRID ===== */
+/* ===== GRID (FIXED TO 3 PER ROW) ===== */
 .faculty-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, 1fr);  /* ✅ EXACT 3 CARDS */
   gap: 30px;
   padding: 40px;
   background: #f5f6f8;
@@ -60,11 +63,11 @@
 /* ===== CARD ===== */
 .faculty-card {
   background: #fff;
-  padding: 30px;
+  padding: 35px 25px;
   text-align: center;
-  border-radius: 16px;
+  border-radius: 18px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  transition: 0.3s;
+  transition: all 0.3s ease;
 }
 
 .faculty-card:hover {
@@ -73,43 +76,51 @@
 
 /* ===== AVATAR ===== */
 .avatar {
-  width: 80px;
-  height: 80px;
+  width: 90px;
+  height: 90px;
   background: #1f4b6e;
   color: white;
-  font-size: 22px;
-  font-weight: bold;
+  font-size: 24px;
+  font-weight: 700;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 15px;
+  margin: 0 auto 20px;
 }
 
 /* ===== TEXT ===== */
 .faculty-card h3 {
   font-size: 18px;
   color: #1f4b6e;
+  margin-bottom: 5px;
 }
 
 .role {
   color: #ff7a00;
   display: block;
-  margin: 5px 0;
+  margin-bottom: 8px;
   font-weight: 500;
 }
 
 .dept {
   font-size: 14px;
-  color: #555;
+  color: #6b7280;
+  margin-bottom: 4px;
 }
 
 .skill {
   font-size: 13px;
-  color: #777;
+  color: #6b7280;
 }
 
 /* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .faculty-grid {
+    grid-template-columns: repeat(2, 1fr); /* tablet */
+  }
+}
+
 @media (max-width: 768px) {
   .faculty-controls {
     flex-direction: column;
@@ -118,5 +129,9 @@
 
   .faculty-controls input {
     width: 100%;
+  }
+
+  .faculty-grid {
+    grid-template-columns: 1fr; /* mobile */
   }
 }

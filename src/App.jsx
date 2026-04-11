@@ -13,7 +13,7 @@ import Examination from './pages/Examination';
 // import StudentLife from './pages/StudentLife';
 
 // import Clubs from './pages/Clubs';
-import FacultyStaff from './pages/FacultyStaff';
+import Faculty from './pages/Faculty';
 import StudentLife from './pages/StudentLife';
 // import Examination from './pages/Examination';
 // import Disclosure from './pages/Disclosure';
@@ -42,7 +42,7 @@ const App = () => {
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 
             <Route path="/student-life" element={<StudentLife />} />
-            <Route path="/faculty" element={<FacultyStaff />} />
+            <Route path="/Faculty" element={<Faculty />} />
            {/* <Route path="/clubs" element={<Clubs />} />
             
             <Route path="/examination" element={<Examination />} />
