@@ -118,8 +118,8 @@ marquee {
 .hamburger {
  display: none;
   position: absolute;
-  left: 20px;   /* 👈 move to left */
-  right: auto;  /* 👈 remove right alignment */
+  left: 20px;
+  right: auto;
   top: 15px;
   flex-direction: column;
   gap: 5px;
@@ -129,7 +129,7 @@ marquee {
 .hamburger span {
   width: 30px;
   height: 3px;
-  background-color: #003366;
+  background-color: #ffffff;
   transition: all 0.3s ease;
 }
 
@@ -185,9 +185,10 @@ marquee {
   position: relative;
 }
 
+/* Nav link colors - white with matching background */
 .nav-menu li a {
   text-decoration: none;
-  color: #fefefe;
+  color: #ffffff;
   font-weight: 500;
   transition: all 0.3s;
   white-space: nowrap;
@@ -196,23 +197,19 @@ marquee {
 }
 
 .nav-menu li a:hover {
-  color: #003366;
+  color: #ffcc00;
 }
 
-/* ========== DROPDOWN MENU STYLES - FIXED OVERLAP ========== */
-.dropdown {
+/* Dropdown arrow styling - only one arrow */
+.dropdown > a {
   position: relative;
 }
 
 .dropdown > a::after {
-  content: ' ▼';
+  /* content: ' ▼'; */
   font-size: 10px;
   transition: transform 0.3s ease;
   display: inline-block;
-}
-
-.dropdown:hover > a::after {
-  transform: rotate(180deg);
 }
 
 /* Dropdown Menu - Fixed positioning to prevent overlap */
@@ -221,6 +218,7 @@ marquee {
   top: 100%;
   left: 0;
   background: #ffffff;
+  color: #003366;
   min-width: 240px;
   max-width: 280px;
   width: max-content;
@@ -274,7 +272,7 @@ marquee {
 .dropdown-menu li a {
   display: block;
   padding: 10px 20px;
-  color: #333;
+  color: #000000;
   text-decoration: none;
   transition: all 0.3s ease;
   font-size: 14px;
@@ -297,7 +295,7 @@ marquee {
 }
 
 .dropdown-menu .dropdown > a::after {
-  content: ' ►';
+  /* content: ' ►'; */
   float: right;
   font-size: 10px;
   transform: none;
@@ -354,7 +352,7 @@ marquee {
     left: 0;
     width: 0;
     height: 2px;
-    background-color: #003366;
+    background-color: #ffcc00;
     transition: width 0.3s ease;
   }
 
@@ -391,22 +389,25 @@ marquee {
   }
 }
 
+/* ===== MOBILE RESPONSIVE STYLES ===== */
 @media screen and (max-width: 768px) {
-  /* Hide hamburger and show mobile menu */
+  /* Hamburger Menu */
   .hamburger {
     display: flex;
     position: absolute;
     right: 20px;
     top: 15px;
+    left: auto;
   }
 
+  /* Mobile Navigation Panel */
   .navbar {
     position: fixed;
     top: 0;
     right: -100%;
     width: 280px;
     height: 100vh;
-    background-color: white;
+    background-color: #990100;
     box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
     padding: 80px 20px 20px;
     transition: right 0.3s ease;
@@ -418,6 +419,7 @@ marquee {
     right: 0;
   }
 
+  /* Mobile Menu List */
   .nav-menu {
     flex-direction: column;
     gap: 0;
@@ -426,28 +428,48 @@ marquee {
   }
 
   .nav-menu li {
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
     width: 100%;
   }
 
+  /* ALL mobile nav items - WHITE color */
   .nav-menu li a {
     display: block;
     padding: 12px 0;
     font-size: 16px;
     white-space: normal;
+    color: #ffffff !important;
+    cursor: pointer;
   }
   
-  /* Mobile Dropdown Styles - No overlap issues */
+  .nav-menu li a:hover {
+    color: #ffcc00 !important;
+  }
+  
+  /* Mobile Dropdown Styles */
   .dropdown {
     position: static;
   }
   
+  .dropdown > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+  }
+  
   .dropdown > a::after {
-    float: right;
-    margin-right: 10px;
+    content: ' ▼';
+    font-size: 10px;
     transition: transform 0.3s ease;
   }
   
+  .dropdown.active > a::after {
+    transform: rotate(180deg);
+  }
+  
+  /* Dropdown Menu in Mobile */
   .dropdown-menu {
     position: static;
     box-shadow: none;
@@ -456,7 +478,7 @@ marquee {
     visibility: visible;
     transform: none;
     display: none;
-    background-color: #f9f9f9;
+    background-color: rgba(255, 255, 255, 0.1);
     border: none;
     border-radius: 0;
     margin-top: 0;
@@ -474,15 +496,18 @@ marquee {
     border-bottom: none;
   }
   
+  /* Dropdown menu items - WHITE color in mobile */
   .dropdown-menu li a {
     padding: 10px 0 10px 20px;
     font-size: 14px;
     white-space: normal;
+    color: #ffffff !important;
   }
   
   .dropdown-menu li a:hover {
     padding-left: 25px;
-    background-color: #f0f0f0;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffcc00 !important;
   }
   
   /* Fix for any remaining overlap in mobile */
@@ -493,7 +518,73 @@ marquee {
     right: auto;
   }
 
-  /* Adjust header class for mobile */
+  /* Subdropdown Mobile Styles */
+  .subdropdown {
+    position: static;
+  }
+  
+  .subdropdown > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+  }
+  
+  .subdropdown-arrow {
+    transition: transform 0.3s ease;
+    font-size: 10px;
+    margin-left: auto;
+  }
+  
+  .subdropdown.active .subdropdown-arrow {
+    transform: rotate(90deg);
+  }
+  
+  /* Subdropdown Menu in Mobile */
+  .subdropdown-menu {
+    position: static;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.05);
+    box-shadow: none;
+    padding-left: 30px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+    transform: none;
+    border-radius: 0;
+    margin-top: 0;
+    display: block;
+  }
+  
+  .subdropdown-menu.show {
+    max-height: 200px;
+    opacity: 1;
+    visibility: visible;
+    padding: 5px 0 5px 30px;
+  }
+  
+  .subdropdown-menu li {
+    border-bottom: none;
+  }
+  
+  /* Subdropdown menu items - WHITE color in mobile */
+  .subdropdown-menu li a {
+    padding: 10px 0 10px 15px;
+    font-size: 13px;
+    white-space: normal;
+    color: #ffffff !important;
+  }
+  
+  .subdropdown-menu li a:hover {
+    padding-left: 20px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffcc00 !important;
+  }
+
+  /* Header Layout Adjustments for Mobile */
   .header-class-container {
     flex-direction: column;
     text-align: center;
@@ -524,6 +615,7 @@ marquee {
   }
 }
 
+/* Extra Small Mobile Devices */
 @media screen and (max-width: 480px) {
   .contact-info {
     flex-direction: column;
@@ -552,13 +644,21 @@ marquee {
     font-size: 11px;
   }
   
+  /* Extra small mobile nav items - WHITE color */
   .nav-menu li a {
     font-size: 14px;
     padding: 10px 0;
+    color: #ffffff !important;
   }
   
   .dropdown-menu li a {
     font-size: 13px;
+    color: #ffffff !important;
+  }
+  
+  .subdropdown-menu li a {
+    font-size: 12px;
+    color: #ffffff !important;
   }
 }
 
@@ -574,6 +674,7 @@ marquee {
   
   .nav-menu li a {
     font-size: 14px;
+    color: #ffffff;
   }
   
   /* Hide scrollbar on desktop but keep functionality */
@@ -611,15 +712,15 @@ marquee {
   }
 }
 
-/* Sticky navigation effect */
+/* Sticky navigation effect - ensures header remains sticky */
 .main-header.sticky {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* Active link styling (add this when using React Router) */
+/* Active link styling */
 .nav-menu li a.active {
-  color: #003366;
   font-weight: 600;
+  color: #ffcc00;
 }
 
 .nav-menu li a.active::after {
@@ -638,7 +739,7 @@ marquee {
   z-index: 1050;
 }
 
-/* Ensure dropdown appears above all content */
+/* Ensure dropdown appears above all content on desktop */
 @media screen and (min-width: 769px) {
   .main-header {
     overflow: visible;
@@ -653,9 +754,7 @@ marquee {
   }
 }
 
-/* Add these styles to your existing Header.css */
-
-/* Desktop styles */
+/* Desktop dropdown styles */
 @media screen and (min-width: 769px) {
   .dropdown {
     position: relative;
@@ -689,87 +788,6 @@ marquee {
   }
 }
 
-/* Mobile styles */
-@media screen and (max-width: 768px) {
-  .dropdown {
-    position: static;
-  }
-  
-  .dropdown > a {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-  }
-  
-  .dropdown-arrow {
-    transition: transform 0.3s ease;
-  }
-  
-  .dropdown.active .dropdown-arrow {
-    transform: rotate(180deg);
-  }
-  
-  .dropdown-menu {
-    position: static;
-    width: 100%;
-    background-color: #f9f9f9;
-    box-shadow: none;
-    padding-left: 20px;
-    max-height: 0;
-    overflow: hidden;
-    opacity: 0;
-    visibility: hidden;
-    transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
-    transform: none;
-    border-radius: 0;
-  }
-  
-  .dropdown-menu.show {
-    max-height: 500px;
-    opacity: 1;
-    visibility: visible;
-    padding: 10px 0 10px 20px;
-  }
-  
-  .dropdown-menu li {
-    display: block;
-  }
-  
-  .dropdown-menu li a {
-    padding: 10px 0;
-    font-size: 14px;
-  }
-  
-  /* Ensure touch targets are large enough */
-  .dropdown-menu li a {
-    min-height: 44px;
-    display: flex;
-    align-items: center;
-  }
-}
-
-/* Common dropdown styles */
-.dropdown-menu {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.dropdown-menu li a {
-  display: block;
-  padding: 10px 20px;
-  color: #333;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.dropdown-menu li a:hover {
-  background-color: #f0f0f0;
-  color: #003366;
-  padding-left: 25px;
-}
-
 /* Ensure proper z-indexing */
 .main-header {
   z-index: 1000;
@@ -781,27 +799,6 @@ marquee {
 
 .dropdown-menu {
   z-index: 1002;
-}
-
-
-/* ========== SUBDROPDOWN STYLES ========== */
-
-/* Subdropdown container */
-.subdropdown {
-  position: relative;
-}
-
-/* Subdropdown arrow */
-.subdropdown > a {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.subdropdown-arrow {
-  transition: transform 0.3s ease;
-  font-size: 10px;
-  margin-left: auto;
 }
 
 /* Desktop Subdropdown Styles */
@@ -861,6 +858,7 @@ marquee {
     padding: 10px 20px;
     white-space: nowrap;
     font-size: 14px;
+    color: #333;
   }
   
   .subdropdown-menu li a:hover {
@@ -877,72 +875,6 @@ marquee {
   }
 }
 
-/* Mobile Subdropdown Styles */
-@media screen and (max-width: 768px) {
-  .subdropdown {
-    position: static;
-  }
-  
-  .subdropdown > a {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-  }
-  
-  .subdropdown-arrow {
-    transition: transform 0.3s ease;
-  }
-  
-  .subdropdown.active .subdropdown-arrow {
-    transform: rotate(90deg);
-  }
-  
-  .subdropdown-menu {
-    position: static;
-    width: 100%;
-    background-color: #f0f0f0;
-    box-shadow: none;
-    padding-left: 30px;
-    max-height: 0;
-    overflow: hidden;
-    opacity: 0;
-    visibility: hidden;
-    transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
-    transform: none;
-    border-radius: 0;
-    margin-top: 0;
-    display: block;
-  }
-  
-  .subdropdown-menu.show {
-    max-height: 200px;
-    opacity: 1;
-    visibility: visible;
-    padding: 5px 0 5px 30px;
-  }
-  
-  .subdropdown-menu li {
-    border-bottom: none;
-  }
-  
-  .subdropdown-menu li a {
-    padding: 10px 0 10px 15px;
-    font-size: 13px;
-    white-space: normal;
-  }
-  
-  .subdropdown-menu li a:hover {
-    padding-left: 20px;
-    background-color: #e8e8e8;
-  }
-  
-  /* Remove any hover effects on mobile */
-  .subdropdown:hover .subdropdown-menu {
-    transform: none;
-  }
-}
-
 /* Common subdropdown styles */
 .subdropdown-menu {
   list-style: none;
@@ -951,7 +883,6 @@ marquee {
 
 .subdropdown-menu li a {
   display: block;
-  color: #333;
   text-decoration: none;
   transition: all 0.3s ease;
 }
@@ -971,10 +902,7 @@ marquee {
   .subdropdown:hover .subdropdown-arrow {
     transform: translateX(3px);
   }
-}
-
-/* For better visibility on desktop */
-@media screen and (min-width: 769px) {
+  
   .dropdown-menu .subdropdown-menu {
     margin-left: 2px;
   }
