@@ -176,7 +176,7 @@ const Header = () => {
                 </li>
                 
                 <li><a href="/approvals" onClick={closeMenu}>Approvals</a></li>
-                <li><a href="/clubs" onClick={closeMenu}>Club & Committee</a></li>
+                <li><a href="/club-committee" onClick={closeMenu}>Club & Committee</a></li>
                 <li><a href="/faculty" onClick={closeMenu}>Faculty & Staff</a></li>
                 <li><a href="/student-life" onClick={closeMenu}>Student Life</a></li>
                 <li><a href="/examination" onClick={closeMenu}>Examination</a></li>

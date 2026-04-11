@@ -9,6 +9,9 @@ import Approvals from './pages/Approvals';
 import ClubCommittee from './pages/ClubCommittee';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
+// import Clubs from './pages/Clubs';
+import FacultyStaff from './pages/FacultyStaff';
+import StudentLife from './pages/StudentLife';
 // import Examination from './pages/Examination';
 // import Disclosure from './pages/Disclosure';
 // import News from './pages/News';
@@ -23,15 +26,19 @@ const App = () => {
     <Router>
       <div className="app">
         <Header />
-        <main className="main-content">
+        <main className="main-content" style={{minHeight:"20vh"}}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutUs />} />
             <Route path="/academic" element={<Academic />} />
             <Route path="/approvals" element={<Approvals />} />
+
             <Route path="/club-committee" element={<ClubCommittee />} />
             {/* <Route path="/faculty" element={<FacultyStaff />} />
             <Route path="/student-life" element={<StudentLife />} />
+            <Route path="/faculty" element={<FacultyStaff />} />
+           {/* <Route path="/clubs" element={<Clubs />} />
+            
             <Route path="/examination" element={<Examination />} />
             <Route path="/disclosure" element={<Disclosure />} />
             <Route path="/news" element={<News />} />

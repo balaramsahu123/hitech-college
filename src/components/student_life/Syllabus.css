@@ -1,0 +1,142 @@
+.syllabus-section {
+  padding: 30px 20px;
+}
+
+.syllabus-section h2 {
+  color: #1f4e6d;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.syllabus-card {
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* HEADER */
+.syllabus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.syllabus-header h4 {
+  margin: 0;
+}
+
+.syllabus-header p {
+  margin: 0;
+  font-size: 12px;
+  color: #777;
+}
+
+/* ARROW */
+.arrow {
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+/* CONTENT */
+.syllabus-content {
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+
+/* SEMESTER */
+.semester-block {
+  margin-bottom: 15px;
+}
+
+.semester-block h5 {
+  margin-bottom: 8px;
+}
+
+/* SUBJECT PILLS */
+.subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.subject-pill {
+  background: #eef2f5;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #eef2f5;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #1f4e6d;
+  font-weight: 500;
+}
+
+.download-btn:hover {
+  background: #dde3e8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .subjects {
+    gap: 5px;
+  }
+
+  .subject-pill {
+    font-size: 11px;
+  }
+}
+
+
+
+
+
+/* SEMESTER GRID */
+.semester-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* SEM CARD */
+.semester-card {
+  background: #eef2f5;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  color: #1f4e6d;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.semester-card:hover {
+  background: #dde3e8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .semester-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .semester-grid {
+    grid-template-columns: 1fr;
+  }
+}
