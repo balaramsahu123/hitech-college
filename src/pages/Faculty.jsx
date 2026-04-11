@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "../css/FacultyStaff.css";
+import "../css/Faculty.css";
 
 const facultyData = [
   { initials: "DK", name: "Dr. Rajesh Kumar", role: "Professor & HOD", dept: "Computer Science", skill: "AI & Machine Learning" },
