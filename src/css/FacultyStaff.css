@@ -1,0 +1,122 @@
+/* ===== PAGE ===== */
+.faculty-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== HERO ===== */
+.faculty-hero {
+  background: #1f4b6e;
+  color: #fff;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.faculty-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.faculty-hero p {
+  font-size: 16px;
+}
+
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #ff7a00;
+  margin: 15px auto;
+}
+
+/* ===== CONTROLS ===== */
+.faculty-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 20px;
+  background: #f5f6f8;
+}
+
+.faculty-controls input {
+  width: 400px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.faculty-controls select {
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* ===== GRID ===== */
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  background: #f5f6f8;
+}
+
+/* ===== CARD ===== */
+.faculty-card {
+  background: #fff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.faculty-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== AVATAR ===== */
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #1f4b6e;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+/* ===== TEXT ===== */
+.faculty-card h3 {
+  font-size: 18px;
+  color: #1f4b6e;
+}
+
+.role {
+  color: #ff7a00;
+  display: block;
+  margin: 5px 0;
+  font-weight: 500;
+}
+
+.dept {
+  font-size: 14px;
+  color: #555;
+}
+
+.skill {
+  font-size: 13px;
+  color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faculty-controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .faculty-controls input {
+    width: 100%;
+  }
+}
