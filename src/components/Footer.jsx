@@ -1,12 +1,37 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import './Footer.css';
 
 const Footer = () => {
+  const [activeSections, setActiveSections] = useState({});
+  const [isMobile, setIsMobile] = useState(false);
+
+  // Detect mobile screen
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth <= 768);
+    };
+    
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
+
+  // Toggle section on mobile
+  const toggleSection = (section) => {
+    if (isMobile) {
+      setActiveSections(prev => ({
+        ...prev,
+        [section]: !prev[section]
+      }));
+    }
+  };
+
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
-          {/* College Info Section */}
+          {/* College Info Section - Always visible */}
           <div className="footer-section">
             <h3 className="footer-title">
               ATC Institute
@@ -18,9 +43,15 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* Quick Links Section */}
-          <div className="footer-section">
-            <h4 className="footer-heading">Quick Links</h4>
+          {/* Quick Links Section with Dropdown */}
+          <div className={`footer-section ${activeSections.quickLinks ? 'active' : ''}`}>
+            <h4 
+              className="footer-heading" 
+              onClick={() => toggleSection('quickLinks')}
+            >
+              Quick Links
+              <span className="dropdown-icon">▼</span>
+            </h4>
             <ul className="footer-links">
               <li><a href="/about">About Us</a></li>
               <li><a href="/academic">Academic</a></li>
@@ -31,9 +62,15 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Resources Section */}
-          <div className="footer-section">
-            <h4 className="footer-heading">Resources</h4>
+          {/* Resources Section with Dropdown */}
+          <div className={`footer-section ${activeSections.resources ? 'active' : ''}`}>
+            <h4 
+              className="footer-heading" 
+              onClick={() => toggleSection('resources')}
+            >
+              Resources
+              <span className="dropdown-icon">▼</span>
+            </h4>
             <ul className="footer-links">
               <li><a href="/examination">Examination</a></li>
               <li><a href="/news">News & Events</a></li>
@@ -44,9 +81,15 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Section */}
-          <div className="footer-section">
-            <h4 className="footer-heading">Contact Us</h4>
+          {/* Contact Section with Dropdown */}
+          <div className={`footer-section ${activeSections.contact ? 'active' : ''}`}>
+            <h4 
+              className="footer-heading" 
+              onClick={() => toggleSection('contact')}
+            >
+              Contact Us
+              <span className="dropdown-icon">▼</span>
+            </h4>
             <ul className="footer-contact">
               <li>
                 <span className="contact-icon">📍</span>

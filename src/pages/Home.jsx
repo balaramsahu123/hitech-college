@@ -1,7 +1,9 @@
 import React, { useEffect, useState , useRef } from 'react';
 import { FaBookOpen, FaUniversity, FaBriefcase, 
     FaAward , FaBell, FaCalendarAlt , FaHome, FaBook,
-     FaDumbbell, FaFlask, FaHeart} from "react-icons/fa";
+     FaDumbbell, FaFlask, FaHeart ,  FaQuoteLeft,
+  FaGraduationCap,
+  FaArrowRight} from "react-icons/fa";
 
 import '../css/Home.css';
 
@@ -338,6 +340,108 @@ const Home = () => {
 
       </div>
     </section>
+
+    <section className="testimonials">
+        <p className="sub-title">TESTIMONIALS</p>
+        <h2>What Our Students Say</h2>
+
+        <div className="testimonial-container">
+          {[
+            {
+              text: "AIC Institute transformed my career. The faculty support and placement cell helped me land my dream job at a top tech company.",
+              name: "Priya Sharma",
+              course: "B.Tech CSE, 2025",
+              initial: "P"
+            },
+            {
+              text: "The practical approach to learning and industry exposure at ATC gave me the edge I needed to succeed in the corporate world.",
+              name: "Rahul Verma",
+              course: "MBA, 2024",
+              initial: "R"
+            },
+            {
+              text: "The research opportunities and modern labs at AIC are unmatched. I'm now pursuing my PhD at a prestigious university.",
+              name: "Anita Patel",
+              course: "B.Sc Physics, 2025",
+              initial: "A"
+            }
+          ].map((item, index) => (
+            <div key={index} className="testimonial-card">
+              <FaQuoteLeft className="quote-icon" />
+
+              <p>{item.text}</p>
+
+              <div className="user">
+                <div className="avatar">{item.initial}</div>
+                <div>
+                  <h4>{item.name}</h4>
+                  <span>{item.course}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ================= NEWS ================= */}
+      <section className="news">
+        <p className="sub-title">STAY UPDATED</p>
+        <h2>Latest News & Events</h2>
+
+        <div className="news-container">
+          {[
+            {
+              tag: "Achievement",
+              date: "Apr 7, 2026",
+              title: "ATC Students Win National Level Hackathon"
+            },
+            {
+              tag: "Partnership",
+              date: "Apr 4, 2026",
+              title: "MoU Signed with Leading Tech Company for Internships"
+            },
+            {
+              tag: "Event",
+              date: "Apr 1, 2026",
+              title: "International Conference on Sustainable Development"
+            }
+          ].map((item, index) => (
+            <div key={index} className="news-card">
+              <div className="news-top">
+                <FaGraduationCap className="cap-icon" />
+              </div>
+
+              <div className="news-content">
+                <div className="meta">
+                  <span className="tag">{item.tag}</span>
+                  <span className="date">{item.date}</span>
+                </div>
+
+                <h3>{item.title}</h3>
+
+                <button className="read-more">
+                  Read More <FaArrowRight />
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ================= CTA ================= */}
+      <section className="cta">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>
+          Join ATC Institute of Technology and be part of a community that nurtures talent,
+          fosters innovation, and builds leaders.
+        </p>
+
+        <div className="cta-buttons">
+          <button className="apply-btn">Apply Now</button>
+          <button className="contact-btn">Contact Us</button>
+        </div>
+      </section>
+
 
       
     </div>
