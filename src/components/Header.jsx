@@ -104,8 +104,11 @@ const Header = () => {
       <div className="header-class">
         <div className="container header-class-container">
           <div className="logo-area">
-            <h1>ATC Institute of Technology</h1>
+            <img src="/image/mainlogo.png" alt="" />
+           <div>
+             <h1>Hi-tech Institute Of Information Technology</h1>
             <p className="tagline">Excellence in Education</p>
+           </div>
           </div>
           <div className="top-bar">
             <div className="contact-info">
