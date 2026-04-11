@@ -7,6 +7,7 @@ import AboutUs from './pages/AboutUs';
 import Academic from './pages/Academic';
 import Approvals from './pages/Approvals';
 import ClubCommittee from './pages/ClubCommittee';
+import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
 // import Clubs from './pages/Clubs';
@@ -32,6 +33,7 @@ const App = () => {
             <Route path="/about" element={<AboutUs />} />
             <Route path="/academic" element={<Academic />} />
             <Route path="/approvals" element={<Approvals />} />
+            <Route path="/examination" element={<Examination />} />
 
             <Route path="/club-committee" element={<ClubCommittee />} />
             {/* <Route path="/faculty" element={<FacultyStaff />} />
