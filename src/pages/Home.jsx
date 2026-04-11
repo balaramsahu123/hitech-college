@@ -81,7 +81,7 @@ const Home = () => {
 
       <p className="hero-description">
         Discover world-class education, cutting-edge research, and a vibrant campus life at
-        ATC Institute of Technology. Join thousands of successful alumni.
+        Hi-tech Institute Of Information Technology . Join thousands of successful alumni.
       </p>
 
       <div className="hero-buttons">
@@ -137,7 +137,7 @@ const Home = () => {
             </h2>
 
             <p className="atc-about-text">
-              Established in 1990, ATC Institute of Technology has been a beacon of quality
+              Established in 1990, Hi-tech Institute Of Information Technology has been a beacon of quality
               education for over three decades.
             </p>
 
@@ -354,7 +354,7 @@ const Home = () => {
               initial: "P"
             },
             {
-              text: "The practical approach to learning and industry exposure at ATC gave me the edge I needed to succeed in the corporate world.",
+              text: "The practical approach to learning and industry exposure at  Hi-tech Institute gave me the edge I needed to succeed in the corporate world.",
               name: "Rahul Verma",
               course: "MBA, 2024",
               initial: "R"
@@ -393,7 +393,7 @@ const Home = () => {
             {
               tag: "Achievement",
               date: "Apr 7, 2026",
-              title: "ATC Students Win National Level Hackathon"
+              title: "Hi-tech Institute  Students Win National Level Hackathon"
             },
             {
               tag: "Partnership",
@@ -432,7 +432,7 @@ const Home = () => {
       <section className="cta">
         <h2>Ready to Start Your Journey?</h2>
         <p>
-          Join ATC Institute of Technology and be part of a community that nurtures talent,
+          Join Hi-tech Institute Of Information Technology and be part of a community that nurtures talent,
           fosters innovation, and builds leaders.
         </p>
 

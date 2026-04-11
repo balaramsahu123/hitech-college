@@ -116,7 +116,7 @@ const About = () => {
       {/* Milestones */}
 <section className="about-milestones">
   <span className="section-tag">MILESTONES</span>
-  <h2 className="milestone-title">Journey of ATC</h2>
+  <h2 className="milestone-title">Journey of  Hi-tech Institute </h2>
 
   <div className="milestone-list">
 

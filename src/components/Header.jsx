@@ -113,7 +113,7 @@ const Header = () => {
           <div className="top-bar">
             <div className="contact-info">
               <span>📞 +91 1234 567 890</span>
-              <span>✉️ info@atcinstitute.edu</span>
+              <span>✉️ info@hitechinstitute.edu</span>
             </div>
           </div>
         </div>
@@ -152,7 +152,7 @@ const Header = () => {
                     Academic <span className="dropdown-arrow">▼</span>
                   </a>
                   <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
-                    <li><a href="/courses" onClick={closeMenu}>Courses Offered</a></li>
+                    <li><a href="/courses" onClick={closeMenu} style={{color:'black'}}>Courses Offered</a></li>
                     
                     {/* Admission Subdropdown */}
                     <li 
@@ -162,7 +162,7 @@ const Header = () => {
                     >
                       <a 
                         href="/admissions" 
-                        onClick={handleAdmissionClick}
+                        onClick={handleAdmissionClick} style={{color:'black'}}
                       >
                         Admissions <span className="subdropdown-arrow">▶</span>
                       </a>
@@ -172,9 +172,9 @@ const Header = () => {
                       </ul>
                     </li>
                     
-                    <li><a href="/academic-calendar" onClick={closeMenu}>Academic Calendar</a></li>
-                    <li><a href="/syllabus" onClick={closeMenu}>Syllabus</a></li>
-                    <li><a href="/results" onClick={closeMenu}>Results</a></li>
+                    <li><a href="/academic-calendar" onClick={closeMenu} style={{color:'black'}}>Academic Calendar</a></li>
+                    <li><a href="/syllabus" onClick={closeMenu} style={{color:'black'}}>Syllabus</a></li>
+                    <li><a href="/results" onClick={closeMenu} style={{color:'black'}}>Results</a></li>
                   </ul>
                 </li>
                 

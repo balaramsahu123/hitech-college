@@ -34,8 +34,8 @@ const Footer = () => {
           {/* College Info Section - Always visible */}
           <div className="footer-section">
             <h3 className="footer-title">
-              ATC Institute
-              <span>of Technology</span>
+              Hi-tech Institute 
+              <span> Of Information Technology</span>
             </h3>
             <p className="footer-description">
               Committed to providing quality education and fostering innovation since 1990. 
@@ -101,7 +101,7 @@ const Footer = () => {
               </li>
               <li>
                 <span className="contact-icon">✉️</span>
-                <a href="mailto:info@atcinstitute.edu">info@atcinstitute.edu</a>
+                <a href="mailto:info@hitechinstitute.edu">info@hitechinstitute.edu</a>
               </li>
             </ul>
           </div>
@@ -109,7 +109,7 @@ const Footer = () => {
 
         {/* Copyright Section */}
         <div className="footer-bottom">
-          <p>© 2026 ATC Institute of Technology. All rights reserved.</p>
+          <p>© 2026 Hi-tech Institute Of Information Technology . All rights reserved.</p>
         </div>
       </div>
     </footer>
