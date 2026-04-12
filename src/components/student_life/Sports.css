@@ -1,98 +1,86 @@
-.calendar-section {
-  padding: 40px 20px;
-  background: #f5f7fa;
+/* ================= CSS ================= */
+
+.sports-section-new {
+  padding: 60px 8%;
+  background: #f4f6fb;
 }
 
-.calendar-title {
-  font-size: 26px;
-  margin-bottom: 30px;
-  color: #1f4e6d;
+.sports-section-new h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1c2b3a;
+  margin-bottom: 10px;
 }
 
-/* GRID */
-.calendar-grid {
+.sports-desc-new {
+  color: #5e6c7b;
+  max-width: 720px;
+  margin-bottom: 40px;
+}
+
+.sports-grid-new {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
 }
 
-/* CARD */
-.calendar-card {
+.sports-card-new {
+  display: flex;
+  align-items: center;
   background: #ffffff;
   padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-  transition: 0.3s;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
 }
 
-.calendar-card:hover {
-  transform: translateY(-5px);
+.sports-card-new:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.1);
 }
 
-.calendar-card h3 {
-  color: #ff7a00;
-  margin-bottom: 10px;
-}
-
-/* LIST */
-.calendar-card ul {
-  list-style: none;
-  padding: 0;
-}
-
-.calendar-card li {
-  display: flex;
-  align-items: flex-start;
-  margin-bottom: 10px;
-}
-
-.dot {
-  width: 6px;
-  height: 6px;
-  background: #ff7a00;
+.sports-badge {
+  min-width: 50px;
+  height: 50px;
   border-radius: 50%;
-  margin-right: 10px;
-  margin-top: 6px;
-}
-
-.date {
-  color: #777;
-  font-size: 13px;
-}
-
-/* 🔥 RESPONSIVE */
-
-/* Tablet */
-@media (max-width: 992px) {
-  .calendar-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-  .calendar-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .calendar-title {
-    font-size: 20px;
-  }
-}
-
-
-
-
-.calendar-download {
-  text-align: right;
-  margin-bottom: 15px;
-}
-
-.download-btn {
-  padding: 8px 14px;
-  background: #007bff;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: #fff;
-  border-radius: 6px;
-  text-decoration: none;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.sports-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sports-icon {
+  color: #ff7a18;
+  font-size: 18px;
+}
+
+.sports-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c2b3a;
+}
+
+.sports-content p {
   font-size: 14px;
+  color: #6c7a89;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .sports-section-new {
+    padding: 40px 5%;
+  }
+
+  .sports-section-new h2 {
+    font-size: 26px;
+  }
 }

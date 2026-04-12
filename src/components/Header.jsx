@@ -5,6 +5,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isAcademicOpen, setIsAcademicOpen] = useState(false);
   const [isAdmissionOpen, setIsAdmissionOpen] = useState(false);
+  const [isClubCommitteeOpen, setIsClubCommitteeOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
 
   // Detect mobile screen
@@ -21,10 +22,11 @@ const Header = () => {
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
-    // Close academic dropdown when closing main menu
+    // Close all dropdowns when closing main menu
     if (isMenuOpen) {
       setIsAcademicOpen(false);
       setIsAdmissionOpen(false);
+      setIsClubCommitteeOpen(false);
     }
   };
 
@@ -32,20 +34,19 @@ const Header = () => {
     setIsMenuOpen(false);
     setIsAcademicOpen(false);
     setIsAdmissionOpen(false);
+    setIsClubCommitteeOpen(false);
   };
 
   // Handle academic dropdown toggle for both mobile and desktop
   const handleAcademicClick = (e) => {
     if (isMobile) {
-      // On mobile: prevent navigation and toggle dropdown
       e.preventDefault();
       setIsAcademicOpen(!isAcademicOpen);
-      // Close admission dropdown when closing academic
       if (isAcademicOpen) {
         setIsAdmissionOpen(false);
+        setIsClubCommitteeOpen(false);
       }
     }
-    // On desktop: allow normal navigation (no preventDefault)
   };
 
   // Handle admission dropdown toggle for both mobile and desktop
@@ -53,6 +54,21 @@ const Header = () => {
     if (isMobile) {
       e.preventDefault();
       setIsAdmissionOpen(!isAdmissionOpen);
+      if (isAdmissionOpen) {
+        setIsClubCommitteeOpen(false);
+      }
+    }
+  };
+
+  // Handle Club & Committee dropdown toggle for both mobile and desktop
+  const handleClubCommitteeClick = (e) => {
+    if (isMobile) {
+      e.preventDefault();
+      setIsClubCommitteeOpen(!isClubCommitteeOpen);
+      if (isClubCommitteeOpen) {
+        setIsAcademicOpen(false);
+        setIsAdmissionOpen(false);
+      }
     }
   };
 
@@ -60,6 +76,7 @@ const Header = () => {
   const handleAcademicMouseEnter = () => {
     if (!isMobile) {
       setIsAcademicOpen(true);
+      setIsClubCommitteeOpen(false);
     }
   };
 
@@ -70,7 +87,6 @@ const Header = () => {
     }
   };
 
-  // Handle admission mouse events for desktop
   const handleAdmissionMouseEnter = () => {
     if (!isMobile) {
       setIsAdmissionOpen(true);
@@ -80,6 +96,20 @@ const Header = () => {
   const handleAdmissionMouseLeave = () => {
     if (!isMobile) {
       setIsAdmissionOpen(false);
+    }
+  };
+
+  // Handle Club & Committee mouse events for desktop
+  const handleClubCommitteeMouseEnter = () => {
+    if (!isMobile) {
+      setIsClubCommitteeOpen(true);
+      setIsAcademicOpen(false);
+    }
+  };
+
+  const handleClubCommitteeMouseLeave = () => {
+    if (!isMobile) {
+      setIsClubCommitteeOpen(false);
     }
   };
 
@@ -179,15 +209,38 @@ const Header = () => {
                 </li>
                 
                 <li><a href="/approvals" onClick={closeMenu}>Approvals</a></li>
-                <li><a href="/club-committee" onClick={closeMenu}>Club & Committee</a></li>
+                
+                {/* Club & Committee Dropdown */}
+                <li 
+                  className={`dropdown ${isClubCommitteeOpen ? 'active' : ''}`}
+                  onMouseEnter={handleClubCommitteeMouseEnter}
+                  onMouseLeave={handleClubCommitteeMouseLeave}
+                >
+                  <a 
+                    href="/club-committee" 
+                    onClick={handleClubCommitteeClick}
+                  >
+                    Club & Committee <span className="dropdown-arrow">▼</span>
+                  </a>
+                  <ul className={`dropdown-menu ${isClubCommitteeOpen ? 'show' : ''}`}>
+                    <li><a href="/cultural-club" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
+                    <li><a href="/technical-club" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</a></li>
+                    <li><a href="/sports-club" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
+                    <li><a href="/entrepreneurship-cell" onClick={closeMenu} style={{color:'black'}}>Internal Compain Committee</a></li>
+                    <li><a href="/nss" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
+                    <li><a href="/rotaract-club" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>ICC</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Student Grievence Residencial Committee</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Woman Harashment Committee</a></li>
+                  </ul>
+                </li>
+                
                 <li><a href="/faculty" onClick={closeMenu}>Faculty & Staff</a></li>
                 <li><a href="/student-life" onClick={closeMenu}>Student Life</a></li>
                 <li><a href="/examination" onClick={closeMenu}>Examination</a></li>
                 <li><a href="/disclosure" onClick={closeMenu}>Mandatory Disclosure</a></li>
-                <li><a href="/news" onClick={closeMenu}>News</a></li>
                 <li><a href="/grievance" onClick={closeMenu}>Grievance</a></li>
-                <li><a href="/placement" onClick={closeMenu}>Placement</a></li>
-                <li><a href="/faqs" onClick={closeMenu}>FAQs</a></li>
                 <li><a href="/contact" onClick={closeMenu}>Contact Us</a></li>
               </ul>
             </nav>

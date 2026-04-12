@@ -1,0 +1,99 @@
+/* Accessibility.css */
+.accessibility-section {
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.accessibility-section h2 {
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.accessibility-description {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 2rem auto;
+  color: rgba(255,255,255,0.95);
+  line-height: 1.6;
+}
+
+.accessibility-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.access-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.access-card:hover {
+  transform: translateY(-5px);
+}
+
+.access-icon-large {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.access-card h3 {
+  color: #764ba2;
+  margin-bottom: 0.5rem;
+}
+
+.access-card p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.access-tag {
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.accessibility-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background: rgba(255,255,255,0.2);
+  padding: 2rem;
+  border-radius: 15px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item .stat-number {
+  color: white;
+}
+
+.stat-item .stat-label {
+  color: rgba(255,255,255,0.9);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

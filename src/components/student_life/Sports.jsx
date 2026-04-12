@@ -1,73 +1,92 @@
-import "./Sports.css";
+import React from 'react';
+import { FaFootballBall, FaBasketballBall, FaSwimmer, FaRunning, FaTableTennis, FaDumbbell } from 'react-icons/fa';
+import { motion } from 'framer-motion';
+import './Sports.css';
 
-const calendarData = [
+const sportsData = [
   {
-    month: "June",
-    pdf: "/files/june.pdf",
-    events: [
-      { title: "New Session Begins", date: "Jun 15" },
-      { title: "Orientation Program", date: "Jun 15-20" },
-      { title: "Classes Commence", date: "Jun 22" },
-    ],
+    id: '01',
+    title: 'Cricket Ground',
+    desc: 'Full-size cricket ground with practice nets, turf wicket, and pavilion',
+    icon: <FaFootballBall />
   },
   {
-    month: "July",
-    pdf: "/files/july.pdf",
-    events: [
-      { title: "First Internal Assessment", date: "Jul 20-25" },
-      { title: "Industry Visit Week", date: "Jul 14-18" },
-      { title: "Guest Lecture Series", date: "Jul 28-30" },
-    ],
+    id: '02',
+    title: 'Basketball Court',
+    desc: '2 synthetic courts with floodlights for evening play',
+    icon: <FaBasketballBall />
   },
+  {
+    id: '03',
+    title: 'Indoor Badminton',
+    desc: '4 professional badminton courts with wooden flooring',
+    icon: <FaTableTennis />
+  },
+  {
+    id: '04',
+    title: 'Gymnasium',
+    desc: 'Fully equipped gym with cardio, strength training, and personal trainers',
+    icon: <FaDumbbell />
+  },
+  {
+    id: '05',
+    title: 'Swimming Pool',
+    desc: 'Olympic-size swimming pool with qualified lifeguards',
+    icon: <FaSwimmer />
+  },
+  {
+    id: '06',
+    title: 'Athletics Track',
+    desc: '400m synthetic athletics track with field event facilities',
+    icon: <FaRunning />
+  }
 ];
 
-const AcademicCalendar = () => {
+const Sports = () => {
   return (
-    <section className="calendar-section">
-      <h2 className="calendar-title">Academic Calendar 2026-27</h2>
+    <section className="sports-section-new">
+      <motion.h2
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+      >
+        Sports Facilities
+      </motion.h2>
 
-      {/* Full Download */}
-      <div className="calendar-download">
-        <a
-          href="/files/academic-calendar-2026.pdf"
-          download
-          className="download-btn"
-        >
-          Download Full Calendar
-        </a>
-      </div>
+      <motion.p
+        className="sports-desc-new"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.2 }}
+      >
+        ATC Institute believes in holistic development. Our sports complex spans over 10 acres with world-class facilities for indoor and outdoor sports.
+      </motion.p>
 
-      {/* ✅ ONLY ONE LOOP */}
-      <div className="calendar-grid">
-        {calendarData.map((item, index) => (
-          <div key={index} className="calendar-card">
-            <h3>{item.month}</h3>
+      <div className="sports-grid-new">
+        {sportsData.map((item, index) => (
+          <motion.div
+            className="sports-card-new"
+            key={item.id}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ delay: index * 0.1 }}
+            viewport={{ once: true }}
+          >
+            <div className="sports-badge">{item.id}</div>
 
-            <ul>
-              {item.events.map((event, i) => (
-                <li key={i}>
-                  <span className="dot"></span>
-                  <div>
-                    <strong>{event.title}</strong>{" "}
-                    <span className="date">({event.date})</span>
-                  </div>
-                </li>
-              ))}
-            </ul>
-
-            {/* ✅ Per Month Download */}
-            <a
-              href={item.pdf}
-              download
-              className="calendar-download-btn"
-            >
-              ⬇ Download
-            </a>
-          </div>
+            <div className="sports-content">
+              <div className="sports-header">
+                <span className="sports-icon">{item.icon}</span>
+                <h3>{item.title}</h3>
+              </div>
+              <p>{item.desc}</p>
+            </div>
+          </motion.div>
         ))}
       </div>
     </section>
   );
 };
 
-export default AcademicCalendar;
+export default Sports;
+

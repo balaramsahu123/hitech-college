@@ -1,0 +1,98 @@
+
+.hostel-section {
+  padding: 60px 8%;
+  background: #f5f7fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hostel-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e2a38;
+  margin-bottom: 10px;
+}
+
+.hostel-description {
+  color: #5f6b7a;
+  max-width: 700px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.hostel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.hostel-card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.hostel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.card-left {
+  margin-right: 15px;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-content {
+  flex: 1;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e2a38;
+}
+
+.icon {
+  color: #ff7a18;
+  font-size: 18px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #6c7a89;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hostel-section {
+    padding: 40px 5%;
+  }
+
+  .hostel-section h2 {
+    font-size: 28px;
+  }
+}
+

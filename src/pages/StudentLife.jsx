@@ -1,41 +1,66 @@
-import { useState } from "react";
-import AcademicHero from "../components/student_life/AcademicHero";
-import AcademicTabs from "../components/student_life/AcademicTabs";
-import Sports from "../components/student_life/Sports";
-import Notices from "../components/student_life/Notices";
-import Syllabus from "../components/student_life/Syllabus";
-import Reports from "../components/student_life/Reports";
+// StudentLife.jsx
+import React, { useState } from 'react';
+import Sports from '../components/student_life/Sports';
+import Hostel from '../components/student_life/Hostel';
+import Health from '../components/student_life/Health';
+import Accessibility from '../components/student_life/Accessibility';
+import Gallery from '../components/student_life/Gallery';
+import '../css/StudentLife.css';
 
-const Academic = () => {
-  const [activeTab, setActiveTab] = useState(0);
-
-  const renderContent = () => {
-    switch (activeTab) {
-      case 0:
-        return <Sports />;
-      case 1:
-        return <Notices />;
-      case 2:
-        return <Syllabus />;
-      case 3:
-        return <Reports />;
-      default:
-        return null;
-    }
-  };
+const StudentLife = () => {
+  const [activeSection, setActiveSection] = useState('sports');
 
   return (
-    <>
-      {/* 🔷 Hero Section */}
-      <AcademicHero />
+    <div className="student-life-container">
+      <header className="student-life-header">
+        <h1>Student Life</h1>
+        <p className="subtitle">A vibrant campus experience beyond academics</p>
+      </header>
 
-      {/* 🔷 Tabs */}
-      <AcademicTabs activeTab={activeTab} setActiveTab={setActiveTab} />
+      {/* Section Indicators */}
+      <div className="section-indicators">
+        <span 
+          className={`indicator ${activeSection === 'sports' ? 'active' : ''}`}
+          onClick={() => setActiveSection('sports')}
+        >
+          Sports
+        </span>
+        <span 
+          className={`indicator ${activeSection === 'hostel' ? 'active' : ''}`}
+          onClick={() => setActiveSection('hostel')}
+        >
+          Hostel
+        </span>
+        <span 
+          className={`indicator ${activeSection === 'health' ? 'active' : ''}`}
+          onClick={() => setActiveSection('health')}
+        >
+          Health
+        </span>
+        <span 
+          className={`indicator ${activeSection === 'accessibility' ? 'active' : ''}`}
+          onClick={() => setActiveSection('accessibility')}
+        >
+          Accessibility
+        </span>
+        <span 
+          className={`indicator ${activeSection === 'gallery' ? 'active' : ''}`}
+          onClick={() => setActiveSection('gallery')}
+        >
+          Gallery
+        </span>
+      </div>
 
-      {/* 🔷 Dynamic Content */}
-      {renderContent()}
-    </>
+      {/* Render Active Section */}
+      <div className="section-content">
+        {activeSection === 'sports' && <Sports />}
+        {activeSection === 'hostel' && <Hostel />}
+        {activeSection === 'health' && <Health />}
+        {activeSection === 'accessibility' && <Accessibility />}
+        {activeSection === 'gallery' && <Gallery />}
+      </div>
+    </div>
   );
 };
 
-export default Academic;
+export default StudentLife;
