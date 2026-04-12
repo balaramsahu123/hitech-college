@@ -18,10 +18,10 @@ import StudentLife from './pages/StudentLife';
 // import Examination from './pages/Examination';
 // import Disclosure from './pages/Disclosure';
 // import News from './pages/News';
-// import Grievance from './pages/Grievance';
+ import Grievance from './pages/Grievance';
 // import Placement from './pages/Placement';
 // import FAQs from './pages/FAQs';
-// import Contact from './pages/Contact';
+ import Contact from './pages/Contact';
 import './App.css';
 
 const App = () => {
@@ -40,6 +40,10 @@ const App = () => {
 
             <Route path="/club-committee" element={<ClubCommittee />} />
             <Route path="/student-life" element={<StudentLife />} />
+
+            <Route path="/grievance" element={<Grievance />} />
+            <Route path="/contact" element={<Contact />} /> 
+
             
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 
@@ -49,10 +53,8 @@ const App = () => {
             <Route path="/examination" element={<Examination />} />
             <Route path="/disclosure" element={<Disclosure />} />
             <Route path="/news" element={<News />} />
-            <Route path="/grievance" element={<Grievance />} />
             <Route path="/placement" element={<Placement />} />
-            <Route path="/faqs" element={<FAQs />} />
-            <Route path="/contact" element={<Contact />} /> */}
+            <Route path="/faqs" element={<FAQs />} /> */}
           </Routes>
         </main>
         <Footer />

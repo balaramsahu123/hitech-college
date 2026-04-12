@@ -1,109 +1,87 @@
-/* Health.css */
-.health-section {
-  padding: 2rem;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-  border-radius: 20px;
-  animation: fadeIn 0.5s ease-in-out;
+
+/* ================= CSS ================= */
+
+.health-section-new {
+  padding: 60px 8%;
+  background: #f4f6fb;
 }
 
-.health-section h2 {
-  text-align: center;
-  color: #1a2a6c;
-  font-size: 2rem;
-  margin-bottom: 1rem;
+.health-section-new h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1c2b3a;
+  margin-bottom: 10px;
 }
 
-.health-description {
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto 2rem auto;
-  color: #333;
-  line-height: 1.6;
+.health-desc-new {
+  color: #5e6c7b;
+  max-width: 720px;
+  margin-bottom: 40px;
 }
 
-.health-grid {
+.health-grid-new {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
-  margin-bottom: 3rem;
+  gap: 20px;
 }
 
-.health-card {
-  background: white;
-  border-radius: 15px;
-  padding: 1.5rem;
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+.health-card-new {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
 }
 
-.health-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+.health-card-new:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+}
+
+.health-badge {
+  min-width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.health-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .health-icon {
-  font-size: 3rem;
-  margin-bottom: 1rem;
+  color: #ff7a18;
+  font-size: 18px;
 }
 
-.health-card h3 {
-  color: #b21f1f;
-  margin-bottom: 1rem;
+.health-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1c2b3a;
 }
 
-.health-card p {
-  color: #666;
-  line-height: 1.5;
-  margin-bottom: 1rem;
+.health-content p {
+  font-size: 14px;
+  color: #6c7a89;
+  margin-top: 5px;
 }
 
-.health-features {
-  list-style: none;
-  padding: 0;
-  text-align: left;
-}
-
-.health-features li {
-  padding: 0.3rem 0;
-  color: #444;
-  font-size: 0.9rem;
-}
-
-.health-stats {
-  display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
-  gap: 2rem;
-  padding: 2rem;
-  background: white;
-  border-radius: 15px;
-  text-align: center;
-}
-
-.health-stats .stat {
-  text-align: center;
-}
-
-.stat-number {
-  display: block;
-  font-size: 2rem;
-  font-weight: bold;
-  color: #b21f1f;
-}
-
-.stat-label {
-  font-size: 0.9rem;
-  color: #666;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
+@media (max-width: 768px) {
+  .health-section-new {
+    padding: 40px 5%;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+
+  .health-section-new h2 {
+    font-size: 26px;
   }
 }

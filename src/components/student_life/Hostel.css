@@ -1,31 +1,30 @@
-
-.hostel-section {
+.hostel-sec {
   padding: 60px 8%;
   background: #f5f7fb;
   font-family: 'Segoe UI', sans-serif;
 }
 
-.hostel-section h2 {
+.hostel-sec h2 {
   font-size: 36px;
   font-weight: 700;
   color: #1e2a38;
   margin-bottom: 10px;
 }
 
-.hostel-description {
+.hostel-desc {
   color: #5f6b7a;
   max-width: 700px;
   margin-bottom: 40px;
   line-height: 1.6;
 }
 
-.hostel-grid {
+.hostel-grid-new {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 20px;
 }
 
-.hostel-card {
+.hostel-card-new {
   display: flex;
   align-items: center;
   background: #ffffff;
@@ -35,16 +34,16 @@
   transition: all 0.3s ease;
 }
 
-.hostel-card:hover {
+.hostel-card-new:hover {
   transform: translateY(-6px);
   box-shadow: 0 12px 30px rgba(0,0,0,0.1);
 }
 
-.card-left {
+.hostel-left {
   margin-right: 15px;
 }
 
-.badge {
+.hostel-badge {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -57,29 +56,29 @@
   font-size: 14px;
 }
 
-.card-content {
+.hostel-content {
   flex: 1;
 }
 
-.card-header {
+.hostel-header {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-bottom: 5px;
 }
 
-.card-header h3 {
+.hostel-header h3 {
   font-size: 16px;
   font-weight: 600;
   color: #1e2a38;
 }
 
-.icon {
+.hostel-icon {
   color: #ff7a18;
   font-size: 18px;
 }
 
-.card-content p {
+.hostel-content p {
   font-size: 14px;
   color: #6c7a89;
   margin: 0;
@@ -87,12 +86,11 @@
 
 /* Responsive */
 @media (max-width: 768px) {
-  .hostel-section {
+  .hostel-sec {
     padding: 40px 5%;
   }
 
-  .hostel-section h2 {
+  .hostel-sec h2 {
     font-size: 28px;
   }
 }
-

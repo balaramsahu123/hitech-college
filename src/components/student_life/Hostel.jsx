@@ -56,7 +56,7 @@ const features = [
 
 const Hostel = () => {
   return (
-    <section className="hostel-section">
+    <section className="hostel-sec">
       <motion.h2
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -66,7 +66,7 @@ const Hostel = () => {
       </motion.h2>
 
       <motion.p
-        className="hostel-description"
+        className="hostel-desc"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.2 }}
@@ -74,23 +74,23 @@ const Hostel = () => {
         Our hostels provide a comfortable home away from home. Separate hostels for boys and girls with modern amenities and 24/7 security.
       </motion.p>
 
-      <div className="hostel-grid">
+      <div className="hostel-grid-new">
         {features.map((item, index) => (
           <motion.div
-            className="hostel-card"
+            className="hostel-card-new"
             key={item.id}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.1 }}
             viewport={{ once: true }}
           >
-            <div className="card-left">
-              <span className="badge">{item.id}</span>
+            <div className="hostel-left">
+              <span className="hostel-badge">{item.id}</span>
             </div>
 
-            <div className="card-content">
-              <div className="card-header">
-                <span className="icon">{item.icon}</span>
+            <div className="hostel-content">
+              <div className="hostel-header">
+                <span className="hostel-icon">{item.icon}</span>
                 <h3>{item.title}</h3>
               </div>
               <p>{item.desc}</p>

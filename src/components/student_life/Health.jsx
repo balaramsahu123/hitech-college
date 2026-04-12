@@ -1,97 +1,88 @@
-// Health.jsx
 import React from 'react';
+import { FaHospital, FaUserMd, FaAmbulance, FaBrain, FaFirstAid, FaHeartbeat } from 'react-icons/fa';
+import { motion } from 'framer-motion';
 import './Health.css';
+
+const healthData = [
+  {
+    id: '01',
+    title: '24/7 Medical Center',
+    desc: 'Equipped with examination rooms, pharmacy, and emergency beds',
+    icon: <FaHospital />
+  },
+  {
+    id: '02',
+    title: 'Qualified Medical Staff',
+    desc: 'Full-time doctor, 2 nurses, and visiting specialists',
+    icon: <FaUserMd />
+  },
+  {
+    id: '03',
+    title: 'Ambulance Service',
+    desc: 'Dedicated ambulance with tie-ups at nearby multi-specialty hospitals',
+    icon: <FaAmbulance />
+  },
+  {
+    id: '04',
+    title: 'Counseling Center',
+    desc: 'Professional counselors for mental health, stress, and career guidance',
+    icon: <FaBrain />
+  },
+  {
+    id: '05',
+    title: 'First Aid',
+    desc: 'First aid kits and trained responders in all buildings and hostels',
+    icon: <FaFirstAid />
+  },
+  {
+    id: '06',
+    title: 'Annual Health Check-ups',
+    desc: 'Comprehensive health screening for all students and staff annually',
+    icon: <FaHeartbeat />
+  }
+];
 
 const Health = () => {
   return (
-    <section className="health-section">
-      <h2>Health & Wellness</h2>
-      <p className="health-description">
-        Your well-being is our priority. We provide comprehensive healthcare facilities 
-        and wellness programs to keep you healthy and energized throughout your academic journey.
-      </p>
-      
-      <div className="health-grid">
-        <div className="health-card">
-          <div className="health-icon">🏥</div>
-          <h3>24/7 Medical Center</h3>
-          <p>On-campus clinic with qualified doctors and nurses available round the clock for emergencies and regular checkups.</p>
-          <ul className="health-features">
-            <li>✓ Emergency Services</li>
-            <li>✓ Regular Health Checkups</li>
-            <li>✓ Pharmacy Available</li>
-          </ul>
-        </div>
+    <section className="health-section-new">
+      <motion.h2
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+      >
+        Health Facilities
+      </motion.h2>
 
-        <div className="health-card">
-          <div className="health-icon">🧘</div>
-          <h3>Yoga & Meditation</h3>
-          <p>Dedicated wellness center with daily yoga and meditation sessions to reduce stress and improve focus.</p>
-          <ul className="health-features">
-            <li>✓ Morning Yoga Sessions</li>
-            <li>✓ Guided Meditation</li>
-            <li>✓ Breathing Exercises</li>
-          </ul>
-        </div>
+      <motion.p
+        className="health-desc-new"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.2 }}
+      >
+        Student health is our priority. Our on-campus medical center provides comprehensive healthcare services throughout the year.
+      </motion.p>
 
-        <div className="health-card">
-          <div className="health-icon">🥗</div>
-          <h3>Nutrition Counseling</h3>
-          <p>Professional dietitians to help with healthy eating habits and personalized diet plans.</p>
-          <ul className="health-features">
-            <li>✓ Personalized Diet Plans</li>
-            <li>✓ Weekly Consultations</li>
-            <li>✓ Healthy Recipe Workshops</li>
-          </ul>
-        </div>
+      <div className="health-grid-new">
+        {healthData.map((item, index) => (
+          <motion.div
+            className="health-card-new"
+            key={item.id}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ delay: index * 0.1 }}
+            viewport={{ once: true }}
+          >
+            <div className="health-badge">{item.id}</div>
 
-        <div className="health-card">
-          <div className="health-icon">🏋️</div>
-          <h3>Fitness Center</h3>
-          <p>Modern gymnasium with latest equipment and professional trainers.</p>
-          <ul className="health-features">
-            <li>✓ Cardio & Weight Training</li>
-            <li>✓ Personal Trainers</li>
-            <li>✓ Group Fitness Classes</li>
-          </ul>
-        </div>
-
-        <div className="health-card">
-          <div className="health-icon">🧠</div>
-          <h3>Mental Health Support</h3>
-          <p>Counseling services and mental wellness programs for students.</p>
-          <ul className="health-features">
-            <li>✓ Professional Counselors</li>
-            <li>✓ Stress Management</li>
-            <li>✓ Peer Support Groups</li>
-          </ul>
-        </div>
-
-        <div className="health-card">
-          <div className="health-icon">🚑</div>
-          <h3>Ambulance Service</h3>
-          <p>24/7 ambulance service available for emergency situations.</p>
-          <ul className="health-features">
-            <li>✓ Quick Response Time</li>
-            <li>✓ Trained Paramedics</li>
-            <li>✓ Tied with Top Hospitals</li>
-          </ul>
-        </div>
-      </div>
-
-      <div className="health-stats">
-        <div className="stat">
-          <span className="stat-number">24/7</span>
-          <span className="stat-label">Medical Support</span>
-        </div>
-        <div className="stat">
-          <span className="stat-number">10+</span>
-          <span className="stat-label">Qualified Doctors</span>
-        </div>
-        <div className="stat">
-          <span className="stat-number">5000+</span>
-          <span className="stat-label">Students Served</span>
-        </div>
+            <div className="health-content">
+              <div className="health-header">
+                <span className="health-icon">{item.icon}</span>
+                <h3>{item.title}</h3>
+              </div>
+              <p>{item.desc}</p>
+            </div>
+          </motion.div>
+        ))}
       </div>
     </section>
   );

@@ -1,0 +1,114 @@
+.grievance-page {
+  background: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.grievance-hero {
+  background: #eaf3ff;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.grievance-hero h1 {
+  font-size: 40px;
+  color: #1e2a38;
+  margin-bottom: 10px;
+}
+
+.grievance-hero p {
+  color: #5f6b7a;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Form Section */
+.grievance-container {
+  padding: 60px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.grievance-card {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.grievance-card h2 {
+  margin-bottom: 20px;
+  color: #1e2a38;
+}
+
+.grievance-form input,
+.grievance-form select,
+.grievance-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 15px;
+}
+
+.submit-btn {
+  background: #163a59;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background: #eee;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Guidelines */
+.grievance-guidelines {
+  padding: 60px 10%;
+  background: #f9fbff;
+}
+
+.grievance-guidelines h2 {
+  margin-bottom: 15px;
+  color: #1e2a38;
+}
+
+.grievance-guidelines ul {
+  padding-left: 20px;
+  color: #5f6b7a;
+}
+
+.grievance-guidelines li {
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .grievance-hero h1 {
+    font-size: 28px;
+  }
+}
