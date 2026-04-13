@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './Header.css';
+import { Link } from 'react-router-dom';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -166,8 +167,8 @@ const Header = () => {
             {/* Navigation Menu */}
             <nav className={`navbar ${isMenuOpen ? 'active' : ''}`}>
               <ul className="nav-menu">
-                <li><a href="/" onClick={closeMenu}>Home</a></li>
-                <li><a href="/about" onClick={closeMenu}>About Us</a></li>
+                <li><Link to="/" onClick={closeMenu}>Home</Link></li>
+                <li><Link to="/about" onClick={closeMenu}>About Us</Link></li>
                 
                 {/* Academic Dropdown */}
                 <li 
@@ -175,39 +176,39 @@ const Header = () => {
                   onMouseEnter={handleAcademicMouseEnter}
                   onMouseLeave={handleAcademicMouseLeave}
                 >
-                  <a 
-                    href="/academic" 
+                  <Link
+                    to="/academic" 
                     onClick={handleAcademicClick}
                   >
                     Academic <span className="dropdown-arrow"></span>
-                  </a>
+                  </Link>
                    {/* <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
-                    <li><a href="/courses" onClick={closeMenu} style={{color:'black'}}>Courses Offered</a></li>
+                    <li><Link to="/courses" onClick={closeMenu} style={{color:'black'}}>Courses Offered</Link></li>
                     
                     <li 
                       className={`subdropdown ${isAdmissionOpen ? 'active' : ''}`}
                       onMouseEnter={handleAdmissionMouseEnter}
                       onMouseLeave={handleAdmissionMouseLeave}
                     >
-                      <a 
-                        href="/admissions" 
+                      <Link 
+                        to="/admissions" 
                         onClick={handleAdmissionClick} style={{color:'black'}}
                       >
                         Admissions <span className="subdropdown-arrow">▶</span>
-                      </a>
+                      </Link>
                       <ul className={`subdropdown-menu ${isAdmissionOpen ? 'show' : ''}`}>
-                        <li><a href="/btech" onClick={closeMenu}>BTech</a></li>
-                        <li><a href="/diploma" onClick={closeMenu}>Diploma</a></li>
+                        <li><Link to="/btech" onClick={closeMenu}>BTech</Link></li>
+                        <li><Link to="/diploma" onClick={closeMenu}>Diploma</Link></li>
                       </ul>
                     </li>
                     
-                    <li><a href="/academic-calendar" onClick={closeMenu} style={{color:'black'}}>Academic Calendar</a></li>
-                    <li><a href="/syllabus" onClick={closeMenu} style={{color:'black'}}>Syllabus</a></li>
-                    <li><a href="/results" onClick={closeMenu} style={{color:'black'}}>Results</a></li>
+                    <li><Link to="/academic-calendar" onClick={closeMenu} style={{color:'black'}}>Academic Calendar</Link></li>
+                    <li><Link to="/syllabus" onClick={closeMenu} style={{color:'black'}}>Syllabus</Link></li>
+                    <li><Link to="/results" onClick={closeMenu} style={{color:'black'}}>Results</Link></li>
                   </ul>  */}
                 </li>
                 
-                <li><a href="/approvals" onClick={closeMenu}>Approvals</a></li>
+                <li><Link to="/approvals" onClick={closeMenu}>Approvals</Link></li>
                 
                 {/* Club & Committee Dropdown */}
                 <li 
@@ -215,31 +216,31 @@ const Header = () => {
                   onMouseEnter={handleClubCommitteeMouseEnter}
                   onMouseLeave={handleClubCommitteeMouseLeave}
                 >
-                  <a 
-                    href="/club-committee" 
+                  <Link 
+                    to="/club-committee" 
                     onClick={handleClubCommitteeClick}
                   >
                     Club & Committee <span className="dropdown-arrow">▼</span>
-                  </a>
+                  </Link>
                   <ul className={`dropdown-menu ${isClubCommitteeOpen ? 'show' : ''}`}>
-                    <li><a href="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
-                    <li><a href="/GrievenceCommittee" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</a></li>
-                    <li><a href="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
-                    <li><a href="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</a></li>
-                    <li><a href="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
-                    <li><a href="/ScStDevlopmentComm" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
-                    <li><a href="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</a></li>
-                    <li><a href="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
-                    <li><a href="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</a></li>
+                    <li><Link to="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</Link></li>
+                    <li><Link to="/GrievenceCommittee" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</Link></li>
+                    <li><Link to="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</Link></li>
+                    <li><Link to="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</Link></li>
+                    <li><Link to="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</Link></li>
+                    <li><Link to="/ScStDevlopmentComm" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</Link></li>
+                    <li><Link to="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</Link></li>
+                    <li><Link to="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</Link></li>
+                    <li><Link to="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</Link></li>
                   </ul>
                 </li>
                 
-                <li><a href="/faculty" onClick={closeMenu}>Faculty & Staff</a></li>
-                <li><a href="/student-life" onClick={closeMenu}>Student Life</a></li>
-                <li><a href="/examination" onClick={closeMenu}>Examination</a></li>
-                <li><a href="/mandatory-disclosure" onClick={closeMenu}>Mandatory Disclosure</a></li>
-                <li><a href="/grievance" onClick={closeMenu}>Grievance</a></li>
-                <li><a href="/contact" onClick={closeMenu}>Contact Us</a></li>
+                <li><Link to="/faculty" onClick={closeMenu}>Faculty & Staff</Link></li>
+                <li><Link to="/student-life" onClick={closeMenu}>Student Life</Link></li>
+                <li><Link to="/examination" onClick={closeMenu}>Examination</Link></li>
+                <li><Link to="/mandatory-disclosure" onClick={closeMenu}>Mandatory Disclosure</Link></li>
+                <li><Link to="/grievance" onClick={closeMenu}>Grievance</Link></li>
+                <li><Link to="/contact" onClick={closeMenu}>Contact Us</Link></li>
               </ul>
             </nav>
           </div>
