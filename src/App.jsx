@@ -11,6 +11,8 @@ import ClubCommittee from './pages/ClubCommittee';
 import AntiraggingCommitt from './pages/ClubAndCommitt/AntiraggingCommitt';
 import GrievenceCommittee from './pages/ClubAndCommitt/GrievenceCommittee';
 import InstituteIndustryInteractionCell from './pages/ClubAndCommitt/InstituteIndustryInteractionCell';
+import Icc from './pages/ClubAndCommitt/Icc';
+import Iqac from './pages/ClubAndCommitt/Iqac';
 import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -46,6 +48,8 @@ const App = () => {
               <Route path="/antiragging-committee" element={<AntiraggingCommitt />} />
               <Route path="/GrievenceCommittee" element={<GrievenceCommittee />} />
               <Route path="/InstituteIndustryInteractionCell" element={<InstituteIndustryInteractionCell />} />
+              <Route path="/Icc" element={<Icc />} />
+              <Route path="/Iqac" element={<Iqac />} />
             <Route path="/student-life" element={<StudentLife />} />
 
             <Route path="/grievance" element={<Grievance />} />

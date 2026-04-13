@@ -226,13 +226,12 @@ const Header = () => {
                     <li><a href="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
                     <li><a href="/GrievenceCommittee" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</a></li>
                     <li><a href="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
-                    <li><a href="/entrepreneurship-cell" onClick={closeMenu} style={{color:'black'}}>Internal Compain Committee</a></li>
-                    <li><a href="/nss" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
+                    <li><a href="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</a></li>
+                    <li><a href="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
                     <li><a href="/rotaract-club" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>ICC</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Student Grievence Residencial Committee</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Student Grievance Redressal Committee</a></li>
                     <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Woman Harashment Committee</a></li>
+                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Women Harassment Committee</a></li>
                   </ul>
                 </li>
                 
