@@ -21,6 +21,22 @@ const Header = () => {
     return () => window.removeEventListener('resize', checkMobile);
   }, []);
 
+
+  const [hideHeader, setHideHeader] = useState(false);
+
+  useEffect(() => {
+  const handleScroll = () => {
+    if (window.scrollY > 80) {
+      setHideHeader(true);  // collapse
+    } else {
+      setHideHeader(false); // show again
+    }
+  };
+
+  window.addEventListener("scroll", handleScroll);
+
+  return () => window.removeEventListener("scroll", handleScroll);
+}, []);
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
     // Close all dropdowns when closing main menu
@@ -132,7 +148,7 @@ const Header = () => {
       </div>
 
       {/* Header Class - Logo and Contact Info in one row */}
-      <div className="header-class">
+      <div className={`header-class ${hideHeader ? "hide" : ""}`}>
         <div className="container header-class-container">
           <div className="logo-area">
             <img src="/image/mainlogo.png" alt="" />
