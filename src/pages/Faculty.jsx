@@ -98,11 +98,28 @@ const Faculty = () => {
         </select>
       </div>
 
+      {/* ✅ NEW: PRINCIPAL + VICE PRINCIPAL */}
+      <div className="top-faculty">
+        <div className="faculty-card">
+          <div className="avatar">PR</div>
+          <h3>Dr. Principal Name</h3>
+          <span className="role">Principal</span>
+          <p className="dept">Administration</p>
+          <p className="skill">Leadership</p>
+        </div>
+
+        <div className="faculty-card">
+          <div className="avatar">VP</div>
+          <h3>Dr. Vice Principal Name</h3>
+          <span className="role">Vice Principal</span>
+          <p className="dept">Administration</p>
+          <p className="skill">Coordination</p>
+        </div>
+      </div>
+
       <div className="faculty-grid">
         {filtered.map((f) => (
           <div className="faculty-card" key={f.id}>
-            
-            {/* ✅ UPDATED AVATAR */}
             <div className="avatar">
               {f.image ? (
                 <img
