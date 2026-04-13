@@ -19,17 +19,9 @@ const Grievance = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
     console.log(formData);
     alert('Grievance submitted successfully!');
-
-    setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      type: '',
-      message: ''
-    });
+    handleReset();
   };
 
   const handleReset = () => {
@@ -45,16 +37,106 @@ const Grievance = () => {
   return (
     <section className="grievance-page">
 
-      {/* Hero Section */}
+      {/* HERO */}
       <div className="grievance-hero">
-        <h1>Grievance Redressal</h1>
+        <h1>Grievance</h1>
         <p>
-          We value your feedback and concerns. Submit your grievance and our team will
-          address it promptly and fairly.
+          Submit your concerns and issues. We ensure fair and transparent resolution.
         </p>
       </div>
 
-      {/* Form Section */}
+      {/* INFO SECTION (NEW) */}
+      <div className="grievance-info">
+        <h2>Grievance Redressal Committee (GRC)</h2>
+
+        <p>
+          The Grievance Redressal Committee (GRC) is established to provide students
+          with a formal and accessible platform to raise concerns related to academic,
+          administrative, or other matters. The committee ensures that all grievances
+          are handled in a fair, transparent, and time-bound manner.
+        </p>
+
+        <p>
+          The committee includes faculty members, administrative staff, and student
+          representatives to maintain a balanced and supportive approach. All complaints
+          are treated with confidentiality and integrity.
+        </p>
+
+        <h3>Key Functions:</h3>
+        <ul>
+          <li>Receive and address complaints</li>
+          <li>Ensure fair investigation and timely resolution</li>
+          <li>Recommend corrective actions to departments</li>
+        </ul>
+      </div>
+
+      <div className="grievance-table-section">
+        <h2>Grievance Committee Members</h2>
+        <p className="table-subtitle">
+          Details of Grievance Redressal Committee (GRC)
+        </p>
+
+        <div className="table-wrapper">
+          <table className="grievance-table">
+            <thead>
+              <tr>
+                <th>Sl No.</th>
+                <th>Name & Designation</th>
+                <th>Mobile No.</th>
+                <th>Email ID</th>
+                <th>Position</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>
+                  Mr. Alokmaya Panigrahi <br />
+                  <span>Vice Principal, HIIT, Jeypore</span>
+                </td>
+                <td>9437206676</td>
+                <td>alokpanigrahi124@gmail.com</td>
+                <td>Chairman</td>
+              </tr>
+
+              <tr>
+                <td>2</td>
+                <td>
+                  Mr Basanta Nahak <br />
+                  <span>Asst. Prof., HIIT, Jeypore</span>
+                </td>
+                <td>7978656795</td>
+                <td>basanta.nhk07@gmail.com</td>
+                <td>Convener</td>
+              </tr>
+
+              <tr>
+                <td>3</td>
+                <td>
+                  Mrs. Y Madhuri <br />
+                  <span>Asst. Prof., HIIT, Jeypore</span>
+                </td>
+                <td>9348986085</td>
+                <td>y.madhuri07@gmail.com</td>
+                <td>Member</td>
+              </tr>
+
+              <tr>
+                <td>4</td>
+                <td>
+                  Mr Shyama Prasad Patra <br />
+                  <span>Asst. Prof., HIIT, Jeypore</span>
+                </td>
+                <td>7008372379</td>
+                <td>shyama.patra44@gmail.com</td>
+                <td>Member</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      {/* FORM */}
       <div className="grievance-container">
         <div className="grievance-card">
 
@@ -129,7 +211,7 @@ const Grievance = () => {
         </div>
       </div>
 
-      {/* Guidelines Section */}
+      {/* GUIDELINES */}
       <div className="grievance-guidelines">
         <h2>Guidelines & Restrictions</h2>
         <ul>
