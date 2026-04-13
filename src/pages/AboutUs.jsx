@@ -61,7 +61,7 @@ const About = () => {
           <div className="director-content">
             <span className="section-tag">Chairman’s Message</span>
 
-            <h2>A Message from Our Director</h2>
+            {/* <h2>A Message from Our Director</h2> */}
 
             <p>
               It is an honor to welcome you to HIIT, Jeypore, a distinguished institution of technical education in Jeypore. At HIIT, we are committed to shaping future-ready professionals through a blend of academic excellence, innovation, and practical learning.
@@ -128,7 +128,7 @@ Chairman, HIIT Jeypore
 
     <div className="milestone-item">
       <div className="year-box">1990</div>
-      <p>ATC Institute of Technology founded with 3 engineering departments</p>
+      <p>Hi-tech Institute Of Information Technology founded with 3 engineering departments</p>
     </div>
 
     <div className="milestone-item">

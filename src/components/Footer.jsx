@@ -93,11 +93,11 @@ const Footer = () => {
             <ul className="footer-contact">
               <li>
                 <span className="contact-icon">📍</span>
-                <span>123 Education Avenue, Knowledge City, State - 400001</span>
+                <span>Hitech Nagar , Umeri jeypore , Koraput , 764001</span>
               </li>
               <li>
                 <span className="contact-icon">📱</span>
-                <span>+91 1234 567 890</span>
+                <span>9861039572 , 9438236857</span>
               </li>
               <li>
                 <span className="contact-icon">✉️</span>

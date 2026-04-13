@@ -142,7 +142,7 @@ const Header = () => {
           </div>
           <div className="top-bar">
             <div className="contact-info">
-              <span>📞 +91 1234 567 890</span>
+              <span>📞 9861039572</span>
               <span>✉️ info@hitechinstitute.edu</span>
             </div>
           </div>
@@ -179,12 +179,11 @@ const Header = () => {
                     href="/academic" 
                     onClick={handleAcademicClick}
                   >
-                    Academic <span className="dropdown-arrow">▼</span>
+                    Academic <span className="dropdown-arrow"></span>
                   </a>
-                  <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
+                   {/* <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
                     <li><a href="/courses" onClick={closeMenu} style={{color:'black'}}>Courses Offered</a></li>
                     
-                    {/* Admission Subdropdown */}
                     <li 
                       className={`subdropdown ${isAdmissionOpen ? 'active' : ''}`}
                       onMouseEnter={handleAdmissionMouseEnter}
@@ -205,7 +204,7 @@ const Header = () => {
                     <li><a href="/academic-calendar" onClick={closeMenu} style={{color:'black'}}>Academic Calendar</a></li>
                     <li><a href="/syllabus" onClick={closeMenu} style={{color:'black'}}>Syllabus</a></li>
                     <li><a href="/results" onClick={closeMenu} style={{color:'black'}}>Results</a></li>
-                  </ul>
+                  </ul>  */}
                 </li>
                 
                 <li><a href="/approvals" onClick={closeMenu}>Approvals</a></li>
@@ -226,13 +225,12 @@ const Header = () => {
                     <li><a href="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
                     <li><a href="/GrievenceCommittee" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</a></li>
                     <li><a href="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
-                    <li><a href="/entrepreneurship-cell" onClick={closeMenu} style={{color:'black'}}>Internal Compain Committee</a></li>
-                    <li><a href="/nss" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
-                    <li><a href="/rotaract-club" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>ICC</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Student Grievence Residencial Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Woman Harashment Committee</a></li>
+                    <li><a href="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</a></li>
+                    <li><a href="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
+                    <li><a href="/ScStDevlopmentComm" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
+                    <li><a href="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</a></li>
+                    <li><a href="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
+                    <li><a href="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</a></li>
                   </ul>
                 </li>
                 
