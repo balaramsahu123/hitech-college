@@ -112,3 +112,89 @@
     font-size: 28px;
   }
 }
+/* INFO SECTION (matches your design) */
+.grievance-info {
+  padding: 60px 10%;
+  background: #ffffff;
+}
+
+.grievance-info-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.grievance-info h2 {
+  font-size: 26px;
+  color: #1e2a38;
+  margin-bottom: 15px;
+}
+
+.grievance-info p {
+  color: #5f6b7a;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.grievance-info h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #1e2a38;
+}
+
+.grievance-info ul {
+  padding-left: 20px;
+  color: #5f6b7a;
+}
+
+.grievance-info li {
+  margin-bottom: 10px;
+}
+
+/* TABLE SECTION */
+.grievance-table-section {
+  padding: 60px 10%;
+  background: #ffffff;
+}
+
+.grievance-table-section h2 {
+  color: #1e2a38;
+  margin-bottom: 5px;
+}
+
+.table-subtitle {
+  color: #5f6b7a;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.grievance-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.grievance-table th,
+.grievance-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.grievance-table th {
+  background: #eaf3ff;
+  color: #1e2a38;
+}
+
+.grievance-table td span {
+  font-size: 13px;
+  color: #5f6b7a;
+}
+
+/* HOVER */
+.grievance-table tr:hover {
+  background: #f9fbff;
+}
