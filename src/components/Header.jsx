@@ -228,10 +228,10 @@ const Header = () => {
                     <li><a href="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
                     <li><a href="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</a></li>
                     <li><a href="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</a></li>
-                    <li><a href="/rotaract-club" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Student Grievance Redressal Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
-                    <li><a href="/literary-club" onClick={closeMenu} style={{color:'black'}}>Women Harassment Committee</a></li>
+                    <li><a href="/ScStDevlopmentComm" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</a></li>
+                    <li><a href="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</a></li>
+                    <li><a href="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</a></li>
+                    <li><a href="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</a></li>
                   </ul>
                 </li>
                 

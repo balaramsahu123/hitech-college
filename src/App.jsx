@@ -13,6 +13,10 @@ import GrievenceCommittee from './pages/ClubAndCommitt/GrievenceCommittee';
 import InstituteIndustryInteractionCell from './pages/ClubAndCommitt/InstituteIndustryInteractionCell';
 import Icc from './pages/ClubAndCommitt/Icc';
 import Iqac from './pages/ClubAndCommitt/Iqac';
+import ScStDevlopmentComm from './pages/ClubAndCommitt/ScStDevlopmentComm';
+import StudentsGrievanceRedressalCommittee from './pages/ClubAndCommitt/StudentsGrievanceRedressalCommittee';
+import AcademicCommittee from './pages/ClubAndCommitt/AcademicCommittee';
+import WomanHarassment from './pages/ClubAndCommitt/WomanHarassment';
 import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -41,17 +45,20 @@ const App = () => {
             <Route path="/about" element={<AboutUs />} />
             <Route path="/academic" element={<Academic />} />
             <Route path="/approvals" element={<Approvals />} />
-
             <Route path="/examination" element={<Examination />} />
-
             <Route path="/club-committee" element={<ClubCommittee />} />
               <Route path="/antiragging-committee" element={<AntiraggingCommitt />} />
               <Route path="/GrievenceCommittee" element={<GrievenceCommittee />} />
               <Route path="/InstituteIndustryInteractionCell" element={<InstituteIndustryInteractionCell />} />
               <Route path="/Icc" element={<Icc />} />
               <Route path="/Iqac" element={<Iqac />} />
+              <Route path="/ScStDevlopmentComm" element={<ScStDevlopmentComm />} />
+              <Route path="/StudentsGrievanceRedressalCommittee" element={<StudentsGrievanceRedressalCommittee />} />
+              <Route path="/AcademicCommittee" element={<AcademicCommittee />} />
+              <Route path="/WomanHarassment" element={<WomanHarassment />} />
+            
+            
             <Route path="/student-life" element={<StudentLife />} />
-
             <Route path="/grievance" element={<Grievance />} />
             <Route path="/contact" element={<Contact />} /> 
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
