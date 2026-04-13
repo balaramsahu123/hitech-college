@@ -35,12 +35,12 @@
   gap: 20px;
   padding: 30px 20px;
   background: #f5f6f8;
-  flex-wrap: wrap; /* ✅ important */
+  flex-wrap: wrap;
 }
 
 .faculty-controls input {
   width: 400px;
-  max-width: 100%; /* ✅ fix overflow */
+  max-width: 100%;
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #ccc;
@@ -52,6 +52,27 @@
   border-radius: 10px;
   border: 1px solid #ccc;
   max-width: 100%;
+}
+
+/* ===== TOP FACULTY ===== */
+.top-faculty {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px 40px;
+  background: #f5f6f8;
+
+  flex-wrap: nowrap;        /* ✅ always one row */
+}
+
+/* ===== FIX TOP FACULTY CARD SIZE ===== */
+.top-faculty .faculty-card {
+  width: 280px;
+  min-width: 280px;         /* ✅ prevent shrinking */
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 /* ===== GRID ===== */
@@ -66,7 +87,7 @@
 /* ===== CARD ===== */
 .faculty-card {
   background: #fff;
-  padding: 35px 25px;
+  padding: 20px 15px;
   text-align: center;
   border-radius: 18px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
@@ -125,98 +146,45 @@
   color: #6b7280;
 }
 
-/* ===== RESPONSIVE BREAKPOINTS ===== */
+/* ===== RESPONSIVE ===== */
 
-/* Large laptop */
 @media (max-width: 1200px) {
   .faculty-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
-/* Tablet */
 @media (max-width: 992px) {
   .faculty-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
-  .faculty-hero {
-    padding: 70px 15px;
-  }
-
-  .faculty-hero h1 {
-    font-size: 32px;
-  }
 }
 
-/* Small tablet */
 @media (max-width: 768px) {
   .faculty-controls {
     flex-direction: column;
     align-items: center;
-    gap: 15px;
   }
 
   .faculty-grid {
     grid-template-columns: repeat(2, 1fr);
     padding: 20px;
   }
-
-  .faculty-hero {
-    padding: 60px 10px;
-  }
-
-  .faculty-hero h1 {
-    font-size: 28px;
-  }
-
-  .faculty-hero p {
-    font-size: 14px;
-  }
 }
 
-/* Mobile */
+/* Mobile scroll for top cards */
 @media (max-width: 576px) {
   .faculty-grid {
     grid-template-columns: 1fr;
-    padding: 15px;
   }
 
-  .faculty-hero {
-    padding: 50px 10px;
-  }
-
-  .faculty-hero h1 {
-    font-size: 24px;
-  }
-
-  .faculty-hero p {
-    font-size: 13px;
-  }
-
-  .underline {
-    width: 40px;
-  }
-
-  .faculty-card {
-    padding: 25px 15px;
+  .top-faculty {
+    overflow-x: auto;      /* ✅ scroll instead of breaking */
   }
 
   .avatar {
     width: 70px;
     height: 70px;
     font-size: 18px;
-  }
-}
-
-/* Extra small */
-@media (max-width: 400px) {
-  .faculty-controls input,
-  .faculty-controls select {
-    width: 100%;
-  }
-
-  .faculty-hero h1 {
-    font-size: 20px;
   }
 }
