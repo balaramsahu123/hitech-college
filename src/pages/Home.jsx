@@ -1,366 +1,326 @@
-import React, { useEffect, useState , useRef } from 'react';
+import React, { useEffect, useState, useRef } from 'react';
 import { FaBookOpen, FaUniversity, FaBriefcase, 
-    FaAward , FaBell, FaCalendarAlt , FaHome, FaBook,
-     FaDumbbell, FaFlask, FaHeart ,  FaQuoteLeft,
-  FaGraduationCap,
-  FaArrowRight} from "react-icons/fa";
+    FaAward, FaBell, FaCalendarAlt, FaHome, FaBook,
+    FaDumbbell, FaFlask, FaHeart, FaQuoteLeft,
+    FaGraduationCap, FaArrowRight } from "react-icons/fa";
 
 import '../css/Home.css';
 
 const Home = () => {
 
   const Counter = ({ target, suffix = "" }) => {
-  const [count, setCount] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
-  const counterRef = useRef(null);
+    const [count, setCount] = useState(0);
+    const [isVisible, setIsVisible] = useState(false);
+    const counterRef = useRef(null);
 
-  // 👇 Detect when element is in viewport
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-        }
-      },
-      { threshold: 0.5 }
-    );
+    useEffect(() => {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setIsVisible(true);
+          }
+        },
+        { threshold: 0.2 }
+      );
 
-    if (counterRef.current) {
-      observer.observe(counterRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
-
-  // 👇 Start counting only when visible
-  useEffect(() => {
-    if (!isVisible) return;
-
-    let start = 0;
-    const duration = 1500;
-    const increment = target / (duration / 20);
-
-    const timer = setInterval(() => {
-      start += increment;
-      if (start >= target) {
-        setCount(target);
-        clearInterval(timer);
-      } else {
-        setCount(Math.floor(start));
+      if (counterRef.current) {
+        observer.observe(counterRef.current);
       }
-    }, 20);
 
-    return () => clearInterval(timer);
-  }, [isVisible, target]);
+      return () => observer.disconnect();
+    }, []);
 
-  return (
-    <h3 ref={counterRef}>
-      {count}
-      {suffix}
-    </h3>
-  );
-};
+    useEffect(() => {
+      if (!isVisible) return;
+
+      let start = 0;
+      const duration = 100;
+      const increment = target / (duration / 20);
+
+      const timer = setInterval(() => {
+        start += increment;
+        if (start >= target) {
+          setCount(target);
+          clearInterval(timer);
+        } else {
+          setCount(Math.floor(start));
+        }
+      }, 100);
+
+      return () => clearInterval(timer);
+    }, [isVisible, target]);
+
+    return (
+      <h3 ref={counterRef}>
+        {count}
+        {suffix}
+      </h3>
+    );
+  };
 
   return (
     <div className="home-page">
-      {/* Hero Section */}
+      {/* Hero Section with Smooth Zoom & Scroll Background Slideshow */}
       <section className="hero-section">
-  <div className="hero-overlay"></div>
+        <div className="hero-slideshow">
+          <div className="slide active" style={{ backgroundImage: "url('/collegeimage/college1.jpg')" }}></div>
+          <div className="slide" style={{ backgroundImage: "url('/collegeimage/college1.jpg')" }}></div>
+          <div className="slide" style={{ backgroundImage: "url('/collegeimage/college2.jpg')" }}></div>
+          <div className="slide" style={{ backgroundImage: "url('/collegeimage/college1.jpg')" }}></div>
+          <div className="slide" style={{ backgroundImage: "url('/collegeimage/college3.jpg')" }}></div>
+        </div>
+        <div className="hero-overlay"></div>
 
-  <div className="container hero-container">
-    <div className="hero-content">
-      <div className="admissions-badge">
-        <span>🎓 Admissions Open 2026-27</span>
-      </div>
+        <div className="container hero-container">
+          <div className="hero-content">
+            <div className="admissions-badge">
+              <span>🎓 Admissions Open 2026-27</span>
+            </div>
 
-      <h1 className="hero-title">
-        Shaping Futures <br />
-        <span className="highlight">Through Excellence</span> <br />
-        in Education
-      </h1>
+            <h1 className="hero-title">
+              Shaping Futures <br />
+              <span className="highlight">Through Excellence</span> <br />
+              in Education
+            </h1>
 
-      <p className="hero-description">
-        Discover world-class education, cutting-edge research, and a vibrant campus life at
-        Hi-tech Institute Of Information Technology . Join thousands of successful alumni.
-      </p>
+            <p className="hero-description">
+              Discover world-class education, cutting-edge research, and a vibrant campus life at
+              Hi-tech Institute Of Information Technology. Join thousands of successful alumni.
+            </p>
 
-      <div className="hero-buttons">
-        <button className="btn btn-primary">
-          Apply Now →
-        </button>
-        <button className="btn btn-secondary">
-          Learn More →
-        </button>
-      </div>
-    </div>
-  </div>
-</section>
-<section className="atc-about">
-      <div className="atc-about-container">
-
-        {/* TOP CARDS */}
-        <div className="atc-about-top-cards">
-          <div className="atc-about-card">
-            <FaBookOpen className="atc-about-icon" />
-            <h3>15+ Courses</h3>
-            <p>UG & PG Programs</p>
-          </div>
-
-          <div className="atc-about-card">
-            <FaUniversity className="atc-about-icon" />
-            <h3>Modern Campus</h3>
-            <p>State-of-the-art Facilities</p>
-          </div>
-
-          <div className="atc-about-card">
-            <FaBriefcase className="atc-about-icon" />
-            <h3>90% Placement</h3>
-            <p>Top Companies Recruit</p>
-          </div>
-
-          <div className="atc-about-card">
-            <FaAward className="atc-about-icon" />
-            <h3>NAAC Accredited</h3>
-            <p>Quality Assured</p>
+            <div className="hero-buttons">
+              <button className="btn btn-primary">
+                Apply Now →
+              </button>
+              <button className="btn btn-secondary">
+                Learn More →
+              </button>
+            </div>
           </div>
         </div>
+      </section>
 
-        {/* MAIN CONTENT */}
-        <div className="atc-about-content">
+      <section className="atc-about">
+        <div className="atc-about-container">
+          {/* TOP CARDS */}
+          <div className="atc-about-top-cards">
+            <div className="atc-about-card">
+              <FaBookOpen className="atc-about-icon" />
+              <h3>15+ Courses</h3>
+              <p>UG & PG Programs</p>
+            </div>
 
-          {/* LEFT */}
-          <div className="atc-about-left">
-            <span className="atc-about-tag">ABOUT US</span>
+            <div className="atc-about-card">
+              <FaUniversity className="atc-about-icon" />
+              <h3>Modern Campus</h3>
+              <p>State-of-the-art Facilities</p>
+            </div>
 
-            <h2 className="atc-about-title">
-              A Legacy of Academic Excellence
-            </h2>
+            <div className="atc-about-card">
+              <FaBriefcase className="atc-about-icon" />
+              <h3>90% Placement</h3>
+              <p>Top Companies Recruit</p>
+            </div>
 
-            <p className="atc-about-text">
-              Established in 1990, Hi-tech Institute Of Information Technology has been a beacon of quality
-              education for over three decades.
-            </p>
-
-            <p className="atc-about-text">
-              With state-of-the-art infrastructure, experienced faculty, and a student-centric
-              approach, we prepare our students for the challenges of tomorrow.
-            </p>
-
-            <button className="atc-about-btn">
-              Read More →
-            </button>
+            <div className="atc-about-card">
+              <FaAward className="atc-about-icon" />
+              <h3>NAAC Accredited</h3>
+              <p>Quality Assured</p>
+            </div>
           </div>
 
-          {/* RIGHT */}
-          <div className="atc-about-right">
-            <div className="atc-about-stat">
-              <h3>5000+</h3>
+          {/* MAIN CONTENT */}
+          <div className="atc-about-content">
+            {/* LEFT */}
+            <div className="atc-about-left">
+              <span className="atc-about-tag">ABOUT US</span>
+              <h2 className="atc-about-title">
+                A Legacy of Academic Excellence
+              </h2>
+              <p className="atc-about-text">
+                Established in 1990, Hi-tech Institute Of Information Technology has been a beacon of quality
+                education for over three decades.
+              </p>
+              <p className="atc-about-text">
+                With state-of-the-art infrastructure, experienced faculty, and a student-centric
+                approach, we prepare our students for the challenges of tomorrow.
+              </p>
+              <button className="atc-about-btn">
+                Read More →
+              </button>
+            </div>
+
+            {/* RIGHT */}
+            <div className="atc-about-right">
+              <div className="atc-about-stat">
+                <h3>5000+</h3>
+                <p>Students Enrolled</p>
+              </div>
+              <div className="atc-about-stat">
+                <h3>200+</h3>
+                <p>Faculty Members</p>
+              </div>
+              <div className="atc-about-stat">
+                <h3>90%</h3>
+                <p>Placement Rate</p>
+              </div>
+              <div className="atc-about-stat">
+                <h3>150+</h3>
+                <p>Recruiting Companies</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="atc-notice-section">
+        <div className="atc-notice-container">
+          <h2 className="atc-notice-title">
+            Notices & Academic Calendar
+          </h2>
+          <div className="atc-notice-grid">
+            {/* LEFT - NOTICES */}
+            <div className="atc-notice-card">
+              <h3 className="atc-card-title">
+                <FaBell /> Latest Notices
+              </h3>
+              <div className="atc-notice-list">
+                <div className="atc-notice-item">
+                  <span>Apr 8, 2026</span>
+                  <p>End Semester Examination Schedule Released</p>
+                </div>
+                <div className="atc-notice-item active">
+                  <span>Apr 5, 2026</span>
+                  <p>Admission Open for Academic Year 2026-27</p>
+                </div>
+                <div className="atc-notice-item">
+                  <span>Apr 2, 2026</span>
+                  <p>Workshop on AI & Machine Learning — Register Now</p>
+                </div>
+                <div className="atc-notice-item">
+                  <span>Mar 28, 2026</span>
+                  <p>Annual Cultural Fest — Dates Announced</p>
+                </div>
+              </div>
+              <a href="#" className="atc-link">
+                View All Notices →
+              </a>
+            </div>
+
+            {/* RIGHT - CALENDAR */}
+            <div className="atc-notice-card">
+              <h3 className="atc-card-title">
+                <FaCalendarAlt /> Academic Calendar
+              </h3>
+              <div className="atc-calendar-list">
+                <div className="atc-calendar-item">
+                  <div className="month">April</div>
+                  <p>End Semester Examinations</p>
+                </div>
+                <div className="atc-calendar-item">
+                  <div className="month">May</div>
+                  <p>Summer Vacation Begins</p>
+                </div>
+                <div className="atc-calendar-item">
+                  <div className="month">June</div>
+                  <p>New Academic Session Starts</p>
+                </div>
+                <div className="atc-calendar-item">
+                  <div className="month">July</div>
+                  <p>Orientation & Induction Programs</p>
+                </div>
+              </div>
+              <a href="#" className="atc-link">
+                Full Calendar →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="atc-facility">
+        <div className="atc-facility-container">
+          <span className="atc-facility-tag">OUR CAMPUS</span>
+          <h2 className="atc-facility-title">World-Class Facilities</h2>
+          <div className="atc-facility-grid">
+            <div className="atc-facility-card">
+              <FaHome className="atc-facility-icon" />
+              <h3>Hostel</h3>
+              <p>Comfortable residential facilities for students</p>
+            </div>
+            <div className="atc-facility-card">
+              <FaBook className="atc-facility-icon" />
+              <h3>Library</h3>
+              <p>Extensive digital and physical resource collection</p>
+            </div>
+            <div className="atc-facility-card">
+              <FaDumbbell className="atc-facility-icon" />
+              <h3>Sports</h3>
+              <p>Indoor & outdoor sports complexes</p>
+            </div>
+            <div className="atc-facility-card">
+              <FaFlask className="atc-facility-icon" />
+              <h3>Laboratories</h3>
+              <p>Well-equipped modern laboratories</p>
+            </div>
+            <div className="atc-facility-card">
+              <FaHeart className="atc-facility-icon" />
+              <h3>Health Center</h3>
+              <p>24/7 medical facilities on campus</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="atc-placement">
+        <div className="atc-placement-container">
+          <span className="atc-placement-tag">PLACEMENTS</span>
+          <h2 className="atc-placement-title">
+            Our Placement Record Speaks
+          </h2>
+          <div className="atc-placement-grid">
+            <div className="atc-placement-item">
+              <Counter target={5000} suffix="+" />
               <p>Students Enrolled</p>
             </div>
-
-            <div className="atc-about-stat">
-              <h3>200+</h3>
+            <div className="atc-placement-item">
+              <Counter target={200} suffix="+" />
               <p>Faculty Members</p>
             </div>
-
-            <div className="atc-about-stat">
-              <h3>90%</h3>
+            <div className="atc-placement-item">
+              <Counter target={90} suffix="%" />
               <p>Placement Rate</p>
             </div>
-
-            <div className="atc-about-stat">
-              <h3>150+</h3>
+            <div className="atc-placement-item">
+              <Counter target={150} suffix="+" />
               <p>Recruiting Companies</p>
             </div>
           </div>
-
+          <button className="atc-placement-btn">
+            View Placement Details →
+          </button>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section className="atc-notice-section">
-      <div className="atc-notice-container">
-
-        <h2 className="atc-notice-title">
-          Notices & Academic Calendar
-        </h2>
-
-        <div className="atc-notice-grid">
-
-          {/* LEFT - NOTICES */}
-          <div className="atc-notice-card">
-            <h3 className="atc-card-title">
-              <FaBell /> Latest Notices
-            </h3>
-
-            <div className="atc-notice-list">
-
-              <div className="atc-notice-item">
-                <span>Apr 8, 2026</span>
-                <p>End Semester Examination Schedule Released</p>
-              </div>
-
-              <div className="atc-notice-item active">
-                <span>Apr 5, 2026</span>
-                <p>Admission Open for Academic Year 2026-27</p>
-              </div>
-
-              <div className="atc-notice-item">
-                <span>Apr 2, 2026</span>
-                <p>Workshop on AI & Machine Learning — Register Now</p>
-              </div>
-
-              <div className="atc-notice-item">
-                <span>Mar 28, 2026</span>
-                <p>Annual Cultural Fest — Dates Announced</p>
-              </div>
-
-            </div>
-
-            <a href="#" className="atc-link">
-              View All Notices →
-            </a>
-          </div>
-
-          {/* RIGHT - CALENDAR */}
-          <div className="atc-notice-card">
-            <h3 className="atc-card-title">
-              <FaCalendarAlt /> Academic Calendar
-            </h3>
-
-            <div className="atc-calendar-list">
-
-              <div className="atc-calendar-item">
-                <div className="month">April</div>
-                <p>End Semester Examinations</p>
-              </div>
-
-              <div className="atc-calendar-item">
-                <div className="month">May</div>
-                <p>Summer Vacation Begins</p>
-              </div>
-
-              <div className="atc-calendar-item">
-                <div className="month">June</div>
-                <p>New Academic Session Starts</p>
-              </div>
-
-              <div className="atc-calendar-item">
-                <div className="month">July</div>
-                <p>Orientation & Induction Programs</p>
-              </div>
-
-            </div>
-
-            <a href="#" className="atc-link">
-              Full Calendar →
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-     <section className="atc-facility">
-      <div className="atc-facility-container">
-
-        <span className="atc-facility-tag">OUR CAMPUS</span>
-        <h2 className="atc-facility-title">World-Class Facilities</h2>
-
-        <div className="atc-facility-grid">
-
-          <div className="atc-facility-card">
-            <FaHome className="atc-facility-icon" />
-            <h3>Hostel</h3>
-            <p>Comfortable residential facilities for students</p>
-          </div>
-
-          <div className="atc-facility-card">
-            <FaBook className="atc-facility-icon" />
-            <h3>Library</h3>
-            <p>Extensive digital and physical resource collection</p>
-          </div>
-
-          <div className="atc-facility-card">
-            <FaDumbbell className="atc-facility-icon" />
-            <h3>Sports</h3>
-            <p>Indoor & outdoor sports complexes</p>
-          </div>
-
-          <div className="atc-facility-card">
-            <FaFlask className="atc-facility-icon" />
-            <h3>Laboratories</h3>
-            <p>Well-equipped modern laboratories</p>
-          </div>
-
-          <div className="atc-facility-card">
-            <FaHeart className="atc-facility-icon" />
-            <h3>Health Center</h3>
-            <p>24/7 medical facilities on campus</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    <section className="atc-placement">
-      <div className="atc-placement-container">
-
-        <span className="atc-placement-tag">PLACEMENTS</span>
-        <h2 className="atc-placement-title">
-          Our Placement Record Speaks
-        </h2>
-
-        <div className="atc-placement-grid">
-
-          <div className="atc-placement-item">
-            <Counter target={5000} suffix="+" />
-            <p>Students Enrolled</p>
-          </div>
-
-          <div className="atc-placement-item">
-            <Counter target={200} suffix="+" />
-            <p>Faculty Members</p>
-          </div>
-
-          <div className="atc-placement-item">
-            <Counter target={90} suffix="%" />
-            <p>Placement Rate</p>
-          </div>
-
-          <div className="atc-placement-item">
-            <Counter target={150} suffix="+" />
-            <p>Recruiting Companies</p>
-          </div>
-
-        </div>
-
-        <button className="atc-placement-btn">
-          View Placement Details →
-        </button>
-
-      </div>
-    </section>
-
-    <section className="testimonials">
+      <section className="testimonials">
         <p className="sub-title">TESTIMONIALS</p>
         <h2>What Our Students Say</h2>
-
         <div className="testimonial-container">
           {[
             {
-              text: "AIC Institute transformed my career. The faculty support and placement cell helped me land my dream job at a top tech company.",
+              text: "ATC Institute transformed my career. The faculty support and placement cell helped me land my dream job at a top tech company.",
               name: "Priya Sharma",
               course: "B.Tech CSE, 2025",
               initial: "P"
             },
             {
-              text: "The practical approach to learning and industry exposure at  Hi-tech Institute gave me the edge I needed to succeed in the corporate world.",
+              text: "The practical approach to learning and industry exposure at Hi-tech Institute gave me the edge I needed to succeed in the corporate world.",
               name: "Rahul Verma",
               course: "MBA, 2024",
               initial: "R"
             },
             {
-              text: "The research opportunities and modern labs at AIC are unmatched. I'm now pursuing my PhD at a prestigious university.",
+              text: "The research opportunities and modern labs at ATC are unmatched. I'm now pursuing my PhD at a prestigious university.",
               name: "Anita Patel",
               course: "B.Sc Physics, 2025",
               initial: "A"
@@ -368,9 +328,7 @@ const Home = () => {
           ].map((item, index) => (
             <div key={index} className="testimonial-card">
               <FaQuoteLeft className="quote-icon" />
-
               <p>{item.text}</p>
-
               <div className="user">
                 <div className="avatar">{item.initial}</div>
                 <div>
@@ -383,17 +341,15 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ================= NEWS ================= */}
       <section className="news">
         <p className="sub-title">STAY UPDATED</p>
         <h2>Latest News & Events</h2>
-
         <div className="news-container">
           {[
             {
               tag: "Achievement",
               date: "Apr 7, 2026",
-              title: "Hi-tech Institute  Students Win National Level Hackathon"
+              title: "Hi-tech Institute Students Win National Level Hackathon"
             },
             {
               tag: "Partnership",
@@ -410,15 +366,12 @@ const Home = () => {
               <div className="news-top">
                 <FaGraduationCap className="cap-icon" />
               </div>
-
               <div className="news-content">
                 <div className="meta">
                   <span className="tag">{item.tag}</span>
                   <span className="date">{item.date}</span>
                 </div>
-
                 <h3>{item.title}</h3>
-
                 <button className="read-more">
                   Read More <FaArrowRight />
                 </button>
@@ -428,22 +381,17 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ================= CTA ================= */}
       <section className="cta">
         <h2>Ready to Start Your Journey?</h2>
         <p>
           Join Hi-tech Institute Of Information Technology and be part of a community that nurtures talent,
           fosters innovation, and builds leaders.
         </p>
-
         <div className="cta-buttons">
           <button className="apply-btn">Apply Now</button>
           <button className="contact-btn">Contact Us</button>
         </div>
       </section>
-
-
-      
     </div>
   );
 };
