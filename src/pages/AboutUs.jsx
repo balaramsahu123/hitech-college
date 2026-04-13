@@ -28,17 +28,18 @@ const About = () => {
           </h2>
 
           <p className="history-text">
-            Founded in 1990, HiTech Jeypore College began with a vision to provide
-            accessible, high-quality technical education. Over three decades, we
-            have grown from a single engineering college to a comprehensive
-            multi-disciplinary institution.
+            Hi-tech institute of information and technology,jeypore is a well-established 
+            institution committed to providing quality higher education in the fields of  
+            diploma engineering, Management, and Science. Established in the year 2000, 
+            the institution has played a significant role in the
+             development of technical and professional education in southern Odisha.
           </p>
 
           <p className="history-text">
-            Today, we offer 15+ undergraduate and postgraduate programs, serve over
-            5,000 students, and boast a network of 50,000+ alumni across the globe.
-            Our NAAC accreditation and consistent university rankings reflect our
-            unwavering commitment to academic quality.
+           The institute is affiliated with
+            SCTEVT,BHUBANESWAR,ODISHA, a recognized state university, and functions in accordance with the academic guidelines and regulatory norms prescribed by the university and relevant statutory bodies.
+            Located at UMERI,JEYPORE,KORAPUT, the campus provides a peaceful and student-friendly environment conducive to academic growth and intellectual development. The institution is easily accessible and situated in one of the educational hubs of the region.
+
           </p>
 
         </div>
@@ -64,12 +65,16 @@ const About = () => {
             {/* <h2>A Message from Our Director</h2> */}
 
             <p>
-              It is an honor to welcome you to HIIT, Jeypore, a distinguished institution of technical education in Jeypore. At HIIT, we are committed to shaping future-ready professionals through a blend of academic excellence, innovation, and practical learning.
-We strive to cultivate a culture of discipline, creativity, and integrity, empowering students to excel in their careers and contribute meaningfully to society. Our focus is on holistic development, ensuring that every student emerges as a confident, skilled, and responsible individual.
-I warmly invite you to join us in our pursuit of knowledge, excellence, and success.
-— Best Regards
-Mr. N. Nanda Rao
-Chairman, HIIT Jeypore
+              It is an honor to welcome you to HIIT, Jeypore, a distinguished institution of technical 
+              education in Jeypore. At HIIT, we are committed to shaping future-ready professionals through 
+              a blend of academic excellence, innovation, and practical learning.
+              We strive to cultivate a culture of discipline, creativity, and integrity, empowering students 
+              to excel in their careers and contribute meaningfully to society. Our focus is on holistic 
+              development, ensuring that every student emerges as a confident, skilled, and responsible 
+              individual. I warmly invite you to join us in our pursuit of knowledge, excellence, and success. 
+              — Best Regards
+              Mr. N. Nanda Rao
+              Chairman, HIIT Jeypore
             </p>
 
             <p>
@@ -126,10 +131,10 @@ Chairman, HIIT Jeypore
 
   <div className="milestone-list">
 
-    <div className="milestone-item">
+    {/* <div className="milestone-item">
       <div className="year-box">1990</div>
       <p>Hi-tech Institute Of Information Technology founded with 3 engineering departments</p>
-    </div>
+    </div> */}
 
     <div className="milestone-item">
       <div className="year-box">2000</div>

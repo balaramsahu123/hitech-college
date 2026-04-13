@@ -4,28 +4,28 @@ import "../css/Approval.css";
 const approvalsData = [
   {
     title: "AICTE",
-    description: "All India Council for Technical Education",
+    description: "All India Council for Technical Education, •	Type of Institution: Private ",
     status: "Approved",
   },
   {
-    title: "NAAC",
-    description: "National Assessment and Accreditation Council — Grade 'A'",
+    title: "SCTE&VT",
+    description: "State Council for Technical Education and Vocational Training, BHUBANESWAR,ODISHA, •	Type of Institution: Private  ",
     status: "Accredited",
   },
   {
-    title: "University Affiliation",
-    description: "Affiliated to State Technological University",
+    title: "BPUT",
+    description: "Biju Patnaik University of Technology, Rourkela, Odisha, •	Type of Institution: Private ",
+    status: "Affiliated",
+  },
+  {
+    title: "Government of Odisha",
+    description: "Recognized by Government of Odisha •	Type of Institution: Private ",
     status: "Affiliated",
   },
   {
     title: "UGC",
-    description: "University Grants Commission — Section 2(f) & 12(B)",
-    status: "Recognized",
-  },
-  {
-    title: "NBA",
-    description: "National Board of Accreditation — Select Programs",
-    status: "Accredited",
+    description: "Affiliated programs approved by university •	Type of Institution: Private ",
+    status: "Affiliated",
   },
 ];
 

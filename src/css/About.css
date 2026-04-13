@@ -34,7 +34,7 @@
 /* ===== HISTORY ===== */
 .about-history {
   background: #f5f6f8;
-  padding: 110px 20px;
+  padding: 20px 20px;
   display: flex;
   justify-content: center;
 }
@@ -193,7 +193,7 @@
   display: flex;
   justify-content: center;
   gap: 40px;
-  padding: 100px 20px;
+  padding: 20px 20px;
   background: #ffffff;
   flex-wrap: wrap;
 }

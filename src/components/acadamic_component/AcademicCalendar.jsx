@@ -2,21 +2,21 @@ import "./AcademicCalendar.css";
 
 const calendarData = [
   {
-    month: "June",
-    pdf: "/files/june.pdf",
+    month: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2025-26",
+    pdf: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
     events: [
-      { title: "New Session Begins", date: "Jun 15" },
-      { title: "Orientation Program", date: "Jun 15-20" },
-      { title: "Classes Commence", date: "Jun 22" },
+      { title: "Notice Date", date: "16/12/25" },
+      { title: "Closing of attendance.", date: "18.05.2026" },
+      { title: "Tentative Date of Publication of Results", date: "30.08.2026" },
     ],
   },
   {
-    month: "July",
-    pdf: "/files/july.pdf",
+    month: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2026-27",
+    pdf: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
     events: [
-      { title: "First Internal Assessment", date: "Jul 20-25" },
-      { title: "Industry Visit Week", date: "Jul 14-18" },
-      { title: "Guest Lecture Series", date: "Jul 28-30" },
+      { title: "Notice Date", date: "16/12/25" },
+      { title: "Closing of attendance.", date: "18.05.2026" },
+      { title: "Tentative Date of Publication of Results", date: "30.08.2026" },
     ],
   },
 ];
@@ -24,10 +24,10 @@ const calendarData = [
 const AcademicCalendar = () => {
   return (
     <section className="calendar-section">
-      <h2 className="calendar-title">Academic Calendar 2026-27</h2>
+      <h2 className="calendar-title">Academic Calendar</h2>
 
       {/* Full Download */}
-      <div className="calendar-download">
+      {/* <div className="calendar-download">
         <a
           href="/files/academic-calendar-2026.pdf"
           download
@@ -35,7 +35,7 @@ const AcademicCalendar = () => {
         >
           Download Full Calendar
         </a>
-      </div>
+      </div> */}
 
       {/* ✅ ONLY ONE LOOP */}
       <div className="calendar-grid">
