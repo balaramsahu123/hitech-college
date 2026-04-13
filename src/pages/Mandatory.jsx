@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../css/Mandatory.css'; // We'll create this CSS file
+import '../css/Mandatory.css';
 
 const Mandatory = () => {
   // State to track which section is expanded (by index)
@@ -15,7 +15,7 @@ const Mandatory = () => {
     {
       title: "🏛️ About HEI",
       content: (
-        <div className="section-content-inner">
+        <div className="inner-content">
           <p><strong>Name of the Institution:</strong> ATC Institute of Technology</p>
           <p><strong>Date of Establishment:</strong> 15th August, 1990</p>
           <p><strong>Type of Institution:</strong> Private, Self-Financing</p>
@@ -23,16 +23,16 @@ const Mandatory = () => {
           <p><strong>University Affiliation:</strong> State Technological University</p>
           <p><strong>NAAC Accreditation:</strong> Grade 'A' (Valid till 2028)</p>
           <p><strong>AICTE Approval:</strong> Approved since inception</p>
-          <p><strong>Website:</strong> <a href="http://www.atcinstitute.edu" target="_blank" rel="noopener noreferrer" className="website-link">www.atcinstitute.edu</a></p>
+          <p><strong>Website:</strong> <a href="http://www.atcinstitute.edu" target="_blank" rel="noopener noreferrer" className="external-link">www.atcinstitute.edu</a></p>
         </div>
       )
     },
     {
       title: "📜 Academic Programs",
       content: (
-        <div className="section-content-inner">
-          <p className="content-subhead"><strong>Our institution offers a wide range of undergraduate and postgraduate programs:</strong></p>
-          <ul className="custom-list">
+        <div className="inner-content">
+          <p className="subheading"><strong>Our institution offers a wide range of undergraduate and postgraduate programs:</strong></p>
+          <ul className="bullet-list">
             <li>B.Tech in Computer Science & Engineering</li>
             <li>B.Tech in Electronics & Communication</li>
             <li>M.Tech in Artificial Intelligence & Machine Learning</li>
@@ -45,9 +45,9 @@ const Mandatory = () => {
     {
       title: "🏆 Accreditations & Rankings",
       content: (
-        <div className="section-content-inner">
-          <p className="content-subhead"><strong>Our institution is recognized for academic excellence:</strong></p>
-          <ul className="custom-list">
+        <div className="inner-content">
+          <p className="subheading"><strong>Our institution is recognized for academic excellence:</strong></p>
+          <ul className="bullet-list">
             <li>NAAC Grade 'A' Accreditation (Valid till 2028)</li>
             <li>AICTE Approved since inception</li>
             <li>Ranked among Top 50 Private Engineering Institutes in India (2025)</li>
@@ -60,9 +60,9 @@ const Mandatory = () => {
     {
       title: "🏫 Campus Facilities",
       content: (
-        <div className="section-content-inner">
-          <p className="content-subhead"><strong>Our state-of-the-art campus provides:</strong></p>
-          <ul className="custom-list">
+        <div className="inner-content">
+          <p className="subheading"><strong>Our state-of-the-art campus provides:</strong></p>
+          <ul className="bullet-list">
             <li>Wi-Fi enabled smart classrooms and labs</li>
             <li>Central library with over 50,000 books and e-resources</li>
             <li>Hostel accommodation for boys and girls</li>
@@ -76,9 +76,9 @@ const Mandatory = () => {
     {
       title: "👨‍🏫 Faculty & Research",
       content: (
-        <div className="section-content-inner">
-          <p className="content-subhead"><strong>Our faculty and research highlights:</strong></p>
-          <ul className="custom-list">
+        <div className="inner-content">
+          <p className="subheading"><strong>Our faculty and research highlights:</strong></p>
+          <ul className="bullet-list">
             <li>85+ full-time faculty members with PhD qualifications</li>
             <li>Student-to-faculty ratio of 15:1 for personalized attention</li>
             <li>Research collaborations with international universities</li>
@@ -91,34 +91,34 @@ const Mandatory = () => {
   ];
 
   return (
-    <div className="mandatory-page">
-      <div className="container">
+    <div className="page-wrapper">
+      <div className="main-container">
         {/* Header */}
-        <div className="header">
+        <div className="page-header">
           <h1>📋 Mandatory Disclosures</h1>
-          <p className="subtitle">Higher Education Institution Information</p>
-          <div className="header-underline"></div>
+          <p className="header-subtitle">Higher Education Institution Information</p>
+          <div className="header-line"></div>
         </div>
 
         {/* Sections Accordion */}
-        <div className="sections-container">
+        <div className="accordion-wrapper">
           {sections.map((section, idx) => (
-            <div key={idx} className="section-card">
+            <div key={idx} className="accordion-item">
               {/* Section Header - Clickable */}
               <button
                 onClick={() => toggleSection(idx)}
-                className={`section-header ${expandedIndex === idx ? 'active' : ''}`}
+                className={`accordion-trigger ${expandedIndex === idx ? 'active-state' : ''}`}
                 aria-expanded={expandedIndex === idx}
               >
-                <span className="section-title">{section.title}</span>
-                <span className={`arrow ${expandedIndex === idx ? 'expanded' : ''}`}>▼</span>
+                <span className="trigger-title">{section.title}</span>
+                <span className={`trigger-arrow ${expandedIndex === idx ? 'arrow-up' : 'arrow-down'}`}>▼</span>
               </button>
 
               {/* Section Content - Expandable */}
               <div
-                className={`section-content ${expandedIndex === idx ? 'expanded' : 'collapsed'}`}
+                className={`accordion-body ${expandedIndex === idx ? 'body-expanded' : 'body-collapsed'}`}
               >
-                <div className="section-content-wrapper">
+                <div className="body-inner">
                   {section.content}
                 </div>
               </div>
@@ -127,7 +127,7 @@ const Mandatory = () => {
         </div>
 
         {/* Footer Note */}
-        <div className="footer">
+        <div className="page-footer">
           <p>For more details, please visit the official website or contact the administrative office.</p>
           <p>© ATC Institute of Technology | All information as per regulatory guidelines</p>
         </div>

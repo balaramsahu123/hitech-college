@@ -223,7 +223,7 @@ const Header = () => {
                     Club & Committee <span className="dropdown-arrow">▼</span>
                   </a>
                   <ul className={`dropdown-menu ${isClubCommitteeOpen ? 'show' : ''}`}>
-                    <li><a href="/cultural-club" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
+                    <li><a href="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</a></li>
                     <li><a href="/technical-club" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</a></li>
                     <li><a href="/sports-club" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</a></li>
                     <li><a href="/entrepreneurship-cell" onClick={closeMenu} style={{color:'black'}}>Internal Compain Committee</a></li>
