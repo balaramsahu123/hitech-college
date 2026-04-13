@@ -35,10 +35,12 @@
   gap: 20px;
   padding: 30px 20px;
   background: #f5f6f8;
+  flex-wrap: wrap; /* ✅ important */
 }
 
 .faculty-controls input {
   width: 400px;
+  max-width: 100%; /* ✅ fix overflow */
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #ccc;
@@ -49,12 +51,13 @@
   padding: 12px;
   border-radius: 10px;
   border: 1px solid #ccc;
+  max-width: 100%;
 }
 
-/* ===== GRID (FIXED TO 3 PER ROW) ===== */
+/* ===== GRID ===== */
 .faculty-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);  /* ✅ EXACT 3 CARDS */
+  grid-template-columns: repeat(5, 1fr);
   gap: 30px;
   padding: 40px;
   background: #f5f6f8;
@@ -76,8 +79,8 @@
 
 /* ===== AVATAR ===== */
 .avatar {
-  width: 90px;
-  height: 90px;
+  width: 140px;
+  height: 140px;
   background: #1f4b6e;
   color: white;
   font-size: 24px;
@@ -87,6 +90,14 @@
   align-items: center;
   justify-content: center;
   margin: 0 auto 20px;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 /* ===== TEXT ===== */
@@ -114,24 +125,98 @@
   color: #6b7280;
 }
 
-/* ===== RESPONSIVE ===== */
-@media (max-width: 992px) {
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+
+/* Large laptop */
+@media (max-width: 1200px) {
   .faculty-grid {
-    grid-template-columns: repeat(2, 1fr); /* tablet */
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
+/* Tablet */
+@media (max-width: 992px) {
+  .faculty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faculty-hero {
+    padding: 70px 15px;
+  }
+
+  .faculty-hero h1 {
+    font-size: 32px;
+  }
+}
+
+/* Small tablet */
 @media (max-width: 768px) {
   .faculty-controls {
     flex-direction: column;
     align-items: center;
-  }
-
-  .faculty-controls input {
-    width: 100%;
+    gap: 15px;
   }
 
   .faculty-grid {
-    grid-template-columns: 1fr; /* mobile */
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+
+  .faculty-hero {
+    padding: 60px 10px;
+  }
+
+  .faculty-hero h1 {
+    font-size: 28px;
+  }
+
+  .faculty-hero p {
+    font-size: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .faculty-grid {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .faculty-hero {
+    padding: 50px 10px;
+  }
+
+  .faculty-hero h1 {
+    font-size: 24px;
+  }
+
+  .faculty-hero p {
+    font-size: 13px;
+  }
+
+  .underline {
+    width: 40px;
+  }
+
+  .faculty-card {
+    padding: 25px 15px;
+  }
+
+  .avatar {
+    width: 70px;
+    height: 70px;
+    font-size: 18px;
+  }
+}
+
+/* Extra small */
+@media (max-width: 400px) {
+  .faculty-controls input,
+  .faculty-controls select {
+    width: 100%;
+  }
+
+  .faculty-hero h1 {
+    font-size: 20px;
   }
 }
