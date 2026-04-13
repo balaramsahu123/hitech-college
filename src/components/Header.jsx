@@ -239,7 +239,7 @@ const Header = () => {
                 <li><a href="/faculty" onClick={closeMenu}>Faculty & Staff</a></li>
                 <li><a href="/student-life" onClick={closeMenu}>Student Life</a></li>
                 <li><a href="/examination" onClick={closeMenu}>Examination</a></li>
-                <li><a href="/disclosure" onClick={closeMenu}>Mandatory Disclosure</a></li>
+                <li><a href="/mandatory-disclosure" onClick={closeMenu}>Mandatory Disclosure</a></li>
                 <li><a href="/grievance" onClick={closeMenu}>Grievance</a></li>
                 <li><a href="/contact" onClick={closeMenu}>Contact Us</a></li>
               </ul>

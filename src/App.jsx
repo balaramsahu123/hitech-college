@@ -15,6 +15,7 @@ import Examination from './pages/Examination';
 // import Clubs from './pages/Clubs';
 import Faculty from './pages/Faculty';
 import StudentLife from './pages/StudentLife';
+import Mandatory from './pages/Mandatory';
 // import Examination from './pages/Examination';
 // import Disclosure from './pages/Disclosure';
 // import News from './pages/News';
@@ -43,12 +44,12 @@ const App = () => {
 
             <Route path="/grievance" element={<Grievance />} />
             <Route path="/contact" element={<Contact />} /> 
+            <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
+            <Route path="/Faculty" element={<Faculty />} />
             
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 
-            <Route path="/Faculty" element={<Faculty />} />
-           {/* <Route path="/clubs" element={<Clubs />} />
             
             <Route path="/examination" element={<Examination />} />
             <Route path="/disclosure" element={<Disclosure />} />
