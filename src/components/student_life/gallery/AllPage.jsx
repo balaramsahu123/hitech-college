@@ -254,8 +254,8 @@ const AllPage = () => {
               className="modal-media"
             />
 
-            {/* <h3>{selectedItem.title}</h3>
-            <p>{selectedItem.description}</p> */}
+            <h3>{selectedItem.title}</h3>
+            <p>{selectedItem.description}</p>
           </div>
         </div>
       )}
