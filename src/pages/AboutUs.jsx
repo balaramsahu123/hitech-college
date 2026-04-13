@@ -54,7 +54,7 @@ const About = () => {
               <img src="/image/chairman.jpeg" alt="" />
             </div>
             <h3> Mr. N. Nanda Rao</h3>
-            <p>Director</p>
+            <p>Chairman</p>
           </div>
 
           {/* RIGHT CONTENT */}

@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { FaBookOpen, FaUniversity, FaBriefcase, 
     FaAward, FaBell, FaCalendarAlt, FaHome, FaBook,
     FaDumbbell, FaFlask, FaHeart, FaQuoteLeft,
@@ -73,9 +74,7 @@ const Home = () => {
 
         <div className="container hero-container">
           <div className="hero-content">
-            <div className="admissions-badge">
-              <span>🎓 Admissions Open 2026-27</span>
-            </div>
+            
 
             <h1 className="hero-title">
               Shaping Futures <br />
@@ -89,12 +88,14 @@ const Home = () => {
             </p>
 
             <div className="hero-buttons">
+              <Link to="/contact">
               <button className="btn btn-primary">
                 Apply Now →
-              </button>
+              </button></Link>
+              <Link to="/about">
               <button className="btn btn-secondary">
                 Learn More →
-              </button>
+              </button></Link>
             </div>
           </div>
         </div>
@@ -118,7 +119,7 @@ const Home = () => {
 
             <div className="atc-about-card">
               <FaBriefcase className="atc-about-icon" />
-              <h3>90% Placement</h3>
+              <h3>90% Placement <Link to=""  style={{fontSize:'0.9rem'}}>T&C</Link></h3>
               <p>Top Companies Recruit</p>
             </div>
 
@@ -138,16 +139,18 @@ const Home = () => {
                 A Legacy of Academic Excellence
               </h2>
               <p className="atc-about-text">
-                Established in 1990, Hi-tech Institute Of Information Technology has been a beacon of quality
-                education for over three decades.
+                Founded in 1990, HiTech Jeypore College began with a vision to provide accessible, high-quality technical education. Over three decades, we have grown from a single engineering college to a comprehensive multi-disciplinary institution.
+
+                Today, we offer 15+ undergraduate and postgraduate programs, serve over 5,000 students, and boast a network of 50,000+ alumni across the globe. Our NAAC accreditation and consistent university rankings reflect our unwavering commitment to academic quality.
               </p>
-              <p className="atc-about-text">
+              {/* <p className="atc-about-text">
                 With state-of-the-art infrastructure, experienced faculty, and a student-centric
                 approach, we prepare our students for the challenges of tomorrow.
-              </p>
+              </p> */}
+             <Link to="/about">
               <button className="atc-about-btn">
                 Read More →
-              </button>
+              </button></Link>
             </div>
 
             {/* RIGHT */}
@@ -303,8 +306,8 @@ const Home = () => {
       </section>
 
       <section className="testimonials">
-        <p className="sub-title">TESTIMONIALS</p>
-        <h2>What Our Students Say</h2>
+        <div style={{textAlign:'center'}}><p className="sub-title">TESTIMONIALS</p>
+        <h2>What Our Students Say</h2></div>
         <div className="testimonial-container">
           {[
             {
@@ -388,8 +391,9 @@ const Home = () => {
           fosters innovation, and builds leaders.
         </p>
         <div className="cta-buttons">
-          <button className="apply-btn">Apply Now</button>
-          <button className="contact-btn">Contact Us</button>
+          {/* <button className="apply-btn">Apply Now</button> */}
+          <Link to="/contact">
+          <button className="contact-btn">Contact Us</button></Link>
         </div>
       </section>
     </div>
