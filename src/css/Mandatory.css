@@ -1,218 +1,376 @@
-/* Mandatory.css - Updated class names */
+/* Mandatory.css */
 
+/* ========================================
+   GLOBAL & RESET
+   ======================================== */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-}
-
-/* Page Layout */
 .page-wrapper {
+  width: 100%;
+  background: #f8fafc;
   min-height: 100vh;
-  background: linear-gradient(135deg, #e0f2fe 0%, #e0e7ff 100%);
-  padding: 2.5rem 1rem;
 }
 
 .main-container {
-  max-width: 56rem;
+  max-width: 100%;
   margin: 0 auto;
 }
 
-/* Header Styles */
-.page-header {
+/* ========================================
+   HERO SECTION - Simplified (Heading + Content only)
+   ======================================== */
+.hero-section1 {
+  background: linear-gradient(135deg, #0b2b40 0%, #134b5e 100%);
+  width: 100%;
+  box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.hero-overlay1 {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 56px 48px;
+}
+
+.hero-content1 {
+  max-width: 900px;
+  margin: 0 auto;
   text-align: center;
-  margin-bottom: 2.5rem;
 }
 
-.page-header h1 {
-  font-size: 2.25rem;
-  font-weight: 800;
-  color: #111827;
-  letter-spacing: -0.025em;
+/* Main Heading */
+.hero-heading1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 24px;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-@media (min-width: 640px) {
-  .page-header h1 {
-    font-size: 3rem;
+/* Description wrapper */
+.hero-description1 {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.hero-text1 {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 400;
+  margin: 0;
+  text-align: center;
+}
+
+/* Responsive hero */
+@media (max-width: 768px) {
+  .hero-overlay1 {
+    padding: 40px 24px;
+  }
+  
+  .hero-heading1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero-text1 {
+    font-size: 1rem;
   }
 }
 
+@media (max-width: 480px) {
+  .hero-heading1 {
+    font-size: 1.8rem;
+  }
+  
+  .hero-text1 {
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================================
+   PAGE HEADER (Mandatory Disclosures title)
+   ======================================== */
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+
 .header-subtitle {
-  margin-top: 0.75rem;
-  font-size: 1.25rem;
-  color: #4b5563;
+  font-size: 1rem;
+  color: #475569;
+  font-weight: 400;
+  margin-bottom: 16px;
 }
 
 .header-line {
-  width: 6rem;
-  height: 0.25rem;
-  background-color: #4f46e5;
-  border-radius: 9999px;
-  margin: 0.75rem auto 0;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #0f766e, #14b8a6);
+  border-radius: 4px;
+  margin: 0 auto;
 }
 
-/* Accordion Wrapper */
+/* ========================================
+   ACCORDION / COLLAPSIBLE SECTIONS
+   ======================================== */
 .accordion-wrapper {
+    width: 70%;
+    margin-left: 15%;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 16px;
+  margin-bottom: 48px;
 }
 
-/* Accordion Item */
 .accordion-item {
-  background-color: #ffffff;
-  border-radius: 0.75rem;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
   overflow: hidden;
-  transition: box-shadow 0.3s ease;
+  border: 1px solid #e2e8f0;
 }
 
 .accordion-item:hover {
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-color: #cbd5e1;
 }
 
 /* Accordion Trigger Button */
 .accordion-trigger {
   width: 100%;
-  text-align: left;
-  padding: 1rem 1.5rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #f9fafb;
+  padding: 20px 28px;
+  background: #ffffff;
   border: none;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+  transition: all 0.2s ease;
+  text-align: left;
   font-family: inherit;
 }
 
 .accordion-trigger:hover {
-  background-color: #f3f4f6;
+  background: #f8fafc;
 }
 
-.accordion-trigger:focus {
-  outline: none;
-  box-shadow: inset 0 0 0 2px #4f46e5;
+.accordion-trigger.active-state {
+  background: #f0fdfa;
+  border-bottom: 1px solid #ccfbf1;
 }
 
 .trigger-title {
-  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 1.1rem;
   font-weight: 600;
-  color: #1f2937;
 }
 
+.section-icon {
+  font-size: 1.5rem;
+  color: #0f766e;
+  transition: transform 0.2s ease;
+}
+
+.accordion-trigger:hover .section-icon {
+  transform: scale(1.05);
+}
+
+/* Arrow styling */
 .trigger-arrow {
-  font-size: 0.875rem;
-  color: #4f46e5;
-  display: inline-block;
+  font-size: 0.8rem;
+  color: #64748b;
   transition: transform 0.3s ease;
+  display: inline-block;
 }
 
-.trigger-arrow.arrow-down {
+.arrow-down {
   transform: rotate(0deg);
 }
 
-.trigger-arrow.arrow-up {
+.arrow-up {
   transform: rotate(180deg);
 }
 
-/* Accordion Body - Expand/Collapse */
+/* Accordion Body (Expand/Collapse) */
 .accordion-body {
   overflow: hidden;
-  transition: all 0.5s ease-in-out;
-  background-color: #ffffff;
-  border-top: 1px solid #e5e7eb;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #ffffff;
 }
 
-.accordion-body.body-collapsed {
+.body-collapsed {
   max-height: 0;
   opacity: 0;
-  border-top: none;
+  visibility: hidden;
 }
 
-.accordion-body.body-expanded {
-  max-height: 800px;
+.body-expanded {
+  max-height: 800px; /* Enough for content, will auto-grow */
   opacity: 1;
+  visibility: visible;
 }
 
 .body-inner {
-  padding: 1.25rem 1.5rem;
-  color: #374151;
+  padding: 24px 28px 28px 28px;
+  border-top: 1px solid #eef2ff;
 }
 
-/* Inner Content Styles */
+/* Inner content paragraphs */
 .inner-content p {
-  margin-bottom: 0.5rem;
-  line-height: 1.5;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1e293b;
+  margin-bottom: 0;
+  text-align: justify;
 }
 
-.inner-content strong {
-  color: #1f2937;
-}
-
-.external-link {
-  color: #4f46e5;
-  text-decoration: none;
-}
-
-.external-link:hover {
-  text-decoration: underline;
-}
-
-.subheading {
-  margin-bottom: 0.75rem;
-}
-
-.bullet-list {
-  list-style-type: disc;
-  list-style-position: inside;
-  margin-top: 0.5rem;
-  margin-bottom: 0.5rem;
-  padding-left: 0;
-}
-
-.bullet-list li {
-  margin-bottom: 0.25rem;
-  line-height: 1.5;
-}
-
-/* Page Footer */
-.page-footer {
-  margin-top: 2.5rem;
-  text-align: center;
-  font-size: 0.875rem;
-  color: #6b7280;
-  border-top: 1px solid #d1d5db;
-  padding-top: 1.5rem;
-}
-
-.page-footer p:first-child {
-  margin-bottom: 0.5rem;
-}
-
-/* Responsive Adjustments */
+/* For better readability on small screens */
 @media (max-width: 640px) {
   .accordion-trigger {
-    padding: 0.875rem 1rem;
+    padding: 16px 20px;
   }
   
   .trigger-title {
-    font-size: 1.125rem;
+    font-size: 1rem;
+    gap: 10px;
+  }
+  
+  .section-icon {
+    font-size: 1.25rem;
   }
   
   .body-inner {
-    padding: 1rem;
+    padding: 20px;
   }
   
-  .page-header h1 {
-    font-size: 1.875rem;
+  .inner-content p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+
+/* ========================================
+   PAGE FOOTER
+   ======================================== */
+.page-footer {
+  margin-top: 32px;
+  padding: 24px 20px;
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+  background: transparent;
+}
+
+.page-footer p {
+  font-size: 0.85rem;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.page-footer p:last-child {
+  margin-bottom: 0;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* ========================================
+   ADDITIONAL POLISH & ACCESSIBILITY
+   ======================================== */
+button.accordion-trigger:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 2px #14b8a6, 0 0 0 2px rgba(20, 184, 166, 0.2);
+  border-radius: 20px;
+}
+
+button.accordion-trigger:focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: -2px;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: subtle animation for content appearing */
+.body-expanded .body-inner {
+  animation: fadeSlideIn 0.25s ease-out;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* For very large screens, keep hero text comfortable */
+@media (min-width: 1400px) {
+  .hero-content1 {
+    max-width: 1000px;
   }
   
-  .header-subtitle {
-    font-size: 1rem;
+  .hero-heading1 {
+    font-size: 3.6rem;
   }
+  
+  .hero-text1 {
+    font-size: 1.2rem;
+  }
+}
+
+/* ========================================
+   EXISTING ICON STYLES (if any other icons appear)
+   ======================================== */
+/* These support any extra icons used inside sections (e.g., FaChartLine, etc.)
+   Not necessary for core, but good to have */
+.inner-content i, 
+.inner-content svg {
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+/* For any potential lists or additional formatting inside disclosure texts */
+.inner-content p + p {
+  margin-top: 12px;
+}
+
+.inner-content ul, 
+.inner-content ol {
+  margin: 12px 0 0 20px;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.inner-content li {
+  margin: 6px 0;
+}
+
+/* Keep the page background consistent */
+body {
+  background: #f8fafc;
 }
