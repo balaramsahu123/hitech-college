@@ -1,0 +1,55 @@
+.committee-table-container {
+  padding: 40px 20px;
+  background: #f5f7fa;
+}
+
+.table-title {
+  text-align: center;
+  color: #0f3b57; /* same blue */
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Wrapper for responsiveness */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table */
+.committee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.committee-table thead {
+  background: #b30000; /* your red */
+  color: #fff;
+}
+
+.committee-table th {
+  padding: 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+/* Body */
+.committee-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Row hover */
+.committee-table tbody tr:hover {
+  background: #f1f9ff;
+  transition: 0.3s;
+}
+
+/* Alternate row */
+.committee-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
