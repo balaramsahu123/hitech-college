@@ -51,7 +51,7 @@ const About = () => {
           {/* LEFT CARD */}
           <div className="director-card">
             <div className="director-icon">
-              <FaUser />
+              <img src="/image/chairman.jpeg" alt="" />
             </div>
             <h3> Mr. N. Nanda Rao</h3>
             <p>Director</p>
