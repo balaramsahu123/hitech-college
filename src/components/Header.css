@@ -402,8 +402,8 @@ marquee {
   .hamburger {
     display: flex;
     position: absolute;
-    right: 20px;
-    top: 15px;
+    left: 20px;   /* ✅ LEFT side */
+    right: auto; 
     left: auto;
   }
 

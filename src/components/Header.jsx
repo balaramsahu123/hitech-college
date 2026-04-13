@@ -142,7 +142,7 @@ const Header = () => {
           </div>
           <div className="top-bar">
             <div className="contact-info">
-              <span>📞 +91 1234 567 890</span>
+              <span>📞 9861039572</span>
               <span>✉️ info@hitechinstitute.edu</span>
             </div>
           </div>
@@ -179,12 +179,11 @@ const Header = () => {
                     href="/academic" 
                     onClick={handleAcademicClick}
                   >
-                    Academic <span className="dropdown-arrow">▼</span>
+                    Academic <span className="dropdown-arrow"></span>
                   </a>
-                  <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
+                   {/* <ul className={`dropdown-menu ${isAcademicOpen ? 'show' : ''}`}>
                     <li><a href="/courses" onClick={closeMenu} style={{color:'black'}}>Courses Offered</a></li>
                     
-                    {/* Admission Subdropdown */}
                     <li 
                       className={`subdropdown ${isAdmissionOpen ? 'active' : ''}`}
                       onMouseEnter={handleAdmissionMouseEnter}
@@ -205,7 +204,7 @@ const Header = () => {
                     <li><a href="/academic-calendar" onClick={closeMenu} style={{color:'black'}}>Academic Calendar</a></li>
                     <li><a href="/syllabus" onClick={closeMenu} style={{color:'black'}}>Syllabus</a></li>
                     <li><a href="/results" onClick={closeMenu} style={{color:'black'}}>Results</a></li>
-                  </ul>
+                  </ul>  */}
                 </li>
                 
                 <li><a href="/approvals" onClick={closeMenu}>Approvals</a></li>
