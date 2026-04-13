@@ -15,7 +15,9 @@ import {
   FaFacebook,
   FaTwitter,
   FaLinkedin,
-  FaInstagram
+  FaInstagram,
+  FaFilePdf,
+  FaTimes
 } from 'react-icons/fa';
 import { IoMdSchool } from 'react-icons/io';
 import { GiSmartphone } from 'react-icons/gi';
@@ -24,10 +26,25 @@ import '../css/Mandatory.css';
 const Mandatory = () => {
   // State to track which section is expanded (by index)
   const [expandedIndex, setExpandedIndex] = useState(null);
+  
+  // State for PDF modal
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
 
   // Toggle function: expands if clicked same section, else closes others and opens new one
   const toggleSection = (index) => {
     setExpandedIndex(expandedIndex === index ? null : index);
+  };
+
+  // Open PDF modal
+  const openPdfModal = () => {
+    setIsPdfModalOpen(true);
+    document.body.style.overflow = 'hidden'; 
+  };
+
+  // Close PDF modal
+  const closePdfModal = () => {
+    setIsPdfModalOpen(false);
+    document.body.style.overflow = 'auto'; 
   };
 
   // Data for all sections
@@ -37,7 +54,7 @@ const Mandatory = () => {
       icon: <FaUniversity className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Hi-tech Institute Of Information Technology was established on 15th August 1990 as a private self-financing institution. The institute is affiliated with State Technological University and holds NAAC Grade 'A' accreditation valid until 2028. AICTE approved since inception, the institute is located at 123 Education Avenue, Knowledge City, State - 400001, India. The official website is <a href="http://hitechjaypore.com" target="_blank" rel="noopener noreferrer"  style={{color:'black', textDecoration:'none'}}> hitechjaypore.com </a></p>
+          <p>Hi-tech Institute Of Information Technology was established on 15th August 1990 as a private self-financing institution. The institute is affiliated with State Technological University and holds NAAC Grade 'A' accreditation valid until 2028. AICTE approved since inception, the institute is located at 123 Education Avenue, Knowledge City, State - 400001, India. The official website is <a href="http://hitechjaypore.com" target="_blank" rel="noopener noreferrer" style={{color:'black', textDecoration:'none'}}> hitechjaypore.com </a></p>
         </div>
       )
     },
@@ -73,7 +90,7 @@ const Mandatory = () => {
       icon: <FaUsers className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Student life at Hi-tech Institute Of Information Technology  is vibrant with numerous clubs and societies including Technical Club (Coding, Robotics, Electronics, AI/ML), Cultural Club (Music, Dance, Drama, Fine Arts), Sports Club (Cricket, Football, Basketball, Volleyball, Badminton), Entrepreneurship Cell (Startup incubation, Business plan competitions), and Literary & Debate Society (Debates, Quizzes, Creative writing). Annual events include TECHNOVA 2025 national level technical fest (March 15-17), KALA UTSAV cultural fest (October 10-12), SPORTS MEET 2025 annual athletic meet (January 25-27), and ALUMNI MEET homecoming (December 28). Student support services include Career Counseling & Placement Cell, Mental Health & Wellness Center, Anti-Ragging Committee, Grievance Redressal Cell, and Women Empowerment Cell.</p>
+          <p>Student life at Hi-tech Institute Of Information Technology is vibrant with numerous clubs and societies including Technical Club (Coding, Robotics, Electronics, AI/ML), Cultural Club (Music, Dance, Drama, Fine Arts), Sports Club (Cricket, Football, Basketball, Volleyball, Badminton), Entrepreneurship Cell (Startup incubation, Business plan competitions), and Literary & Debate Society (Debates, Quizzes, Creative writing). Annual events include TECHNOVA 2025 national level technical fest (March 15-17), KALA UTSAV cultural fest (October 10-12), SPORTS MEET 2025 annual athletic meet (January 25-27), and ALUMNI MEET homecoming (December 28). Student support services include Career Counseling & Placement Cell, Mental Health & Wellness Center, Anti-Ragging Committee, Grievance Redressal Cell, and Women Empowerment Cell.</p>
         </div>
       )
     },
@@ -91,9 +108,7 @@ const Mandatory = () => {
       icon: <FaEnvelope className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Hi-tech Institute Of Information Technology
- is located at 123 Education Avenue, Knowledge City, State - 400001, India. Contact numbers: Admission Helpline +91-22-1234 5678, Academic Office +91-22-1234 5679, Placement Cell +91-22-1234 5680, Student Affairs +91-22-1234 5681. Email IDs: General Queries info@hotechjaypore.edu, Admissions admissions@hotechjeypore.edu, Placements placements@hitechjeypore.edu, Grievances grievance@ahitechjeypore.edu. Office hours are Monday to Friday 9:00 AM to 5:00 PM, Saturday 9:00 AM to 2:00 PM, Sunday closed. Connect with us on social media: Facebook /Hi-tech Institute Of Information Technology
-, Twitter @hitechjeypore_inst, LinkedIn /company/hitechjeypore-institute, Instagram @hitechjeypore_institute.</p>
+          <p>Hi-tech Institute Of Information Technology is located at 123 Education Avenue, Knowledge City, State - 400001, India. Contact numbers: Admission Helpline +91-22-1234 5678, Academic Office +91-22-1234 5679, Placement Cell +91-22-1234 5680, Student Affairs +91-22-1234 5681. Email IDs: General Queries info@hotechjaypore.edu, Admissions admissions@hotechjeypore.edu, Placements placements@hitechjeypore.edu, Grievances grievance@ahitechjeypore.edu. Office hours are Monday to Friday 9:00 AM to 5:00 PM, Saturday 9:00 AM to 2:00 PM, Sunday closed. Connect with us on social media: Facebook /Hi-tech Institute Of Information Technology, Twitter @hitechjeypore_inst, LinkedIn /company/hitechjeypore-institute, Instagram @hitechjeypore_institute.</p>
         </div>
       )
     }
@@ -106,15 +121,23 @@ const Mandatory = () => {
         <div className="hero-section1">
           <div className="hero-overlay1">
             <div className="hero-content1">
-              <h1 className="hero-heading1">Hi-tech Institute Of Information Technology </h1>
+              <h1 className="hero-heading1">Hi-tech Institute Of Information Technology</h1>
               <div className="hero-description1">
                 <p className="hero-text1">
-                  Established in 1990,Hi-tech Institute Of Information Technology   is a premier NAAC Grade 'A' accredited institution 
-                  dedicated to excellence in engineering, management, and research. With state-of-the-art infrastructure, 
-                  industry-aligned curriculum, and a vibrant campus community, we empower students to become future-ready 
-                  leaders. Our mandatory disclosures provide complete transparency about academic programs, admissions, 
-                  fees, research, student life, alumni network, and contact information — all in one place.
+                  Established in 1990, Hi-tech Institute Of Information Technology is a premier NAAC Grade 'A' accredited institution 
+                  dedicated to excellence in engineering, management, and research.
                 </p>
+              </div>
+              
+              {/* PDF Button */}
+              <div className="pdf-button-container">
+                <button 
+                  className="pdf-view-btn"
+                  onClick={openPdfModal}
+                >
+                  <FaFilePdf className="pdf-icon" />
+                  View Mandatory Disclosure Document
+                </button>
               </div>
             </div>
           </div>
@@ -156,7 +179,37 @@ const Mandatory = () => {
           ))}
         </div>
 
-       
+        {/* PDF Modal */}
+        {isPdfModalOpen && (
+          <div className="pdf-modal-overlay" onClick={closePdfModal}>
+            <div className="pdf-modal-container" onClick={(e) => e.stopPropagation()}>
+              {/* <div className="pdf-modal-header">
+                <h3>📄 Mandatory Disclosure Document</h3>
+                <button className="pdf-modal-close" onClick={closePdfModal}>
+                  <FaTimes />
+                </button>
+              </div> */}
+              <div className="pdf-modal-body">
+                <iframe
+                  src="/image/mandatory.pdf"
+                  title="Mandatory Disclosure Document"
+                  className="pdf-iframe"
+                  frameBorder="0"
+                >
+                  This browser does not support PDFs. Please download the PDF to view it.
+                </iframe>
+              </div>
+              <div className="pdf-modal-footer">
+                <a href="/image/mandatory.pdf" download className="pdf-download-btn">
+                  📥 Download PDF
+                </a>
+                <button className="pdf-close-btn" onClick={closePdfModal}>
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );
