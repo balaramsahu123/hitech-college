@@ -10,7 +10,8 @@ import './Gallery.css';
 const Gallery = () => {
   const [activeFilter, setActiveFilter] = useState('All');
 
-  const filters = ['All', 'Campus', 'Academic', 'Sports', 'Hostel'];
+  // const filters = ['All', 'Campus', 'Academic', 'Sports', 'Hostel'];
+  const filters = ['All', 'Campus', 'Academic', 'Hostel'];
 
   // Render the active component based on filter
   const renderActiveComponent = () => {
@@ -21,8 +22,8 @@ const Gallery = () => {
         return <Campus />;
       case 'Academic':
         return <Academic />;
-      case 'Sports':
-        return <SportsPage />;
+      // case 'Sports':
+      //   return <SportsPage />;
       case 'Hostel':
         return <HostelPage />;
       default:

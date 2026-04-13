@@ -1,4 +1,3 @@
-// Academic.jsx
 import React, { useState } from 'react';
 import './Academic.css';
 
@@ -6,23 +5,81 @@ const Academic = () => {
   const [selectedItem, setSelectedItem] = useState(null);
 
   const academicData = [
-    { id: 1, title: "Central Library", icon: "📚", description: "Well-stocked library with over 50,000 books, journals, and digital resources", color: "#764ba2", details: "Open 24/7 | 500+ Seats | Digital Section" },
-    { id: 2, title: "Smart Classroom", icon: "🏫", description: "Modern classrooms equipped with smart boards, projectors, and audio systems", color: "#f093fb", details: "AC Classrooms | 60 Seats | Smart Technology" },
-    { id: 3, title: "Computer Lab", icon: "💻", description: "Advanced computer laboratories with high-speed internet and latest software", color: "#4facfe", details: "200+ Systems | 24/7 Internet | Software Lab" },
-    { id: 4, title: "Science Lab", icon: "🔬", description: "Fully equipped science laboratories for practical learning", color: "#43e97b", details: "Modern Equipment | Safety Certified" },
-    { id: 5, title: "Lecture Hall", icon: "🎓", description: "Spacious lecture halls with 200+ seating capacity", color: "#f5576c", details: "AC Halls | Projector | Sound System" },
-    { id: 6, title: "Seminar Hall", icon: "🎤", description: "Conference and seminar facilities with audio-visual setup", color: "#a18cd1", details: "300 Capacity | Professional Setup" },
-    { id: 7, title: "Research Center", icon: "🔍", description: "Dedicated research centers for advanced studies", color: "#38f9d7", details: "PhD Programs | Research Guides" },
-    { id: 8, title: "Digital Classroom", icon: "📱", description: "E-learning enabled digital classrooms", color: "#f6d365", details: "Online Learning | Digital Resources" }
+    {
+      id: 1,
+      title: "Central Library",
+      media: "/Hii Tech pic/Hii Tech pic/9.webp",
+      description: "Well-stocked library with books and digital resources",
+      details: "Open 24/7 | 500+ Seats"
+    },
+    {
+      id: 2,
+      title: "Smart Classroom",
+      media: "/Hii Tech pic/Hii Tech pic/15.jpg",
+      description: "Modern classrooms with smart boards",
+      details: "AC | Projector | Smart Tech"
+    },
+    {
+      id: 3,
+      title: "Computer Lab",
+      media: "/Hii Tech pic/Hii Tech pic/16.jpg",
+      description: "Advanced computer labs with internet",
+      details: "200+ Systems | High Speed Net"
+    },
+    {
+      id: 4,
+      title: "Science Lab",
+      media: "/Hii Tech pic/Hii Tech pic/18.jpg",
+      description: "Fully equipped labs",
+      details: "Modern Equipment"
+    },
+    {
+      id: 5,
+      title: "Lecture Hall",
+      media: "/Hii Tech pic/Hii Tech pic/19.jpg",
+      description: "Spacious lecture halls",
+      details: "200+ Seats | AC"
+    },
+    {
+      id: 6,
+      title: "Seminar Hall",
+      media: "/Hii Tech pic/Hii Tech pic/20.jpg",
+      description: "Seminar & conference halls",
+      details: "AV Setup | 300 Capacity"
+    },
+    {
+      id: 7,
+      title: "Research Center",
+      media: "/Hii Tech pic/Hii Tech pic/22.jpg",
+      description: "Research facilities",
+      details: "PhD | Innovation"
+    },
+    {
+      id: 8,
+      title: "Digital Classroom",
+      media: "/Hii Tech pic/Hii Tech pic/28.jpg",
+      description: "E-learning enabled rooms",
+      details: "Online Learning"
+    },
+       {
+      id: 9,
+      title: "Digital Classroom",
+      media: "/Hii Tech pic/Hii Tech pic/17.jpg",
+      description: "E-learning enabled rooms",
+      details: "Online Learning"
+    }
   ];
 
   return (
     <div className="academic-page">
+
+      {/* HEADER */}
       <div className="academic-header">
         <h1>Academic Facilities</h1>
-        <p>World-class academic infrastructure for excellence in education</p>
+        <p>World-class academic infrastructure</p>
       </div>
 
+      {/* STATS */}
       <div className="academic-stats">
         <div className="stat-card">
           <span className="stat-number">50,000+</span>
@@ -38,36 +95,58 @@ const Academic = () => {
         </div>
       </div>
 
+      {/* GRID */}
       <div className="academic-grid">
         {academicData.map((item) => (
-          <div 
-            key={item.id} 
+          <div
+            key={item.id}
             className="academic-card"
             onClick={() => setSelectedItem(item)}
-            style={{ background: `linear-gradient(135deg, ${item.color}, ${item.color}dd)` }}
           >
-            <div className="academic-icon">{item.icon}</div>
-            <h3>{item.title}</h3>
-            <p>{item.description}</p>
-            <div className="academic-details">{item.details}</div>
-            <div className="academic-overlay">
-              <span>Click for Details</span>
+            {/* IMAGE */}
+            <div className="media-wrapper">
+              <img src={item.media} alt={item.title} />
             </div>
+
+            {/* OVERLAY */}
+            <div className="academic-overlay">
+              <span>Click to View</span>
+            </div>
+
+            {/* TEXT */}
+           
           </div>
         ))}
       </div>
 
+      {/* MODAL */}
       {selectedItem && (
-        <div className="academic-modal" onClick={() => setSelectedItem(null)}>
-          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-            <span className="modal-close" onClick={() => setSelectedItem(null)}>&times;</span>
-            <div className="modal-icon">{selectedItem.icon}</div>
-            <h3>{selectedItem.title}</h3>
-            <p>{selectedItem.description}</p>
-            <div className="modal-details">{selectedItem.details}</div>
+        <div
+          className="academic-modal"
+          onClick={() => setSelectedItem(null)}
+        >
+          <div
+            className="modal-content"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <span
+              className="modal-close"
+              onClick={() => setSelectedItem(null)}
+            >
+              &times;
+            </span>
+
+            <img
+              src={selectedItem.media}
+              alt={selectedItem.title}
+              className="modal-media"
+            />
+
+           
           </div>
         </div>
       )}
+
     </div>
   );
 };

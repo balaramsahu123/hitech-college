@@ -1,4 +1,3 @@
-// Campus.jsx
 import React, { useState } from 'react';
 import './Campus.css';
 
@@ -6,21 +5,54 @@ const Campus = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   const campusData = [
-    { id: 1, title: "Main Campus View", icon: "📸", description: "Beautiful view of our main campus building with modern architecture", color: "#667eea", location: "Main Building" },
-    { id: 2, title: "Campus Garden", icon: "🌳", description: "Peaceful garden areas for students to relax and study", color: "#43e97b", location: "North Campus" },
-    { id: 3, title: "Campus Entrance", icon: "🚪", description: "Grand entrance of the institute with security check", color: "#4facfe", location: "Main Gate" },
-    { id: 4, title: "Evening Campus", icon: "🌆", description: "Beautiful campus view during evening hours with lights", color: "#fa709a", location: "Central Plaza" },
-    { id: 5, title: "Campus Fountain", icon: "⛲", description: "Beautiful fountain at the center of campus", color: "#00f2fe", location: "Central Plaza" },
-    { id: 6, title: "Green Campus", icon: "🌿", description: "Eco-friendly campus with plenty of greenery", color: "#84fab0", location: "Entire Campus" }
+    {
+      id: 1,
+      title: "Campus View 1",
+      media: "/Hii Tech pic/Hii Tech pic/3.webp",
+      description: "Campus gallery image"
+    },
+    {
+      id: 2,
+      title: "Campus View 2",
+      media: "/Hii Tech pic/Hii Tech pic/4.webp",
+      description: "Campus gallery image"
+    },
+    {
+      id: 3,
+      title: "Campus View 3",
+      media: "/Hii Tech pic/Hii Tech pic/8.webp",
+      description: "Campus gallery image"
+    },
+    {
+      id: 4,
+      title: "Campus View 4",
+      media: "/Hii Tech pic/Hii Tech pic/10.webp",
+      description: "Campus gallery image"
+    },
+    {
+      id: 5,
+      title: "Campus View 5",
+      media: "/Hii Tech pic/Hii Tech pic/23.jpg",
+      description: "Campus gallery image"
+    },
+    {
+      id: 6,
+      title: "Campus View 6",
+      media: "/Hii Tech pic/Hii Tech pic/27.jpg",
+      description: "Campus gallery image"
+    }
   ];
 
   return (
     <div className="campus-page">
+
+      {/* HEADER */}
       <div className="campus-header">
         <h1>Campus Gallery</h1>
         <p>Explore our beautiful and vibrant campus</p>
       </div>
 
+      {/* STATS */}
       <div className="campus-stats">
         <div className="stat-card">
           <span className="stat-number">50+</span>
@@ -36,33 +68,54 @@ const Campus = () => {
         </div>
       </div>
 
+      {/* GRID */}
       <div className="campus-grid">
         {campusData.map((item) => (
-          <div 
-            key={item.id} 
+          <div
+            key={item.id}
             className="campus-card"
             onClick={() => setSelectedImage(item)}
-            style={{ background: `linear-gradient(135deg, ${item.color}, ${item.color}dd)` }}
           >
-            <div className="campus-icon">{item.icon}</div>
-            <h3>{item.title}</h3>
-            <p>{item.description}</p>
-            <div className="campus-location">📍 {item.location}</div>
-            <div className="campus-overlay">
-              <span>Click to View Details</span>
+            {/* IMAGE */}
+            <div className="media-wrapper">
+              <img src={item.media} alt={item.title} />
             </div>
+
+            {/* OVERLAY */}
+            <div className="campus-overlay">
+              <span>Click to View</span>
+            </div>
+
+            {/* TEXT */}
+            
           </div>
         ))}
       </div>
 
+      {/* MODAL */}
       {selectedImage && (
-        <div className="campus-modal" onClick={() => setSelectedImage(null)}>
-          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-            <span className="modal-close" onClick={() => setSelectedImage(null)}>&times;</span>
-            <div className="modal-icon">{selectedImage.icon}</div>
-            <h3>{selectedImage.title}</h3>
-            <p>{selectedImage.description}</p>
-            <div className="modal-location">📍 {selectedImage.location}</div>
+        <div
+          className="campus-modal"
+          onClick={() => setSelectedImage(null)}
+        >
+          <div
+            className="modal-content"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <span
+              className="modal-close"
+              onClick={() => setSelectedImage(null)}
+            >
+              &times;
+            </span>
+
+            <img
+              src={selectedImage.media}
+              alt={selectedImage.title}
+              className="modal-media"
+            />
+
+          
           </div>
         </div>
       )}

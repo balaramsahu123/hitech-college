@@ -257,3 +257,28 @@
     transform: translateY(0);
   }
 }
+/* CARD FIX */
+.allpage-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* IMAGE CONTAINER */
+.media-wrapper {
+  width: 100%;
+  height: 220px;   /* 🔥 FIXED HEIGHT */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* IMAGE */
+.media-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* 🔥 KEY FIX */
+  display: block;
+}

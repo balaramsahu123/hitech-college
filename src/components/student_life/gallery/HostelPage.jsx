@@ -1,4 +1,3 @@
-// HostelPage.jsx
 import React, { useState } from 'react';
 import './HostelPage.css';
 
@@ -6,22 +5,67 @@ const HostelPage = () => {
   const [selectedHostel, setSelectedHostel] = useState(null);
 
   const hostelData = [
-    { id: 1, title: "Boys Hostel", icon: "👨‍🎓", description: "Comfortable accommodation for boys with all modern amenities", color: "#fa709a", facilities: "Wi-Fi | AC Rooms | Common Room | 24/7 Security | Mess" },
-    { id: 2, title: "Girls Hostel", icon: "👩‍🎓", description: "Secure hostel for girls with 24/7 security and female wardens", color: "#fee140", facilities: "Wi-Fi | AC Rooms | Gym | CCTV | Study Room" },
-    { id: 3, title: "International Hostel", icon: "🌍", description: "Premium accommodation for international students", color: "#43e97b", facilities: "AC Rooms | Private Kitchen | Laundry | 24/7 Support" },
-    { id: 4, title: "Hostel Common Room", icon: "🎮", description: "Recreation area with indoor games and entertainment", color: "#f6d365", facilities: "TV | Indoor Games | Seating Area | WiFi" },
-    { id: 5, title: "Hostel Mess", icon: "🍲", description: "Hygienic dining facilities with nutritious meals", color: "#fda085", facilities: "Veg/Non-Veg | 4 Meals Daily | Hygienic Kitchen" },
-    { id: 6, title: "Hostel Garden", icon: "🌿", description: "Green spaces within hostel for relaxation", color: "#84fab0", facilities: "Sitting Area | Green Environment | Evening Walk" },
-    { id: 7, title: "Study Room", icon: "📖", description: "Quiet study areas available 24/7 in hostel", color: "#8fd3f4", facilities: "24/7 Access | WiFi | AC | Individual Study" }
+    {
+      id: 1,
+      title: "Boys Hostel",
+      media: "/Hii Tech pic/Hii Tech pic/6.webp",
+      description: "Comfortable accommodation for boys with all modern amenities",
+      facilities: "Wi-Fi | AC Rooms | Common Room | 24/7 Security | Mess"
+    },
+    {
+      id: 2,
+      title: "Girls Hostel",
+      media: "/Hii Tech pic/Hii Tech pic/7.webp",
+      description: "Secure hostel for girls with 24/7 security",
+      facilities: "Wi-Fi | AC Rooms | Gym | CCTV | Study Room"
+    },
+    {
+      id: 3,
+      title: "International Hostel",
+      media: "/Hii Tech pic/Hii Tech pic/25.jpg",
+      description: "Premium accommodation for international students",
+      facilities: "AC Rooms | Private Kitchen | Laundry | 24/7 Support"
+    },
+    {
+      id: 4,
+      title: "Common Room",
+      media: "/Hii Tech pic/Hii Tech pic/14.jpg",
+      description: "Recreation area with indoor games",
+      facilities: "TV | Indoor Games | Seating Area | WiFi"
+    },
+    {
+      id: 5,
+      title: "Hostel Mess",
+      media: "/Hii Tech pic/Hii Tech pic/26.jpg",
+      description: "Hygienic dining facilities",
+      facilities: "Veg/Non-Veg | 4 Meals Daily"
+    },
+    {
+      id: 6,
+      title: "Hostel Garden",
+      media: "/Hii Tech pic/Hii Tech pic/29.jpg",
+      description: "Green spaces for relaxation",
+      facilities: "Sitting Area | Garden"
+    },
+    {
+      id: 7,
+      title: "Study Room",
+      media: "/Hii Tech pic/Hii Tech pic/21.jpg",
+      description: "Quiet study areas",
+      facilities: "24/7 Access | WiFi | AC"
+    }
   ];
 
   return (
     <div className="hostelpage-container">
+
+      {/* HEADER */}
       <div className="hostelpage-header">
         <h1>Hostel Accommodation</h1>
         <p>Comfortable and secure hostel facilities with modern amenities</p>
       </div>
 
+      {/* STATS */}
       <div className="hostelpage-stats">
         <div className="stat-card">
           <span className="stat-number">2000+</span>
@@ -37,36 +81,62 @@ const HostelPage = () => {
         </div>
       </div>
 
+      {/* GRID */}
       <div className="hostelpage-grid">
         {hostelData.map((hostel) => (
-          <div 
-            key={hostel.id} 
+          <div
+            key={hostel.id}
             className="hostelpage-card"
             onClick={() => setSelectedHostel(hostel)}
-            style={{ background: `linear-gradient(135deg, ${hostel.color}, ${hostel.color}dd)` }}
           >
-            <div className="hostelpage-icon">{hostel.icon}</div>
-            <h3>{hostel.title}</h3>
-            <p>{hostel.description}</p>
-            <div className="hostelpage-facilities">{hostel.facilities}</div>
-            <div className="hostelpage-overlay">
-              <span>View Details</span>
+            {/* IMAGE */}
+            <div className="media-wrapper">
+              <img src={hostel.media} alt={hostel.title} />
             </div>
+
+            {/* OVERLAY */}
+            <div className="hostelpage-overlay">
+              <span>Click to View</span>
+            </div>
+
+            {/* TEXT */}
+            
           </div>
         ))}
       </div>
 
+      {/* MODAL */}
       {selectedHostel && (
-        <div className="hostelpage-modal" onClick={() => setSelectedHostel(null)}>
-          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-            <span className="modal-close" onClick={() => setSelectedHostel(null)}>&times;</span>
-            <div className="modal-icon">{selectedHostel.icon}</div>
-            <h3>{selectedHostel.title}</h3>
+        <div
+          className="hostelpage-modal"
+          onClick={() => setSelectedHostel(null)}
+        >
+          <div
+            className="modal-content"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <span
+              className="modal-close"
+              onClick={() => setSelectedHostel(null)}
+            >
+              &times;
+            </span>
+
+            <img
+              src={selectedHostel.media}
+              alt={selectedHostel.title}
+              className="modal-media"
+            />
+
+            {/* <h3>{selectedHostel.title}</h3>
             <p>{selectedHostel.description}</p>
-            <div className="modal-facilities">{selectedHostel.facilities}</div>
+            <div className="modal-facilities">
+              {selectedHostel.facilities}
+            </div> */}
           </div>
         </div>
       )}
+
     </div>
   );
 };
