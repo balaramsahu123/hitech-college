@@ -109,7 +109,9 @@ const Footer = () => {
 
         {/* Copyright Section */}
         <div className="footer-bottom">
-          <p>© 2026 Hi-tech Institute Of Information Technology . All rights reserved.</p>
+          <p>
+            © 2026 Pixizip Solution Pvt. limited  || All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
