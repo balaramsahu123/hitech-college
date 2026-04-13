@@ -8,6 +8,7 @@ import Academic from './pages/Academic';
 import Approvals from './pages/Approvals';
 
 import ClubCommittee from './pages/ClubCommittee';
+import AntiraggingCommitt from './pages/ClubAndCommitt/AntiraggingCommitt';
 import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -39,6 +40,7 @@ const App = () => {
             <Route path="/examination" element={<Examination />} />
 
             <Route path="/club-committee" element={<ClubCommittee />} />
+              <Route path="/antiragging-committee" element={<AntiraggingCommitt />} />
             <Route path="/student-life" element={<StudentLife />} />
 
             <Route path="/grievance" element={<Grievance />} />
