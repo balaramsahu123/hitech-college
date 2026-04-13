@@ -33,12 +33,14 @@ import Mandatory from './pages/Mandatory';
 // import FAQs from './pages/FAQs';
  import Contact from './pages/Contact';
 import './App.css';
+import ScrollToTop from './components/ScrollToTop'
 
 const App = () => {
   return (
     <Router>
       <div className="app">
         <Header />
+        <ScrollToTop />
         <main className="main-content" style={{minHeight:"20vh"}}>
           <Routes>
             <Route path="/" element={<Home />} />

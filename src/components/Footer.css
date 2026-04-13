@@ -506,3 +506,7 @@
     background: linear-gradient(135deg, #001a2f 0%, #002244 100%);
   }
 }
+.footer-credit {
+  color: #007bff;
+  font-weight: 600;
+}

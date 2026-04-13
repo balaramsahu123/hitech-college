@@ -9,7 +9,8 @@ import '../css/Home.css';
 
 const Home = () => {
 
-  const Counter = ({ target, suffix = "" }) => {
+  // Counter Component for numbers
+  const Counter = ({ target, suffix = "", duration = 1500 }) => {
     const [count, setCount] = useState(0);
     const [isVisible, setIsVisible] = useState(false);
     const counterRef = useRef(null);
@@ -19,9 +20,10 @@ const Home = () => {
         ([entry]) => {
           if (entry.isIntersecting) {
             setIsVisible(true);
+            observer.disconnect(); // Stop observing once visible
           }
         },
-        { threshold: 0.2 }
+        { threshold: 0.3 }
       );
 
       if (counterRef.current) {
@@ -35,8 +37,9 @@ const Home = () => {
       if (!isVisible) return;
 
       let start = 0;
-      const duration = 100;
-      const increment = target / (duration / 20);
+      const stepTime = 20; // milliseconds per step
+      const steps = duration / stepTime;
+      const increment = target / steps;
 
       const timer = setInterval(() => {
         start += increment;
@@ -46,13 +49,13 @@ const Home = () => {
         } else {
           setCount(Math.floor(start));
         }
-      }, 100);
+      }, stepTime);
 
       return () => clearInterval(timer);
-    }, [isVisible, target]);
+    }, [isVisible, target, duration]);
 
     return (
-      <h3 ref={counterRef}>
+      <h3 ref={counterRef} className="counter-value">
         {count}
         {suffix}
       </h3>
@@ -61,7 +64,7 @@ const Home = () => {
 
   return (
     <div className="home-page">
-      {/* Hero Section with Smooth Zoom & Scroll Background Slideshow */}
+      {/* Hero Section with Smooth Slideshow */}
       <section className="hero-section">
         <div className="hero-slideshow">
           <div className="slide active" style={{ backgroundImage: "url('/collegeimage/college1.jpg')" }}></div>
@@ -74,8 +77,6 @@ const Home = () => {
 
         <div className="container hero-container">
           <div className="hero-content">
-            
-
             <h1 className="hero-title">
               Shaping Futures <br />
               <span className="highlight">Through Excellence</span> <br />
@@ -89,13 +90,15 @@ const Home = () => {
 
             <div className="hero-buttons">
               <Link to="/contact">
-              <button className="btn btn-primary">
-                Apply Now →
-              </button></Link>
+                <button className="btn btn-primary">
+                  Apply Now →
+                </button>
+              </Link>
               <Link to="/about">
-              <button className="btn btn-secondary">
-                Learn More →
-              </button></Link>
+                <button className="btn btn-secondary">
+                  Learn More →
+                </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -119,7 +122,7 @@ const Home = () => {
 
             <div className="atc-about-card">
               <FaBriefcase className="atc-about-icon" />
-              <h3>90% Placement <Link to=""  style={{fontSize:'0.9rem'}}>T&C</Link></h3>
+              <h3>90% Placement <Link to="" style={{fontSize:'0.9rem'}}>T&C</Link></h3>
               <p>Top Companies Recruit</p>
             </div>
 
@@ -143,32 +146,29 @@ const Home = () => {
 
                 Today, we offer 15+ undergraduate and postgraduate programs, serve over 5,000 students, and boast a network of 50,000+ alumni across the globe. Our NAAC accreditation and consistent university rankings reflect our unwavering commitment to academic quality.
               </p>
-              {/* <p className="atc-about-text">
-                With state-of-the-art infrastructure, experienced faculty, and a student-centric
-                approach, we prepare our students for the challenges of tomorrow.
-              </p> */}
-             <Link to="/about">
-              <button className="atc-about-btn">
-                Read More →
-              </button></Link>
+              <Link to="/about">
+                <button className="atc-about-btn">
+                  Read More →
+                </button>
+              </Link>
             </div>
 
-            {/* RIGHT */}
+            {/* RIGHT - COUNTERS */}
             <div className="atc-about-right">
               <div className="atc-about-stat">
-                <h3>5000+</h3>
+                <Counter target={5000} suffix="+" duration={2000} />
                 <p>Students Enrolled</p>
               </div>
               <div className="atc-about-stat">
-                <h3>200+</h3>
+                <Counter target={200} suffix="+" duration={1500} />
                 <p>Faculty Members</p>
               </div>
               <div className="atc-about-stat">
-                <h3>90%</h3>
+                <Counter target={90} suffix="%" duration={1200} />
                 <p>Placement Rate</p>
               </div>
               <div className="atc-about-stat">
-                <h3>150+</h3>
+                <Counter target={150} suffix="+" duration={1500} />
                 <p>Recruiting Companies</p>
               </div>
             </div>
@@ -283,19 +283,19 @@ const Home = () => {
           </h2>
           <div className="atc-placement-grid">
             <div className="atc-placement-item">
-              <Counter target={5000} suffix="+" />
+              <Counter target={5000} suffix="+" duration={2000} />
               <p>Students Enrolled</p>
             </div>
             <div className="atc-placement-item">
-              <Counter target={200} suffix="+" />
+              <Counter target={200} suffix="+" duration={1500} />
               <p>Faculty Members</p>
             </div>
             <div className="atc-placement-item">
-              <Counter target={90} suffix="%" />
+              <Counter target={90} suffix="%" duration={1200} />
               <p>Placement Rate</p>
             </div>
             <div className="atc-placement-item">
-              <Counter target={150} suffix="+" />
+              <Counter target={150} suffix="+" duration={1500} />
               <p>Recruiting Companies</p>
             </div>
           </div>
@@ -306,8 +306,10 @@ const Home = () => {
       </section>
 
       <section className="testimonials">
-        <div style={{textAlign:'center'}}><p className="sub-title">TESTIMONIALS</p>
-        <h2>What Our Students Say</h2></div>
+        <div style={{textAlign:'center'}}>
+          <p className="sub-title">TESTIMONIALS</p>
+          <h2>What Our Students Say</h2>
+        </div>
         <div className="testimonial-container">
           {[
             {
@@ -391,9 +393,9 @@ const Home = () => {
           fosters innovation, and builds leaders.
         </p>
         <div className="cta-buttons">
-          {/* <button className="apply-btn">Apply Now</button> */}
           <Link to="/contact">
-          <button className="contact-btn">Contact Us</button></Link>
+            <button className="contact-btn">Contact Us</button>
+          </Link>
         </div>
       </section>
     </div>

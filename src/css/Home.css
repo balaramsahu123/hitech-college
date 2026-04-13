@@ -121,6 +121,7 @@
   font-size: clamp(36px, 5vw, 64px);
   font-weight: 700;
   line-height: 1.2;
+  margin-top: -10px;
   margin-bottom: 20px;
 }
 
@@ -1185,4 +1186,44 @@
   .sub-title {
     font-size: 12px;
   }
+}
+/* Counter Animation Styles */
+.counter-value {
+  display: inline-block;
+  animation: countUp 0.5s ease-out;
+}
+
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ensure stats have proper styling for counter */
+.atc-about-stat h3,
+.atc-placement-item h3 {
+  font-size: clamp(36px, 5vw, 52px);
+  color: #ff7a00;
+  margin-bottom: 10px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+/* For placement section counters */
+.atc-placement-item .counter-value {
+  font-size: clamp(36px, 5vw, 52px);
+  color: #ff7a00;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.atc-placement-item p {
+  margin-top: 10px;
+  color: #dbe6ef;
+  font-size: 14px;
 }
