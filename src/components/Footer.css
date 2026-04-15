@@ -1,4 +1,5 @@
- .main-footer {
+/* ================= FOOTER SECTION ================= */
+.main-footer {
   background: #0a2540;
   color: #fff;
   padding-top: 60px;
@@ -14,6 +15,7 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+/* Footer Columns */
 .footer-col h4 {
   font-size: 1.2rem;
   margin-bottom: 20px;
@@ -32,6 +34,7 @@
   background: #ff7a00;
 }
 
+/* Footer Logo */
 .footer-logo {
   display: flex;
   align-items: center;
@@ -57,6 +60,7 @@
   margin-bottom: 20px;
 }
 
+/* Social Links */
 .social-links {
   display: flex;
   gap: 15px;
@@ -80,6 +84,7 @@
   transform: translateY(-3px);
 }
 
+/* Working Hours */
 .working-hours {
   list-style: none;
   padding: 0;
@@ -96,6 +101,7 @@
   border-bottom: none;
 }
 
+/* Address */
 .footer-col address {
   font-style: normal;
   font-size: 0.85rem;
@@ -103,6 +109,7 @@
   color: #b0c4de;
 }
 
+/* Campus 360 Section */
 .campus-360 {
   text-align: center;
 }
@@ -140,6 +147,7 @@
   color: #fff;
 }
 
+/* Footer Bottom */
 .footer-bottom {
   text-align: center;
   padding: 20px;
@@ -147,46 +155,68 @@
   color: #6c8db0;
 }
 
+/* Responsive Footer */
 @media (max-width: 1024px) {
-  .footer-container { gap: 30px; }
-  .footer-logo h3 { font-size: 0.85rem; }
+  .footer-container {
+    gap: 30px;
+  }
+  
+  .footer-logo h3 {
+    font-size: 0.85rem;
+  }
 }
 
 @media (max-width: 900px) {
-  .footer-container { grid-template-columns: repeat(2, 1fr); gap: 35px; }
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
 }
 
 @media (max-width: 768px) {
-  .main-footer { padding-top: 50px; }
-  .footer-container { gap: 30px; }
-  .footer-col h4 { font-size: 1.1rem; }
-  .footer-logo img { width: 40px; height: 40px; }
+  .main-footer {
+    padding-top: 50px;
+  }
+  
+  .footer-container {
+    gap: 30px;
+  }
+  
+  .footer-col h4 {
+    font-size: 1.1rem;
+  }
+  
+  .footer-logo img {
+    width: 40px;
+    height: 40px;
+  }
 }
 
 @media (max-width: 550px) {
-  .footer-container { grid-template-columns: 1fr; gap: 30px; text-align: center; }
-  .footer-col h4::after { left: 50%; transform: translateX(-50%); }
-  .footer-logo { justify-content: center; }
-  .social-links { justify-content: center; }
-  .working-hours li { text-align: center; }
-  .campus-360 img { height: 150px; }
-}
-
-/* ============================================ */
-/* COUNTER VALUE STYLES */
-/* ============================================ */
-.counter-value {
-  display: inline-block;
-  animation: countUp 0.5s ease-out;
-}
-
-@keyframes countUp {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  
+  .footer-col h4::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .footer-logo {
+    justify-content: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .working-hours li {
+    text-align: center;
+  }
+  
+  .campus-360 img {
+    height: 150px;
   }
 }
