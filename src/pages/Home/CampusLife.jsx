@@ -318,32 +318,7 @@ function CampusLife() {
       </section>
 
       {/* Statistics Section */}
-      <section className="campus-stats" ref={statsRef}>
-        <div className="container">
-          <div className="stats-grid">
-            <div className="stat-card">
-              <FaUniversity className="stat-icon" />
-              <h3>{counters.acres}+</h3>
-              <p>Acres Campus</p>
-            </div>
-            <div className="stat-card">
-              <FaBook className="stat-icon" />
-              <h3>{counters.books}K+</h3>
-              <p>Books in Library</p>
-            </div>
-            <div className="stat-card">
-              <FaFlask className="stat-icon" />
-              <h3>{counters.labs}+</h3>
-              <p>Modern Labs</p>
-            </div>
-            <div className="stat-card">
-              <FaFutbol className="stat-icon" />
-              <h3>{counters.sports}+</h3>
-              <p>Sports Facilities</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Modal for fullscreen view */}
       {isModalOpen && selectedImage && (
