@@ -6,6 +6,7 @@ import { FaBookOpen, FaUniversity, FaBriefcase,
     FaGraduationCap, FaArrowRight } from "react-icons/fa";
 
 import '../css/Home.css';
+import NoticeSection from './Home/NoticeSection';
 
 const Home = () => {
 
@@ -176,70 +177,10 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="atc-notice-section">
-        <div className="atc-notice-container">
-          <h2 className="atc-notice-title">
-            Notices & Academic Calendar
-          </h2>
-          <div className="atc-notice-grid">
-            {/* LEFT - NOTICES */}
-            <div className="atc-notice-card">
-              <h3 className="atc-card-title">
-                <FaBell /> Latest Notices
-              </h3>
-              <div className="atc-notice-list">
-                <div className="atc-notice-item">
-                  <span>Apr 8, 2026</span>
-                  <p>End Semester Examination Schedule Released</p>
-                </div>
-                <div className="atc-notice-item active">
-                  <span>Apr 5, 2026</span>
-                  <p>Admission Open for Academic Year 2026-27</p>
-                </div>
-                <div className="atc-notice-item">
-                  <span>Apr 2, 2026</span>
-                  <p>Workshop on AI & Machine Learning — Register Now</p>
-                </div>
-                <div className="atc-notice-item">
-                  <span>Mar 28, 2026</span>
-                  <p>Annual Cultural Fest — Dates Announced</p>
-                </div>
-              </div>
-              <a href="#" className="atc-link">
-                View All Notices →
-              </a>
-            </div>
 
-            {/* RIGHT - CALENDAR */}
-            <div className="atc-notice-card">
-              <h3 className="atc-card-title">
-                <FaCalendarAlt /> Academic Calendar
-              </h3>
-              <div className="atc-calendar-list">
-                <div className="atc-calendar-item">
-                  <div className="month">April</div>
-                  <p>End Semester Examinations</p>
-                </div>
-                <div className="atc-calendar-item">
-                  <div className="month">May</div>
-                  <p>Summer Vacation Begins</p>
-                </div>
-                <div className="atc-calendar-item">
-                  <div className="month">June</div>
-                  <p>New Academic Session Starts</p>
-                </div>
-                <div className="atc-calendar-item">
-                  <div className="month">July</div>
-                  <p>Orientation & Induction Programs</p>
-                </div>
-              </div>
-              <a href="#" className="atc-link">
-                Full Calendar →
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <NoticeSection />
+
+      
 
       <section className="atc-facility">
         <div className="atc-facility-container">

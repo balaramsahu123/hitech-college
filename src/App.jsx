@@ -32,6 +32,7 @@ import Mandatory from './pages/Mandatory';
 // import Placement from './pages/Placement';
 // import FAQs from './pages/FAQs';
  import Contact from './pages/Contact';
+ import Notices from './components/acadamic_component/Notices';
 import './App.css';
 import ScrollToTop from './components/ScrollToTop'
 
@@ -66,6 +67,8 @@ const App = () => {
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
             <Route path="/Faculty" element={<Faculty />} />
+
+            <Route path="/notices" element={<Notices />} />
             
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 

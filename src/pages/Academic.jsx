@@ -4,7 +4,7 @@ import AcademicTabs from "../components/acadamic_component/AcademicTabs";
 import AcademicCalendar from "../components/acadamic_component/AcademicCalendar";
 import Notices from "../components/acadamic_component/Notices";
 import Syllabus from "../components/acadamic_component/Syllabus";
-import Reports from "../components/acadamic_component/Reports";
+import Department from "../components/acadamic_component/Department";
 
 const Academic = () => {
   const [activeTab, setActiveTab] = useState(0);
@@ -18,7 +18,7 @@ const Academic = () => {
       case 2:
         return <Syllabus />;
       case 3:
-        return <Reports />;
+        return <Department />;
       default:
         return null;
     }
