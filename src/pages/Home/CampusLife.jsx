@@ -257,7 +257,6 @@ function CampusLife() {
                       <div 
                         className="carousel-card" 
                         key={idx}
-                        onClick={() => openModal(image)}
                       >
                         <div className="card-image-full">
                           <img src={image.src} alt={image.alt} />

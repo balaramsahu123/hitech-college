@@ -40,7 +40,7 @@ const Footer = () => {
         <div className="footer-container">
           <div className="footer-col">
             <div className="footer-logo">
-              <img src="/logo.png" alt="Hi-Tech Institute Logo" />
+                <img src="/image/mainlogo.png" alt="" />
               <h3>Hi-Tech Institute of Information Technology</h3>
             </div>
             <p>Empowering future-ready professionals through innovation and ethical values.</p>

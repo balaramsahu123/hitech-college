@@ -103,7 +103,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.75));
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.642), rgba(0, 0, 0, 0.593));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -271,7 +271,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.75));
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.653), rgba(0, 0, 0, 0.642));
   display: flex;
   align-items: center;
   justify-content: center;
