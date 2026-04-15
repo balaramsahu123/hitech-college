@@ -6,6 +6,7 @@ const tabs = [
   "Notices",
   "Syllabus",
   "Our Departments",
+   "Courses" ,
 ];
 
 const AcademicTabs = ({ activeTab, setActiveTab }) => {
