@@ -158,8 +158,8 @@ const Header = () => {
           </div>
           <div className="top-bar">
             <div className="contact-info">
-              <span>📞 9861039572</span>
-              <span>✉️ info@hitechinstitute.edu</span>
+              <span>📞 7008716408</span>
+              <span>✉️ hiitjeypore@gmail.com</span>
             </div>
           </div>
         </div>
@@ -247,6 +247,7 @@ const Header = () => {
                     <li><Link to="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</Link></li>
                     <li><Link to="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</Link></li>
                     <li><Link to="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</Link></li>
+                    <li><Link to="/RtiCell" onClick={closeMenu} style={{color:'black'}}>RTI Cell</Link></li>
                   </ul>
                 </li>
                 

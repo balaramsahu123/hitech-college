@@ -28,7 +28,7 @@ const ScStDevlopmentComm = () => {
     },
     {
         id: 5,
-        name: "Mrs Sambedana Pani,",
+        name: "Mrs Sambedana Pani",
         designation: "Asst. Prof. HI-Tech Institute of Information & Technology,Jeypore",
         position: "Member",
     }
