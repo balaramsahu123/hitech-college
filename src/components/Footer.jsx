@@ -38,7 +38,7 @@ const Footer = () => {
               <span> Of Information Technology</span>
             </h3>
             <p className="footer-description">
-              Committed to providing quality education and fostering innovation since 1990. 
+              Committed to providing quality education and fostering innovation since 2000. 
               Building future leaders through academic excellence.
             </p>
           </div>
@@ -97,11 +97,11 @@ const Footer = () => {
               </li>
               <li>
                 <span className="contact-icon">📱</span>
-                <span>9861039572 , 9438236857</span>
+                <span> 7008716408</span>
               </li>
               <li>
                 <span className="contact-icon">✉️</span>
-                <a href="mailto:info@hitechinstitute.edu">info@hitechinstitute.edu</a>
+                <a href="mailto:hiitjeypore@gmail.com">hiitjeypore@gmail.com</a>
               </li>
             </ul>
           </div>

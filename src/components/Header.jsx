@@ -158,8 +158,8 @@ const Header = () => {
           </div>
           <div className="top-bar">
             <div className="contact-info">
-              <span>📞 9861039572</span>
-              <span>✉️ info@hitechinstitute.edu</span>
+              <span>📞 7008716408</span>
+              <span>✉️ hiitjeypore@gmail.com</span>
             </div>
           </div>
         </div>
