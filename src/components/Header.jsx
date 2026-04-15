@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { marqueeNewsItems, getMarqueeNewsString } from '../utils/Notice';
+
 import './Header.css';
 import { Link } from 'react-router-dom';
 
@@ -138,10 +140,7 @@ const Header = () => {
           <span className="news-label">📢 News:</span>
           <div className="news-ticker">
             <marquee behavior="scroll" direction="left" scrollamount="7">
-              students secured top ranks in university examinations | 
-              Annual Sports Meet — April 20-22, 2026 | 
-              Semester End Exam Schedule Released — Check Examination Page | 
-              Admissions Open for 2026-27
+              {getMarqueeNewsString()} {/* Use the imported function */}
             </marquee>
           </div>
         </div>
@@ -159,8 +158,8 @@ const Header = () => {
           </div>
           <div className="top-bar">
             <div className="contact-info">
-              <span>📞 9861039572</span>
-              <span>✉️ info@hitechinstitute.edu</span>
+              <span>📞 7008716408</span>
+              <span>✉️ hiitjeypore@gmail.com</span>
             </div>
           </div>
         </div>

@@ -27,13 +27,13 @@ const Contact = () => {
           <div className="contact-card">
             <FaPhoneAlt className="contact-icon" />
             <h3>Call Us</h3>
-            <p>+91 12345 67890<br />+91 98765 43210</p>
+            <p>7008716408</p>
           </div>
 
           <div className="contact-card">
             <FaEnvelope className="contact-icon" />
             <h3>Email Us</h3>
-            <p>info@college.edu<br />admissions@college.edu</p>
+            <p>hiitjeypore@gmail.com</p>
           </div>
 
         </div>
