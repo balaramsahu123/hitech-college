@@ -17,6 +17,7 @@ import ScStDevlopmentComm from './pages/ClubAndCommitt/ScStDevlopmentComm';
 import StudentsGrievanceRedressalCommittee from './pages/ClubAndCommitt/StudentsGrievanceRedressalCommittee';
 import AcademicCommittee from './pages/ClubAndCommitt/AcademicCommittee';
 import WomanHarassment from './pages/ClubAndCommitt/WomanHarassment';
+import RtiCell from './pages/ClubAndCommitt/RtiCell';
 import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -58,6 +59,7 @@ const App = () => {
               <Route path="/StudentsGrievanceRedressalCommittee" element={<StudentsGrievanceRedressalCommittee />} />
               <Route path="/AcademicCommittee" element={<AcademicCommittee />} />
               <Route path="/WomanHarassment" element={<WomanHarassment />} />
+              <Route path="/RtiCell" element={<RtiCell />} />
             
             
             <Route path="/student-life" element={<StudentLife />} />
