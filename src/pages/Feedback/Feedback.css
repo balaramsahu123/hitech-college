@@ -1,0 +1,98 @@
+.feedback-page {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* HERO */
+.feedback-hero {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* MAIN CONTENT */
+.feedback-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  gap: 40px;
+}
+
+/* LEFT IMAGE */
+.feedback-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.feedback-left img {
+  width: 80%;
+  max-width: 400px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RIGHT FORM */
+.feedback-right {
+  flex: 1;
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.feedback-right h1 {
+  margin-bottom: 10px;
+}
+
+.feedback-right p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* INPUTS */
+.feedback-right input,
+.feedback-right textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.feedback-right button {
+  width: 100%;
+  background: #ff7a00;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.feedback-right button:hover {
+  background: #e96b00;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .feedback-content {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .feedback-left img {
+    width: 60%;
+  }
+}

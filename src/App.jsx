@@ -29,7 +29,9 @@ import Mandatory from './pages/Mandatory';
 // import Disclosure from './pages/Disclosure';
 // import News from './pages/News';
  import Grievance from './pages/Grievance';
-// import Placement from './pages/Placement';
+import Placement from './pages/Placement';
+import FacultyFeedback from './pages/Feedback/FacultyFeedback';
+import StudentFeedback from './pages/Feedback/StudentFeedback';
 // import FAQs from './pages/FAQs';
  import Contact from './pages/Contact';
 import './App.css';
@@ -66,7 +68,10 @@ const App = () => {
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
             <Route path="/Faculty" element={<Faculty />} />
-            
+            <Route path="/placement" element={<Placement />} />
+            <Route path="/faculty-feedback" element={<FacultyFeedback />} />
+            <Route path="/student-feedback" element={<StudentFeedback />} />
+
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 
             

@@ -1,0 +1,83 @@
+.placement-page {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* OVERVIEW */
+.placement-overview {
+  background: linear-gradient(135deg, #ff7a00, #ffb347);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* TEAM */
+.placement-team {
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.team-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ACTIVITIES */
+.placement-activities {
+  padding: 40px;
+  background: #fff;
+  text-align: center;
+}
+
+.placement-activities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.placement-activities li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* COMPANIES */
+.placement-companies {
+  padding: 40px;
+  background: #f4f7fb;
+  text-align: center;
+}
+
+.company-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.company-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.company-card img {
+  width: 120px;
+  height: 60px;
+  object-fit: contain;
+}
