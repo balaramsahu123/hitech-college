@@ -85,6 +85,7 @@ const App = () => {
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
             <Route path="/Faculty" element={<Faculty />} />
+            <Route path="/faculty/mechanical" element={<Mechanical />} />
 
             <Route path="/placement" element={<Placement />} />
             <Route path="/faculty-feedback" element={<FacultyFeedback />} />
