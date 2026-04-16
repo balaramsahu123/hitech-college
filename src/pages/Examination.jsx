@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "../css/Examination.css";
 import { FaBell, FaUserTie, FaBookOpen, FaCalendarAlt, FaClock, FaCheckCircle } from "react-icons/fa";
 import NotificationsTab from "./examination/NotificationsTab";
@@ -6,7 +6,31 @@ import OfficialsTab from "./examination/OfficialsTab";
 import HandbookTab from "./examination/HandbookTab";
 
 const Examination = () => {
-  const [activeTab, setActiveTab] = useState("notifications");
+  // Get tab from URL hash or default to 'notifications'
+  const getTabFromHash = () => {
+    const hash = window.location.hash.slice(1); // Remove the # character
+    return hash && ['notifications', 'officials', 'handbook'].includes(hash) ? hash : 'notifications';
+  };
+
+  const [activeTab, setActiveTab] = useState(getTabFromHash());
+
+  // Update URL hash when tab changes
+  const handleTabChange = (tab) => {
+    setActiveTab(tab);
+    window.location.hash = tab;
+  };
+
+  // Listen for hash changes (browser back/forward buttons)
+  useEffect(() => {
+    const handleHashChange = () => {
+      setActiveTab(getTabFromHash());
+    };
+    
+    window.addEventListener('hashchange', handleHashChange);
+    
+    // Cleanup event listener on component unmount
+    return () => window.removeEventListener('hashchange', handleHashChange);
+  }, []);
 
   return (
     <div className="exam-page">
@@ -21,19 +45,19 @@ const Examination = () => {
       <div className="exam-tabs">
         <button 
           className={`exam-tab ${activeTab === 'notifications' ? 'active' : ''}`}
-          onClick={() => setActiveTab('notifications')}
+          onClick={() => handleTabChange('notifications')}
         >
           <FaBell /> Notifications
         </button>
         <button 
           className={`exam-tab ${activeTab === 'officials' ? 'active' : ''}`}
-          onClick={() => setActiveTab('officials')}
+          onClick={() => handleTabChange('officials')}
         >
           <FaUserTie /> Exam Officials
         </button>
         <button 
           className={`exam-tab ${activeTab === 'handbook' ? 'active' : ''}`}
-          onClick={() => setActiveTab('handbook')}
+          onClick={() => handleTabChange('handbook')}
         >
           <FaBookOpen /> Handbook
         </button>
@@ -45,7 +69,7 @@ const Examination = () => {
       {activeTab === 'handbook' && <HandbookTab />}
 
       {/* IMPORTANT INFORMATION BAR */}
-      <div className="exam-info-bar">
+      {/* <div className="exam-info-bar">
         <div className="info-item">
           <FaCalendarAlt />
           <div>
@@ -67,7 +91,7 @@ const Examination = () => {
             <p>Last date: April 10, 2026</p>
           </div>
         </div>
-      </div>
+      </div> */}
     </div>
   );
 };
