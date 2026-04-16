@@ -57,6 +57,7 @@ const Faculty = () => {
   const departments = ["All", ...new Set(facultyData.map(f => f.dept))];
 
   return (
+    
   <div className="faculty-page">
 
   <section className="faculty-hero">

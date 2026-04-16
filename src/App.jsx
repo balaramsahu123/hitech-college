@@ -19,11 +19,25 @@ import AcademicCommittee from './pages/ClubAndCommitt/AcademicCommittee';
 import WomanHarassment from './pages/ClubAndCommitt/WomanHarassment';
 import RtiCell from './pages/ClubAndCommitt/RtiCell';
 import Examination from './pages/Examination';
-// import FacultyStaff from './pages/FacultyStaff';
+//import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
 
 // import Clubs from './pages/Clubs';
 import Faculty from './pages/Faculty';
+import Mechanical from './pages/Faculty/Mechanical';
+import Electrical from './pages/Faculty/Electrical';
+import Civil from './pages/Faculty/Civil';
+import English from './pages/Faculty/English';
+import Mathematics from './pages/Faculty/Mathematics';
+import Electricalelctonics from './pages/Faculty/Electricalelctonics';
+import Electronics from './pages/Faculty/Electronics';
+import Computerscience from './pages/Faculty/Computerscience';
+import Etc from './pages/Faculty/Etc';
+import Aeie from './pages/Faculty/Aeie';
+import Physics from './pages/Faculty/Physics';
+import Chemistry from './pages/Faculty/Chemistry';
+
+
 import StudentLife from './pages/StudentLife';
 import Mandatory from './pages/Mandatory';
 // import Examination from './pages/Examination';
