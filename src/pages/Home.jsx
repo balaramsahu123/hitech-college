@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import CampusLife from './Home/CampusLife';
+import HeroSection from './Home/HeroSection';
 import { 
   FaBookOpen, FaUniversity, FaBriefcase, FaAward, FaBell, 
   FaCalendarAlt, FaHome, FaBook, FaDumbbell, FaFlask, 
@@ -70,7 +71,7 @@ const Home = () => {
   return (
     <div className="home-page">
       {/* Hero Section with new photo and tagline */}
-      <section className="hero-section">
+      {/* <section className="hero-section">
         <div className="hero-slideshow">
           <div className="slide active" style={{ backgroundImage: "url('/image/homeimage/hero.jpeg')" }}></div>
           <div className="slide" style={{ backgroundImage: "url('/image/homeimage/hero2.jpeg')" }}></div>
@@ -105,7 +106,10 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
+      <HeroSection />
+
+
 
       {/* About Section (Legacy) */}
       <section className="atc-about">
