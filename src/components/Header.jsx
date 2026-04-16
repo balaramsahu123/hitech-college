@@ -10,6 +10,7 @@ const Header = () => {
   const [isAdmissionOpen, setIsAdmissionOpen] = useState(false);
   const [isClubCommitteeOpen, setIsClubCommitteeOpen] = useState(false);
   const [isFeedbackOpen, setIsFeedbackOpen] = useState(false);
+  const [isFacultyOpen, setIsFacultyOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
 
   // Detect mobile screen
@@ -48,6 +49,7 @@ const Header = () => {
       setIsAdmissionOpen(false);
       setIsClubCommitteeOpen(false);
       setIsFeedbackOpen(false);
+      setIsFacultyOpen(false);
     }
   };
 
@@ -57,6 +59,7 @@ const Header = () => {
     setIsAdmissionOpen(false);
     setIsClubCommitteeOpen(false);
     setIsFeedbackOpen(false);
+    setIsFacultyOpen(false);
   };
 
   // Handle academic dropdown toggle for both mobile and desktop
@@ -147,7 +150,7 @@ const Header = () => {
 
     }
   };
-    // Handle Club & Committee mouse events for desktop
+  // Handle Club & Committee mouse events for desktop
   const handleFeedbackMouseEnter = () => {
     if (!isMobile) {
       setIsFeedbackOpen(true);
@@ -158,17 +161,39 @@ const Header = () => {
   };
 
 
+
   const handleClubCommitteeMouseLeave = () => {
     if (!isMobile) {
       setIsClubCommitteeOpen(false);
     }
   };
-  
- 
-  
+
+
+
   const handleFeedbackMouseLeave = () => {
     if (!isMobile) {
       setIsFeedbackOpen(false);
+    }
+  };
+  const handleFacultyMouseEnter = () => {
+    if (!isMobile) {
+      setIsFacultyOpen(true);
+      setIsAcademicOpen(false);
+      setIsClubCommitteeOpen(false);
+      setIsFeedbackOpen(false);
+    }
+  };
+
+  const handleFacultyMouseLeave = () => {
+    if (!isMobile) {
+      setIsFacultyOpen(false);
+    }
+  };
+
+  const handleFacultyClick = (e) => {
+    if (isMobile) {
+      e.preventDefault();
+      setIsFacultyOpen(!isFacultyOpen);
     }
   };
 
@@ -294,22 +319,38 @@ const Header = () => {
                     <li><Link to="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{ color: 'black' }}>Students Grievance Redressal Committee</Link></li>
                     <li><Link to="/AcademicCommittee" onClick={closeMenu} style={{ color: 'black' }}>Academic Committee</Link></li>
                     <li><Link to="/WomanHarassment" onClick={closeMenu} style={{ color: 'black' }}>Woman Harassment Committee</Link></li>
-
-                    <li><Link to="/antiragging-committee" onClick={closeMenu} style={{color:'black'}}>Antiragging Committee</Link></li>
-                    <li><Link to="/GrievenceCommittee" onClick={closeMenu} style={{color:'black'}}>Grievence Committee</Link></li>
-                    <li><Link to="/InstituteIndustryInteractionCell" onClick={closeMenu} style={{color:'black'}}>Institute Industry Interaction Cell</Link></li>
-                    <li><Link to="/Icc" onClick={closeMenu} style={{color:'black'}}>Internal Complaint Committee</Link></li>
-                    <li><Link to="/Iqac" onClick={closeMenu} style={{color:'black'}}>IQAC</Link></li>
-                    <li><Link to="/ScStDevlopmentComm" onClick={closeMenu} style={{color:'black'}}>SCST Development Committee</Link></li>
-                    <li><Link to="/StudentsGrievanceRedressalCommittee" onClick={closeMenu} style={{color:'black'}}>Students Grievance Redressal Committee</Link></li>
-                    <li><Link to="/AcademicCommittee" onClick={closeMenu} style={{color:'black'}}>Academic Committee</Link></li>
-                    <li><Link to="/WomanHarassment" onClick={closeMenu} style={{color:'black'}}>Woman Harassment Committee</Link></li>
-                    <li><Link to="/RtiCell" onClick={closeMenu} style={{color:'black'}}>RTI Cell</Link></li>
+                    <li><Link to="/RtiCell" onClick={closeMenu} style={{ color: 'black' }}>RTI Cell</Link></li>
 
                   </ul>
                 </li>
 
-                <li><Link to="/faculty" onClick={closeMenu}>Faculty & Staff</Link></li>
+                <li
+                  className={`dropdown ${isFacultyOpen ? 'active' : ''}`}
+                  onMouseEnter={handleFacultyMouseEnter}
+                  onMouseLeave={handleFacultyMouseLeave}
+                >
+                  <Link to="/" onClick={handleFacultyClick}>
+                    Faculty & Staff <span className="dropdown-arrow">▼</span>
+                  </Link>
+
+                  <ul className={`dropdown-menu ${isFacultyOpen ? 'show' : ''}`}>
+
+                    <li><Link to="/faculty/all" onClick={closeMenu} style={{ color: 'black' }}>All</Link></li>
+                    <li><Link to="/faculty/mechanical" onClick={closeMenu} style={{ color: 'black' }}>Mechanical Engineering</Link></li>
+                    <li><Link to="/faculty/electrical" onClick={closeMenu} style={{ color: 'black' }}>Electrical Engineering</Link></li>
+                    <li><Link to="/faculty/civil" onClick={closeMenu} style={{ color: 'black' }}>Civil Engineering</Link></li>
+                    <li><Link to="/faculty/mathematics" onClick={closeMenu} style={{ color: 'black' }}>Mathematics</Link></li>
+                    <li><Link to="/faculty/english" onClick={closeMenu} style={{ color: 'black' }}>English</Link></li>
+                    <li><Link to="/faculty/eee" onClick={closeMenu} style={{ color: 'black' }}>Electrical & Electronics Engineering</Link></li>
+                    <li><Link to="/faculty/electronics" onClick={closeMenu} style={{ color: 'black' }}>Electronics Engineering</Link></li>
+                    <li><Link to="/faculty/cse" onClick={closeMenu} style={{ color: 'black' }}>Computer Science Engineering</Link></li>
+                    <li><Link to="/faculty/etc" onClick={closeMenu} style={{ color: 'black' }}>E&TC</Link></li>
+                    <li><Link to="/faculty/physics" onClick={closeMenu} style={{ color: 'black' }}>Physics</Link></li>
+                    <li><Link to="/faculty/aeeie" onClick={closeMenu} style={{ color: 'black' }}>AE&IE</Link></li>
+                    <li><Link to="/faculty/chemistry" onClick={closeMenu} style={{ color: 'black' }}>Chemistry</Link></li>
+
+                  </ul>
+                </li>
                 <li><Link to="/student-life" onClick={closeMenu}>Student Life</Link></li>
                 <li><Link to="/examination" onClick={closeMenu}>Examination</Link></li>
                 <li><Link to="/placement" onClick={closeMenu}>Placement</Link></li>
@@ -328,7 +369,7 @@ const Header = () => {
                   <ul className={`dropdown-menu ${isFeedbackOpen ? 'show' : ''}`}>
                     <li><Link to="/faculty-feedback" onClick={closeMenu} style={{ color: 'black' }}>Faculty Feedback</Link></li>
                     <li><Link to="/student-feedback" onClick={closeMenu} style={{ color: 'black' }}>Student Feedback</Link></li>
-                    
+
                   </ul>
                 </li>
                 <li><Link to="/grievance" onClick={closeMenu}>Grievance</Link></li>

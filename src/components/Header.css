@@ -285,7 +285,7 @@ marquee {
   color: #000000;
   text-decoration: none;
   transition: all 0.3s ease;
-  font-size: 14px;
+  font-size: 10px;
   white-space: nowrap;
 }
 
@@ -948,4 +948,11 @@ marquee {
   position: sticky;
   top: 40px; /* height of news bar */
   z-index: 1500;
+}
+.dropdown-menu li a {
+  font-size: 13px !important;
+}
+.dropdown-menu {
+  max-height: 300px;
+  overflow-y: auto;
 }
