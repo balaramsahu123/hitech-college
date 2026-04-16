@@ -87,10 +87,16 @@ export const noticeTypeConfig = {
    MARQUEE NEWS DATA
 ========================= */
 export const marqueeNewsItems = [
-  "🎓 students secured top ranks in university examinations",
-  "🏆 Annual Sports Meet — April 20-22, 2026",
-  "📚 Semester End Exam Schedule Released — Check Examination Page",
-  "📢 Admissions Open for 2026-27"
+  "📢 B.Tech & Diploma Admission Open 2026-27",
+  "📚 Exam Schedule Released — Starts Jun 2026",
+  "🎓 Results Published — Check Online",
+  "💼 Placement Drive for Final Year Students",
+  "🏆 Annual Sports Meet — Register Now",
+  "📖 Library Timing Extended for Exams",
+  "🏅 Scholarship Apply Before May 15",
+  "📢 Industrial Visit for All Students",
+  "🎓 Alumni Meet on April 15",
+  "👨‍🏫 Guest Lecture on Career Guidance"
 ];
 
 // Marquee component ready JSX
@@ -99,87 +105,6 @@ export const marqueeNewsJSX = (
     {marqueeNewsItems.join(" | ")}
   </marquee>
 );
-
-/* =========================
-   LATEST NOTICES DATA
-========================= */
-export const latestNotices = [
-  {
-    id: "L1",
-    title: "End Semester Examination Schedule Released",
-    description: "Check the detailed examination schedule for all courses.",
-    date: "2026-04-08",
-    type: NOTICE_TYPES.EXAM,
-    link: "/examination",
-    isNew: true
-  },
-  {
-    id: "L2",
-    title: "Admission Open for Academic Year 2026-27",
-    description: "Applications are now open for all diploma and degree programs.",
-    date: "2026-04-05",
-    type: NOTICE_TYPES.ADMISSION,
-    link: "/admissions",
-    isNew: true
-  },
-  {
-    id: "L3",
-    title: "Workshop on AI & Machine Learning — Register Now",
-    description: "Industry experts will conduct a 3-day workshop on AI/ML technologies.",
-    date: "2026-04-02",
-    type: NOTICE_TYPES.WORKSHOP,
-    link: "#",
-    isNew: true
-  },
-  {
-    id: "L4",
-    title: "Annual Cultural Fest — Dates Announced",
-    description: "Join the biggest cultural celebration of the year.",
-    date: "2026-03-28",
-    type: NOTICE_TYPES.CULTURAL,
-    link: "#"
-  }
-];
-
-/* =========================
-   ACADEMIC CALENDAR DATA
-========================= */
-export const academicCalendars = [
-  {
-    id: "CAL1",
-    title: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2025-26",
-    noticeDate: "2025-12-16",
-    events: [
-      {
-        title: "Closing of attendance",
-        date: "2026-05-18"
-      },
-      {
-        title: "Tentative Date of Publication of Results",
-        date: "2026-08-30"
-      }
-    ],
-    downloadLink: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
-    session: "2025-26"
-  },
-  {
-    id: "CAL2",
-    title: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2026-27",
-    noticeDate: "2025-12-16",
-    events: [
-      {
-        title: "Closing of attendance",
-        date: "2026-05-18"
-      },
-      {
-        title: "Tentative Date of Publication of Results",
-        date: "2026-08-30"
-      }
-    ],
-    downloadLink: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
-    session: "2026-27"
-  }
-];
 
 /* =========================
    MAIN NOTICE DATA
@@ -243,9 +168,21 @@ export const notices = [
     date: "2026-04-15",
     link: "#",
     isNew: true
-  },
-  // Adding latest notices to main notices array
-  ...latestNotices.map(notice => ({ ...notice, id: notice.id }))
+  }
+];
+
+/* =========================
+   ACADEMIC CALENDAR DATA
+========================= */
+export const academicCalendars = [
+  {
+    id: "CAL1",
+    title: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2025-26",
+    noticeDate: "2025-12-16",
+   
+    downloadLink: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
+    session: "2025-26"
+  }
 ];
 
 /* =========================
@@ -255,13 +192,6 @@ export const notices = [
 // Get notices by type
 export const getNoticesByType = (type) => {
   return notices.filter((notice) => notice.type === type);
-};
-
-// Get latest notices (from the latestNotices array)
-export const getLatestNotices = (limit = 5) => {
-  return [...latestNotices]
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, limit);
 };
 
 // Get all notices sorted by date
