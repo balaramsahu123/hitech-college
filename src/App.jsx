@@ -24,18 +24,18 @@ import Examination from './pages/Examination';
 
 // import Clubs from './pages/Clubs';
 import Faculty from './pages/Faculty';
-import Mechanical from './pages/Faculty/Mechanical';
-import Electrical from './pages/Faculty/Electrical';
-import Civil from './pages/Faculty/Civil';
-import English from './pages/Faculty/English';
-import Mathematics from './pages/Faculty/Mathematics';
-import Electricalelctonics from './pages/Faculty/Electricalelctonics';
-import Electronics from './pages/Faculty/Electronics';
-import Computerscience from './pages/Faculty/Computerscience';
-import Etc from './pages/Faculty/Etc';
-import Aeie from './pages/Faculty/Aeie';
-import Physics from './pages/Faculty/Physics';
-import Chemistry from './pages/Faculty/Chemistry';
+import Mechanical from './pages/faculty/Mechanical';
+import Electrical from './pages/faculty/Electrical';
+import Civil from './pages/faculty/Civil';
+import English from './pages/faculty/English';
+import Mathematics from './pages/faculty/Mathematics';
+import Electricalelctonics from './pages/faculty/Electricalelctonics';
+import Electronics from './pages/faculty/Electronics';
+import Computerscience from './pages/faculty/Computerscience';
+import Etc from './pages/faculty/Etc';
+import Aeie from './pages/faculty/Aeie';
+import Physics from './pages/faculty/Physics';
+import Chemistry from './pages/faculty/Chemistry';
 
 
 import StudentLife from './pages/StudentLife';
@@ -84,9 +84,21 @@ const App = () => {
             <Route path="/contact" element={<Contact />} /> 
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
-            <Route path="/Faculty" element={<Faculty />} />
+          <Route path="/Faculty" element={<Faculty />} />
             <Route path="/faculty/mechanical" element={<Mechanical />} />
+            <Route path="/faculty/electrical" element={<Electrical />} />
+            <Route path="/faculty/civil" element={<Civil />} />
+            <Route path="/faculty/english" element={<English />} />
+            <Route path="/faculty/mathematics" element={<Mathematics />} />
+            <Route path="/faculty/electricalelctonics" element={<Electricalelctonics />} />
+            <Route path="/faculty/electronics" element={<Electronics />} />
+            <Route path="/faculty/cse" element={<Computerscience />} />
+            <Route path="/faculty/etc" element={<Etc />} />
+            <Route path="/faculty/ae&ie" element={<Aeie />} />
+            <Route path="/faculty/physics" element={<Physics />} />
+            <Route path="/faculty/chemistry" element={<Chemistry />} />
 
+            
             <Route path="/placement" element={<Placement />} />
             <Route path="/faculty-feedback" element={<FacultyFeedback />} />
             <Route path="/student-feedback" element={<StudentFeedback />} />

@@ -329,24 +329,23 @@ const Header = () => {
                   onMouseEnter={handleFacultyMouseEnter}
                   onMouseLeave={handleFacultyMouseLeave}
                 >
-                  <Link to="/" onClick={handleFacultyClick}>
+                  <Link to="/faculty" onClick={handleFacultyClick}>
                     Faculty & Staff <span className="dropdown-arrow">▼</span>
                   </Link>
 
                   <ul className={`dropdown-menu ${isFacultyOpen ? 'show' : ''}`}>
 
-                    <li><Link to="/faculty/all" onClick={closeMenu} style={{ color: 'black' }}>All</Link></li>
                     <li><Link to="/faculty/mechanical" onClick={closeMenu} style={{ color: 'black' }}>Mechanical Engineering</Link></li>
                     <li><Link to="/faculty/electrical" onClick={closeMenu} style={{ color: 'black' }}>Electrical Engineering</Link></li>
                     <li><Link to="/faculty/civil" onClick={closeMenu} style={{ color: 'black' }}>Civil Engineering</Link></li>
                     <li><Link to="/faculty/mathematics" onClick={closeMenu} style={{ color: 'black' }}>Mathematics</Link></li>
                     <li><Link to="/faculty/english" onClick={closeMenu} style={{ color: 'black' }}>English</Link></li>
-                    <li><Link to="/faculty/eee" onClick={closeMenu} style={{ color: 'black' }}>Electrical & Electronics Engineering</Link></li>
+                    <li><Link to="/faculty/electricalelctonics" onClick={closeMenu} style={{ color: 'black' }}>Electrical & Electronics Engineering</Link></li>
                     <li><Link to="/faculty/electronics" onClick={closeMenu} style={{ color: 'black' }}>Electronics Engineering</Link></li>
                     <li><Link to="/faculty/cse" onClick={closeMenu} style={{ color: 'black' }}>Computer Science Engineering</Link></li>
                     <li><Link to="/faculty/etc" onClick={closeMenu} style={{ color: 'black' }}>E&TC</Link></li>
                     <li><Link to="/faculty/physics" onClick={closeMenu} style={{ color: 'black' }}>Physics</Link></li>
-                    <li><Link to="/faculty/aeeie" onClick={closeMenu} style={{ color: 'black' }}>AE&IE</Link></li>
+                    <li><Link to="/faculty/ae&ie" onClick={closeMenu} style={{ color: 'black' }}>AE&IE</Link></li>
                     <li><Link to="/faculty/chemistry" onClick={closeMenu} style={{ color: 'black' }}>Chemistry</Link></li>
 
                   </ul>
