@@ -8,7 +8,7 @@
   background: #1f4b6e;
   color: #fff;
   text-align: center;
-  padding: 90px 20px;
+  padding: 70px 20px; /* slightly reduced for better balance */
 }
 
 .faculty-hero h1 {
@@ -32,7 +32,8 @@
 .faculty-controls {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  align-items: center; /* ✅ important fix */
+  gap: 25px; /* improved spacing */
   padding: 30px 20px;
   background: #f5f6f8;
   flex-wrap: wrap;
@@ -54,6 +55,23 @@
   max-width: 100%;
 }
 
+/* ✅ HANDBOOK BUTTON STYLE */
+.faculty-controls a {
+  padding: 12px 18px;
+  background: #ff7a00;
+  color: #fff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.faculty-controls a:hover {
+  background: #e96b00;
+  transform: translateY(-2px);
+}
+
 /* ===== TOP FACULTY ===== */
 .top-faculty {
   display: flex;
@@ -61,7 +79,7 @@
   gap: 40px;
   padding: 20px 40px;
   background: #f5f6f8;
-  flex-wrap: nowrap; /* keep in one row */
+  flex-wrap: nowrap;
 }
 
 /* ===== FIX TOP FACULTY CARD SIZE ===== */
@@ -83,7 +101,7 @@
   background: #f5f6f8;
 }
 
-/* ===== NEW: ADMIN GRID (FIXED ISSUE) ===== */
+/* ===== ADMIN GRID ===== */
 .admin-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -149,7 +167,6 @@
   margin-bottom: 4px;
 }
 
-/* ✅ UPDATED SKILL STYLE (PROFESSIONAL) */
 .skill {
   font-size: 13px;
   color: #374151;

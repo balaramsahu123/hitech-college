@@ -57,36 +57,54 @@ const Faculty = () => {
   const departments = ["All", ...new Set(facultyData.map(f => f.dept))];
 
   return (
-    <div className="faculty-page">
+  <div className="faculty-page">
 
-      <section className="faculty-hero">
-        <h1>Faculty & Staff</h1>
-        <p>Meet our distinguished faculty members and staff</p>
-        <div className="underline"></div>
-      </section>
+  <section className="faculty-hero">
+    <h1>Faculty & Staff</h1>
+    <p>Meet our distinguished faculty members and staff</p>
+    <div className="underline"></div>
+  </section>
 
-      <div className="faculty-controls">
-        <input
-          type="text"
-          placeholder="Search by name or department..."
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-        />
+  <div className="faculty-controls">
+    <input
+      type="text"
+      placeholder="Search by name or department..."
+      value={search}
+      onChange={(e) => setSearch(e.target.value)}
+    />
 
-        <select value={filter} onChange={(e) => setFilter(e.target.value)}>
-          {departments.map((d, i) => (
-            <option key={i}>{d}</option>
-          ))}
-        </select>
-      </div>
+    <select value={filter} onChange={(e) => setFilter(e.target.value)}>
+      {departments.map((d, i) => (
+        <option key={i}>{d}</option>
+      ))}
+    </select>
+
+    {/* ✅ HANDBOOK BUTTON ADDED (NO CHANGES ABOVE) */}
+    <a
+      href="/handbook_pdf/FACULTY-HANDBOOK.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{
+        padding: "12px 18px",
+        background: "#ff7a00",
+        color: "#fff",
+        borderRadius: "10px",
+        textDecoration: "none",
+        fontWeight: "600"
+      }}
+    >
+      📘 Handbook
+    </a>
+
+  </div>
 
       {/* PRINCIPAL + VP */}
       <div className="top-faculty">
         <div className="faculty-card">
           <div className="avatar">PR</div>
-          <h3>Dr. Principal Name</h3>
+          <h3>Dr. Deepak Ranjan Dash</h3>
           <span className="role">Principal</span>
-          <p className="dept">Qualification: PhD</p>
+          <p className="dept"> M-Tech,PhD</p>
           <p className="skill">
             "Our institution is committed to excellence in education and holistic student development."
           </p>
@@ -174,42 +192,7 @@ const Faculty = () => {
     <p className="dept">Library Services</p>
   </div>
 </div>
-{/* 📘 FACULTY HANDBOOK */}
-<div className="faculty-hero" style={{ padding: "40px 20px" }}>
-  <h2>Faculty Handbook</h2>
-  <div className="underline"></div>
-</div>
 
-<div className="faculty-grid">
-  <div className="faculty-card" style={{ maxWidth: "500px", margin: "auto" }}>
-    <div className="avatar">📘</div>
-    <h3>Faculty Handbook</h3>
-    <span className="role">Guidelines & Policies</span>
-    <p className="dept">
-      Hi-Tech Institute of Information & Technology
-    </p>
-    <p className="skill">
-      View complete handbook including roles, responsibilities, policies, and academic guidelines.
-    </p>
-
-    <a
-      href="/handbook_pdf/FACULTY-HANDBOOK.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-      style={{
-        display: "inline-block",
-        marginTop: "5px",
-        padding: "5px 10px",
-        background: "#007bff",
-        color: "#fff",
-        borderRadius: "8px",
-        textDecoration: "none"
-      }}
-    >
-      📥 View / Download Handbook
-    </a>
-  </div>
-</div>
       {/* ✅ FACULTY SECTION ADDED */}
       <div className="faculty-hero" style={{ padding: "40px 20px" }}>
         <h2>Faculty Members</h2>
