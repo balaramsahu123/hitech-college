@@ -4,7 +4,11 @@ import {
   FaCalendarAlt,
   FaGraduationCap,
   FaMoneyBillWave,
-  FaBriefcase
+  FaBriefcase,
+  FaNewspaper,
+  FaFileDownload,
+  FaChalkboardTeacher,
+  FaMusic
 } from "react-icons/fa";
 
 /* =========================
@@ -16,7 +20,11 @@ export const NOTICE_TYPES = {
   EXAM: "exam",
   ADMISSION: "admission",
   EVENT: "event",
-  PLACEMENT: "placement"
+  PLACEMENT: "placement",
+  NEWS: "news",
+  ACADEMIC: "academic",
+  WORKSHOP: "workshop",
+  CULTURAL: "cultural"
 };
 
 /* =========================
@@ -52,8 +60,51 @@ export const noticeTypeConfig = {
     label: "Placement",
     icon: <FaBriefcase />,
     color: "#2c3e50"
+  },
+  news: {
+    label: "News",
+    icon: <FaNewspaper />,
+    color: "#e67e22"
+  },
+  academic: {
+    label: "Academic",
+    icon: <FaChalkboardTeacher />,
+    color: "#1abc9c"
+  },
+  workshop: {
+    label: "Workshop",
+    icon: <FaGraduationCap />,
+    color: "#e84393"
+  },
+  cultural: {
+    label: "Cultural",
+    icon: <FaMusic />,
+    color: "#fd79a8"
   }
 };
+
+/* =========================
+   MARQUEE NEWS DATA
+========================= */
+export const marqueeNewsItems = [
+  "📢 B.Tech & Diploma Admission Open 2026-27",
+  "📚 Exam Schedule Released — Starts Jun 2026",
+  "🎓 Results Published — Check Online",
+  "💼 Placement Drive for Final Year Students",
+  "🏆 Annual Sports Meet — Register Now",
+  "📖 Library Timing Extended for Exams",
+  "🏅 Scholarship Apply Before May 15",
+  "📢 Industrial Visit for All Students",
+  "🎓 Alumni Meet on April 15",
+  "👨‍🏫 Guest Lecture on Career Guidance"
+];
+
+// Marquee component ready JSX
+export const marqueeNewsJSX = (
+  <marquee behavior="scroll" direction="left" scrollamount="7">
+    {marqueeNewsItems.join(" | ")}
+  </marquee>
+);
 
 /* =========================
    MAIN NOTICE DATA
@@ -108,6 +159,29 @@ export const notices = [
     type: NOTICE_TYPES.GENERAL,
     date: "2025-03-01",
     link: "#"
+  },
+  {
+    id: 7,
+    title: "University Achievements",
+    description: marqueeNewsItems.join(" | "),
+    type: NOTICE_TYPES.NEWS,
+    date: "2026-04-15",
+    link: "#",
+    isNew: true
+  }
+];
+
+/* =========================
+   ACADEMIC CALENDAR DATA
+========================= */
+export const academicCalendars = [
+  {
+    id: "CAL1",
+    title: "REVISED ACADEMIC CALENDAR OF DIPLOMA AND PDIS COURSE FOR THE SESSION 2025-26",
+    noticeDate: "2025-12-16",
+   
+    downloadLink: "/Acadamic_pdf/ACADEMIC_CALENDAR.pdf",
+    session: "2025-26"
   }
 ];
 
@@ -120,14 +194,49 @@ export const getNoticesByType = (type) => {
   return notices.filter((notice) => notice.type === type);
 };
 
-// Get latest notices
-export const getLatestNotices = (limit = 5) => {
-  return [...notices]
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, limit);
+// Get all notices sorted by date
+export const getAllNoticesSorted = (limit = null) => {
+  const sorted = [...notices].sort((a, b) => new Date(b.date) - new Date(a.date));
+  return limit ? sorted.slice(0, limit) : sorted;
 };
 
 // Get only new notices
 export const getNewNotices = () => {
   return notices.filter((notice) => notice.isNew);
+};
+
+// Get marquee news as string
+export const getMarqueeNewsString = () => {
+  return marqueeNewsItems.join(" | ");
+};
+
+// Get formatted marquee with custom speed/direction
+export const getMarqueeNews = (scrollAmount = 7, direction = "left") => {
+  return (
+    <marquee behavior="scroll" direction={direction} scrollamount={scrollAmount}>
+      {getMarqueeNewsString()}
+    </marquee>
+  );
+};
+
+// Get academic calendars
+export const getAcademicCalendars = () => {
+  return academicCalendars;
+};
+
+// Get academic calendar by session
+export const getAcademicCalendarBySession = (session) => {
+  return academicCalendars.find(calendar => calendar.session === session);
+};
+
+// Format date helper
+export const formatDate = (dateString) => {
+  const options = { year: 'numeric', month: 'long', day: 'numeric' };
+  return new Date(dateString).toLocaleDateString(undefined, options);
+};
+
+// Format date short (e.g., "Apr 8, 2026")
+export const formatDateShort = (dateString) => {
+  const options = { year: 'numeric', month: 'short', day: 'numeric' };
+  return new Date(dateString).toLocaleDateString(undefined, options);
 };

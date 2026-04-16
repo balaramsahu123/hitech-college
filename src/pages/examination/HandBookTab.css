@@ -1,0 +1,524 @@
+/* HandBookTab.css - Updated with Smooth Animations */
+
+.handbook-tab-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Student Handbook Card */
+.handbook-student-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.handbook-student-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Academic Guidelines Card */
+.handbook-exam-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.handbook-exam-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Header */
+.handbook-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 25px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-bottom: 1px solid #eef2f6;
+}
+
+.handbook-header-icon {
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.handbook-header-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Student Handbook Content */
+.handbook-student-content {
+  padding: 25px;
+}
+
+/* Info Section */
+.handbook-info-section {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.handbook-icon-large {
+  font-size: 70px;
+  color: #e74c3c;
+}
+
+.handbook-description {
+  flex: 1;
+}
+
+.handbook-description-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.handbook-description-text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 12px 0;
+}
+
+.handbook-meta-info {
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+  color: #888;
+}
+
+.handbook-meta-info span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Sections Container */
+.handbook-sections-container {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.handbook-sections-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2c3e50;
+}
+
+.handbook-section-item {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.handbook-section-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.handbook-section-heading {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #667eea;
+}
+
+.handbook-section-content {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-line;
+}
+
+/* Action Buttons */
+.handbook-action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+}
+
+.handbook-view-btn,
+.handbook-download-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.handbook-view-btn {
+  background: #3498db;
+  color: white;
+}
+
+.handbook-view-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.handbook-download-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.handbook-download-btn:hover {
+  background: #229954;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+/* Academic Guidelines List - Clickable Items */
+.handbook-exam-list {
+  padding: 10px 0;
+}
+
+.handbook-exam-item {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.handbook-exam-item:last-child {
+  border-bottom: none;
+}
+
+/* Clickable Header */
+.handbook-exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.handbook-exam-header:hover {
+  background: #f8f9fa;
+}
+
+.handbook-exam-info {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex: 1;
+}
+
+.handbook-exam-icon {
+  font-size: 28px;
+  color: #667eea;
+  min-width: 40px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.handbook-exam-header:hover .handbook-exam-icon {
+  transform: scale(1.05);
+}
+
+.handbook-exam-details {
+  flex: 1;
+}
+
+.handbook-exam-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #2c3e50;
+  transition: color 0.3s ease;
+}
+
+.handbook-exam-header:hover .handbook-exam-title {
+  color: #667eea;
+}
+
+/* Toggle Icon */
+.handbook-toggle-icon {
+  font-size: 20px;
+  color: #667eea;
+  transition: transform 0.3s ease;
+}
+
+/* Content Wrapper - Smooth Animation */
+.handbook-exam-content-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out, padding 0.3s ease;
+  background: #fafafa;
+}
+
+.handbook-exam-content-wrapper.open {
+  max-height: 800px;
+  transition: max-height 0.5s ease-in;
+}
+
+.handbook-exam-content {
+  padding: 20px 25px 25px 68px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  border-top: 1px solid #e8e8e8;
+}
+
+.handbook-exam-content p {
+  margin: 8px 0;
+  line-height: 1.7;
+}
+
+.handbook-exam-content .bullet-point {
+  margin-left: 20px;
+  position: relative;
+  color: #444;
+}
+
+.handbook-exam-content .bullet-point::before {
+  content: "•";
+  color: #667eea;
+  font-weight: bold;
+  position: absolute;
+  left: -15px;
+}
+
+/* PDF Modal Styles */
+.handbook-pdf-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: handbookFadeIn 0.3s ease;
+}
+
+@keyframes handbookFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.handbook-pdf-modal-content {
+  width: 90%;
+  height: 90%;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: handbookSlideIn 0.3s ease;
+}
+
+@keyframes handbookSlideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.handbook-pdf-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.handbook-pdf-modal-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.handbook-pdf-modal-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.handbook-pdf-modal-close:hover {
+  transform: scale(1.1);
+}
+
+.handbook-pdf-viewer-container {
+  flex: 1;
+  overflow: auto;
+  background: #f5f5f5;
+}
+
+.handbook-pdf-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.handbook-pdf-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 20px;
+  background: #f8f9fa;
+  border-top: 1px solid #e0e0e0;
+}
+
+.handbook-pdf-download-btn,
+.handbook-pdf-close-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.handbook-pdf-download-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.handbook-pdf-download-btn:hover {
+  background: #229954;
+}
+
+.handbook-pdf-close-btn {
+  background: #95a5a6;
+  color: white;
+}
+
+.handbook-pdf-close-btn:hover {
+  background: #7f8c8d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .handbook-tab-wrapper {
+    padding: 15px;
+  }
+  
+  .handbook-card-header {
+    padding: 15px 20px;
+  }
+  
+  .handbook-header-title {
+    font-size: 18px;
+  }
+  
+  .handbook-header-icon {
+    font-size: 22px;
+  }
+  
+  .handbook-student-content {
+    padding: 20px;
+  }
+  
+  .handbook-info-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .handbook-description-title {
+    font-size: 20px;
+  }
+  
+  .handbook-meta-info {
+    justify-content: center;
+  }
+  
+  .handbook-action-buttons {
+    flex-direction: column;
+  }
+  
+  .handbook-view-btn,
+  .handbook-download-btn {
+    justify-content: center;
+  }
+  
+  .handbook-exam-header {
+    padding: 15px 20px;
+  }
+  
+  .handbook-exam-info {
+    gap: 12px;
+  }
+  
+  .handbook-exam-icon {
+    font-size: 24px;
+    min-width: 32px;
+  }
+  
+  .handbook-exam-title {
+    font-size: 16px;
+  }
+  
+  .handbook-exam-content {
+    padding: 15px 20px 15px 52px;
+  }
+  
+  .handbook-toggle-icon {
+    font-size: 18px;
+  }
+  
+  .handbook-pdf-modal-content {
+    width: 95%;
+    height: 95%;
+  }
+  
+  .handbook-pdf-modal-title {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .handbook-exam-content {
+    padding: 12px 15px 12px 45px;
+  }
+  
+  .handbook-exam-content .bullet-point {
+    margin-left: 10px;
+  }
+}

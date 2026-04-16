@@ -1,335 +1,528 @@
-/* Common styles for all components - Add to each component's CSS file */
+/* ============================================ */
+/* ALLPAGE GALLERY CSS */
+/* ============================================ */
 
-/* AllPage.css, Campus.css, Academic.css, Sports.css, Hostel.css */
-.allpage-container,
-.campus-container,
-.academic-container,
-.sports-container,
-.hostel-container {
-  animation: fadeIn 0.3s ease;
+.allpage-container {
+  padding: 40px 5%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  min-height: 100vh;
 }
 
-.allpage-header,
-.campus-header,
-.academic-header,
-.sports-header,
-.hostel-header {
+/* Header */
+.allpage-header {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 30px;
 }
 
-.allpage-header h2,
-.campus-header h2,
-.academic-header h2,
-.sports-header h2,
-.hostel-header h2 {
-  color: #1a2a6c;
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
+.allpage-header h2 {
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
 }
 
-.allpage-header p,
-.campus-header p,
-.academic-header p,
-.sports-header p,
-.hostel-header p {
+.allpage-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: #ff7a00;
+  border-radius: 2px;
+}
+
+.allpage-header p {
   color: #666;
+  font-size: 1rem;
+  margin-top: 20px;
 }
 
-/* Stats Cards */
-.campus-stats,
-.academic-stats,
-.sports-stats,
-.hostel-stats {
+/* Stats Bar */
+.allpage-stats {
   display: flex;
   justify-content: center;
-  gap: 2rem;
-  margin-bottom: 2rem;
-  flex-wrap: wrap;
+  margin-bottom: 40px;
 }
 
-.stat-card {
-  background: white;
-  padding: 1rem 2rem;
-  border-radius: 15px;
-  text-align: center;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-
-.stat-number {
-  display: block;
-  font-size: 2rem;
-  font-weight: bold;
-  color: #b21f1f;
-}
-
-.stat-label {
-  color: #666;
-  font-size: 0.9rem;
-}
-
-/* Grid Layouts */
-.allpage-grid,
-.campus-grid,
-.academic-grid,
-.sports-grid,
-.hostel-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.5rem;
-}
-
-/* Cards */
-.allpage-card,
-.campus-card,
-.academic-card,
-.sports-card,
-.hostel-card {
-  position: relative;
-  border-radius: 15px;
-  padding: 2rem;
-  text-align: center;
-  cursor: pointer;
-  overflow: hidden;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-
-.allpage-card:hover,
-.campus-card:hover,
-.academic-card:hover,
-.sports-card:hover,
-.hostel-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
-}
-
-.allpage-icon,
-.campus-icon,
-.academic-icon,
-.sports-icon,
-.hostel-icon {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-}
-
-.allpage-card h3,
-.campus-card h3,
-.academic-card h3,
-.sports-card h3,
-.hostel-card h3 {
-  color: white;
-  margin-bottom: 0.5rem;
-}
-
-.allpage-card p,
-.campus-card p,
-.academic-card p,
-.sports-card p,
-.hostel-card p {
-  color: rgba(255,255,255,0.9);
-  margin-bottom: 1rem;
-  line-height: 1.4;
-  font-size: 0.9rem;
-}
-
-.allpage-category,
-.campus-location,
-.academic-details,
-.sports-facilities,
-.hostel-facilities {
-  display: inline-block;
-  background: rgba(255,255,255,0.2);
-  padding: 0.3rem 1rem;
-  border-radius: 20px;
-  font-size: 0.8rem;
-  color: white;
-}
-
-/* Overlay */
-.allpage-overlay,
-.campus-overlay,
-.academic-overlay,
-.sports-overlay,
-.hostel-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0,0,0,0.8);
+.stat-item {
   display: flex;
   align-items: center;
-  justify-content: center;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.allpage-card:hover .allpage-overlay,
-.campus-card:hover .campus-overlay,
-.academic-card:hover .academic-overlay,
-.sports-card:hover .sports-overlay,
-.hostel-card:hover .hostel-overlay {
-  opacity: 1;
-}
-
-.allpage-overlay span,
-.campus-overlay span,
-.academic-overlay span,
-.sports-overlay span,
-.hostel-overlay span {
-  color: white;
-  font-size: 1rem;
+  gap: 10px;
+  background: #fff;
+  padding: 10px 25px;
+  border-radius: 50px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  color: #ff7a00;
   font-weight: 600;
 }
 
-/* Modal */
-.allpage-modal,
-.campus-modal,
-.academic-modal,
-.sports-modal,
-.hostel-modal {
-  position: fixed;
+.stat-item svg {
+  font-size: 1.2rem;
+}
+
+/* Grid Layout */
+.allpage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Card */
+.allpage-card {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+}
+
+.allpage-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  border-color: #ff7a00;
+}
+
+.media-wrapper {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.media-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.allpage-card:hover .media-wrapper img {
+  transform: scale(1.1);
+}
+
+.card-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ff7a00;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Overlay */
+.allpage-overlay {
+  position: absolute;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0,0,0,0.9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-  animation: fadeIn 0.3s ease;
-}
-
-.modal-content {
-  background: white;
-  padding: 2rem;
-  border-radius: 20px;
-  text-align: center;
-  max-width: 400px;
-  width: 90%;
-  position: relative;
-}
-
-.modal-close {
-  position: absolute;
-  top: 10px;
-  right: 20px;
-  font-size: 2rem;
-  cursor: pointer;
-  color: #999;
-}
-
-.modal-close:hover {
-  color: #b21f1f;
-}
-
-.modal-icon {
-  font-size: 4rem;
-  margin-bottom: 1rem;
-}
-
-.modal-content h3 {
-  color: #1a2a6c;
-  margin-bottom: 0.5rem;
-}
-
-.modal-category,
-.modal-location,
-.modal-details,
-.modal-facilities {
-  margin-top: 1rem;
-  padding: 0.5rem;
-  background: #f0f0f0;
-  border-radius: 10px;
-  color: #333;
-  font-size: 0.9rem;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-/* CARD FIX */
-.allpage-card {
-  background: #fff;
-  border-radius: 15px;
-  padding: 15px;
-  text-align: center;
-  cursor: pointer;
-  overflow: hidden;
-}
-
-/* IMAGE CONTAINER */
-.media-wrapper {
-  width: 100%;
-  height: 220px;   /* 🔥 FIXED HEIGHT */
-  overflow: hidden;
-  border-radius: 10px;
-}
-
-/* IMAGE */
-.media-wrapper img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;   /* 🔥 KEY FIX */
-  display: block;
-}
-/* ===== MODAL BACKGROUND ===== */
-.campus-modal,
-.hostelpage-modal,
-.academic-modal {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.85);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-}
-
-/* ===== MODAL BOX ===== */
-.modal-content {
-  background: #fff;
-  padding: 15px;
-  border-radius: 15px;
-  max-width: 90vw;      /* 🔥 BIG FIX */
-  max-height: 90vh;     /* 🔥 BIG FIX */
-  width: auto;
-  height: auto;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.7));
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  position: relative;
-  overflow: hidden;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 3;
 }
 
-/* ===== IMAGE FIX ===== */
+.allpage-card:hover .allpage-overlay {
+  opacity: 1;
+}
+
+.expand-icon {
+  font-size: 2rem;
+  color: #ff7a00;
+}
+
+.allpage-overlay span {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Card Info */
+.card-info {
+  padding: 15px;
+  text-align: center;
+  background: #fff;
+}
+
+.card-info h4 {
+  font-size: 1rem;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.card-info p {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+/* ================= MODAL STYLES ================= */
+.allpage-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(15px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-container {
+  position: relative;
+  width: 90%;
+  max-width: 1200px;
+  max-height: 90vh;
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.modal-close-btn:hover {
+  background: #ff7a00;
+  transform: rotate(90deg);
+}
+
+.modal-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.modal-nav:hover {
+  background: #ff7a00;
+}
+
+.modal-nav.prev {
+  left: 20px;
+}
+
+.modal-nav.next {
+  right: 20px;
+}
+
+.modal-content-wrapper {
+  display: flex;
+  flex-direction: row;
+  max-height: 90vh;
+}
+
+.modal-image-section {
+  flex: 1.2;
+  position: relative;
+  background: #000;
+  min-height: 500px;
+}
+
 .modal-media {
-  max-width: 100%;
-  max-height: 80vh;     /* 🔥 IMPORTANT */
-  object-fit: contain;  /* 🔥 SHOW FULL IMAGE */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-image-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+.modal-category {
+  background: #ff7a00;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.modal-info-section {
+  flex: 0.8;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  overflow-y: auto;
+}
+
+.modal-info-section h3 {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+}
+
+.modal-description {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.modal-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #f8f9fa;
   border-radius: 10px;
 }
 
-/* ===== CLOSE BUTTON ===== */
-.modal-close {
-  position: absolute;
-  top: 10px;
-  right: 15px;
-  font-size: 24px;
+.detail-item strong {
+  font-size: 0.8rem;
+  color: #888;
+  min-width: 70px;
+}
+
+.detail-item span {
+  font-size: 0.9rem;
+  color: #1a1a2e;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
   cursor: pointer;
-  color: #333;
-  z-index: 10;
+  transition: all 0.3s ease;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.action-btn.like {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.action-btn.like.active {
+  background: #ff7a00;
+  color: #fff;
+}
+
+.action-btn.like.active svg {
+  color: #fff;
+}
+
+.action-btn.share {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.modal-counter {
+  text-align: center;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .allpage-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .allpage-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .modal-content-wrapper {
+    flex-direction: column;
+  }
+  
+  .modal-image-section {
+    min-height: 350px;
+    max-height: 350px;
+  }
+  
+  .modal-info-section {
+    max-height: 40vh;
+    padding: 25px;
+  }
+  
+  .modal-info-section h3 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .allpage-container {
+    padding: 30px 5%;
+  }
+  
+  .allpage-header h2 {
+    font-size: 2rem;
+  }
+  
+  .allpage-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .media-wrapper {
+    height: 220px;
+  }
+  
+  .modal-nav {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+  
+  .modal-nav.prev {
+    left: 10px;
+  }
+  
+  .modal-nav.next {
+    right: 10px;
+  }
+  
+  .modal-close-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+    top: 10px;
+    right: 10px;
+  }
+  
+  .modal-info-section {
+    padding: 20px;
+  }
+  
+  .modal-info-section h3 {
+    font-size: 1.2rem;
+  }
+  
+  .modal-description {
+    font-size: 0.9rem;
+  }
+  
+  .modal-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .media-wrapper {
+    height: 200px;
+  }
+  
+  .modal-image-section {
+    min-height: 250px;
+    max-height: 250px;
+  }
+  
+  .modal-info-section {
+    padding: 15px;
+  }
+  
+  .modal-info-section h3 {
+    font-size: 1rem;
+  }
+  
+  .modal-description {
+    font-size: 0.8rem;
+  }
+  
+  .detail-item strong {
+    font-size: 0.7rem;
+    min-width: 60px;
+  }
+  
+  .detail-item span {
+    font-size: 0.8rem;
+  }
+  
+  .action-btn {
+    padding: 8px;
+    font-size: 0.8rem;
+  }
 }

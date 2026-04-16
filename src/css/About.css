@@ -1,16 +1,17 @@
-/* ===== GLOBAL ===== */
+/* ============================================ */
+/* ABOUT PAGE CSS */
+/* ============================================ */
+
 .about-page {
-  font-family: 'Poppins', 'Segoe UI', sans-serif;
-  color: #2d2d2d;
   overflow-x: hidden;
 }
 
-/* ===== HERO ===== */
+/* ================= HERO SECTION ================= */
 .about-hero {
-  background: linear-gradient(135deg, #4a0e2e, #6b1d3f);
-  color: white;
+  background: linear-gradient(135deg, #1a3a4f 0%, #0f2c3d 100%);
+  padding: 80px 20px;
   text-align: center;
-  padding: 100px 20px;
+  color: #fff;
 }
 
 .about-hero h1 {
@@ -19,342 +20,566 @@
 }
 
 .about-hero p {
-  font-size: 1.2rem;
-  margin-bottom: 20px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 .underline {
-  width: 70px;
-  height: 4px;
-  background: #d4af37;
-  margin: auto;
+  width: 60px;
+  height: 3px;
+  background: #ff7a00;
+  margin: 20px auto 0;
   border-radius: 2px;
 }
 
-/* ===== HISTORY ===== */
+/* ================= HISTORY SECTION ================= */
 .about-history {
-  background: #f5f6f8;
-  padding: 20px 20px;
-  display: flex;
-  justify-content: center;
+  padding: 80px 5%;
+  background: #ffffff;
 }
 
 .history-container {
-  max-width: 850px;
-  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
 }
 
-.section-tag {
-  font-size: 1.1rem;
-  letter-spacing: 2px;
-  color: #d4af37;
-  margin-bottom: 10px;
-  display: inline-block;
-  font-weight: 600;
+.history-content {
+  text-align: left;
 }
 
 .history-title {
-  font-size: 2.8rem;
-  color: #4a0e2e;
-  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin: 15px 0 20px;
 }
 
 .history-text {
-  font-size: 1.05rem;
-  color: #6b7280;
-  line-height: 1.9;
+  color: #555;
+  line-height: 1.7;
   margin-bottom: 20px;
-  text-align: justify;
+  font-size: 0.95rem;
 }
 
-/* ===== DIRECTOR SECTION - FIXED MIDDLE LAYOUT ===== */
+/* Floating Image Card */
+.history-image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.floating-image-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  animation: float 3s ease-in-out infinite;
+  transition: all 0.3s ease;
+}
+
+.floating-image-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+  animation-play-state: paused;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating-image-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.floating-image-card:hover img {
+  transform: scale(1.1);
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #fff;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.floating-image-card:hover .image-overlay {
+  transform: translateY(0);
+}
+
+.overlay-icon {
+  font-size: 1.2rem;
+  color: #ff7a00;
+}
+
+.image-overlay span {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ================= CHAIRMAN SECTION ================= */
 .about-director {
-  background: #f2f4f7;
-  padding: 30px 20px;
+  padding: 80px 5%;
 }
 
 .director-container {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
+  gap: 50px;
   align-items: center;
-  justify-content: center;
-  gap: 60px;
-  flex-wrap: wrap;
 }
 
-/* Director Card - Fixed styling */
 .director-card {
-  background: #ffffff;
-  border-radius: 20px;
+  flex: 0.8;
   text-align: center;
-  width: 280px;
-  padding: 30px 20px;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 15px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  overflow: hidden;
+  position: relative;
 }
 
 .director-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+  border-color: #ff7a00;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
 }
 
-/* Director Image Container */
-.director-icon {
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
+.director-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 350px;
   overflow: hidden;
-  background: linear-gradient(135deg, #4a0e2e, #6b1d3f);
+  cursor: pointer;
+}
+
+.director-image-wrapper img {
+  width: 80%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.director-card:hover .director-image-wrapper img {
+  transform: scale(1.1);
+}
+
+.director-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.75));
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: 10px;
-  border: 4px solid #d4af37;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
 }
 
-.director-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.director-card:hover .director-overlay {
+  opacity: 1;
 }
 
-.director-card h3 {
-  font-size: 1.4rem;
-  color: #1f4b6e;
-  margin: 10px 0 5px;
-  font-weight: 700;
-}
-
-.director-card p {
+.director-overlay h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
   color: #ff7a00;
-  font-weight: 600;
-  font-size: 1rem;
+}
+
+.director-overlay p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.director-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.director-info h3 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
   margin-bottom: 5px;
 }
 
-/* Director Content - Right Side */
-.director-content {
-  flex: 1;
-  max-width: 600px;
-}
-
-.director-content .section-tag {
+.director-info p {
   color: #ff7a00;
   font-weight: 600;
-  letter-spacing: 1px;
+}
+
+.director-content {
+  flex: 1.2;
+}
+
+.director-content .quote-icon {
+  font-size: 2rem;
+  color: #ff7a00;
   margin-bottom: 15px;
-}
-
-.director-content h2 {
-  font-size: 2.2rem;
-  color: #1f4b6e;
-  margin: 10px 0 25px;
-  font-weight: 700;
-  position: relative;
-  display: inline-block;
-}
-
-.director-content h2::after {
-  content: '';
-  position: absolute;
-  bottom: -10px;
-  left: 0;
-  width: 60px;
-  height: 3px;
-  background: #d4af37;
-  border-radius: 2px;
+  opacity: 0.5;
 }
 
 .director-content p {
-  color: #4a5568;
-  line-height: 1.9;
+  color: #555;
+  line-height: 1.7;
   margin-bottom: 20px;
-  font-size: 1rem;
-  text-align: justify;
+  font-size: 0.95rem;
 }
 
-.director-content p:last-of-type {
-  font-style: italic;
-  color: #1f4b6e;
-  font-weight: 500;
-  border-left: 3px solid #d4af37;
-  padding-left: 20px;
+.signature {
   margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  font-style: italic;
+  color: #1a1a2e;
 }
 
-/* ===== MISSION & VISION ===== */
-.about-mv {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  padding: 20px 20px;
+/* ================= PRINCIPAL SECTION ================= */
+.about-principal {
+  padding: 80px 5%;
   background: #ffffff;
-  flex-wrap: wrap;
+}
+
+.principal-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  flex-direction: row-reverse;
+}
+
+.principal-card {
+  flex: 0.8;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  overflow: hidden;
+  position: relative;
+}
+
+.principal-card:hover {
+  border-color: #ff7a00;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.principal-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.principal-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.principal-card:hover .principal-image-wrapper img {
+  transform: scale(1.1);
+}
+
+.principal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.75));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.principal-card:hover .principal-overlay {
+  opacity: 1;
+}
+
+.principal-overlay h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #ff7a00;
+}
+
+.principal-overlay p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.principal-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.principal-info h3 {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.principal-info p {
+  color: #ff7a00;
+  font-weight: 600;
+}
+
+.principal-content {
+  flex: 1.2;
+}
+
+.principal-content .quote-icon {
+  font-size: 2rem;
+  color: #ff7a00;
+  margin-bottom: 15px;
+  opacity: 0.5;
+}
+
+.principal-content p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+/* ================= MISSION & VISION ================= */
+.about-mv {
+  background: transparent;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .mv-card {
-  background: #f8f9fc;
-  padding: 45px 40px;
+  background: rgba(255, 255, 255, 0.334);
+  backdrop-filter: blur(10px);
+  padding: 35px;
   border-radius: 20px;
-  width: 500px;
-  max-width: 100%;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
   transition: all 0.3s ease;
-  border: 1px solid #eef2f6;
+  border: 1px solid rgba(31, 29, 29, 0.81);
 }
 
 .mv-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-  border-color: #d4af37;
+  transform: translateY(-5px);
+  background: rgba(213, 182, 182, 0.205);
+  border-color: #ff7a00;
 }
 
 .mv-icon {
-  width: 70px;
-  height: 70px;
-  background: linear-gradient(135deg, #4a0e2e, #6b1d3f);
-  border-radius: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 25px;
-}
-
-.mv-icon svg {
-  color: #ffffff;
-  font-size: 30px;
+  font-size: 2.5rem;
+  color: #ff7a00;
+  margin-bottom: 20px;
 }
 
 .mv-card h2 {
-  color: #1f4b6e;
   font-size: 1.8rem;
+  color: #000000;
   margin-bottom: 20px;
-  font-weight: 700;
-}
-
-.mv-card ul {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-}
-
-.mv-card li {
-  position: relative;
-  padding-left: 22px;
-  margin-bottom: 14px;
-  line-height: 1.7;
-  color: #4a5568;
-  text-align: justify;
-}
-
-.mv-card li::before {
-  content: "✓";
-  color: #ff7a00;
-  font-weight: bold;
-  position: absolute;
-  left: 0;
-  top: 0;
 }
 
 .mv-card p {
-  text-align: justify;
-  line-height: 1.8;
-  color: #4a5568;
-  margin: 0;
+  color: #040404;
+  line-height: 1.7;
+  font-size: 0.95rem;
 }
 
-/* ===== MILESTONES SECTION - FIXED ===== */
+/* ================= MILESTONES SECTION ================= */
 .about-milestones {
-  padding: 100px 20px;
+  padding: 80px 5%;
+  background: #ffffff;
   text-align: center;
-  background: linear-gradient(135deg, #f5f6f8 0%, #eef2f6 100%);
 }
 
 .milestone-title {
-  font-size: 2.5rem;
-  color: #1f4b6e;
-  margin: 15px 0 50px;
-  font-weight: 700;
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin: 15px 0 40px;
 }
 
 .milestone-list {
-  max-width: 900px;
+  max-width: 800px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
 }
 
 .milestone-item {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 20px;
   background: #ffffff;
-  padding: 20px 25px;
+  margin-bottom: 20px;
+  padding: 20px;
   border-radius: 16px;
-  transition: all 0.3s ease;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
 }
 
 .milestone-item:hover {
   transform: translateX(10px);
+  border-left-color: #ff7a00;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
 .year-box {
-  background: linear-gradient(135deg, #ff7a00, #ff9500);
+  background: linear-gradient(135deg, #ff7a00, #ff5e00);
   color: #fff;
-  font-weight: 800;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: bold;
   font-size: 1.2rem;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  box-shadow: 0 10px 20px rgba(255, 122, 0, 0.3);
-  transition: transform 0.3s ease;
+  min-width: 80px;
+  text-align: center;
 }
 
-.milestone-item:hover .year-box {
-  transform: scale(1.05);
-}
-
-.milestone-item p {
-  font-size: 1rem;
-  color: #2d3748;
-  line-height: 1.6;
-  text-align: left;
+.milestone-content p {
+  color: #555;
   margin: 0;
-  flex: 1;
-  font-weight: 500;
+  font-size: 0.95rem;
+  text-align: left;
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
-@media (max-width: 992px) {
-  .director-container {
+/* ================= STATS SECTION ================= */
+.about-stats {
+  padding: 60px 5%;
+  background: linear-gradient(135deg, #ff7a00, #ff5e00);
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.stat-box {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.stat-box h3 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.stat-box p {
+  color: #fff;
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+/* ================= RESPONSIVE STYLES ================= */
+@media (max-width: 1024px) {
+  .history-container {
+    grid-template-columns: 1fr;
     gap: 40px;
   }
   
-  .director-content h2 {
-    font-size: 1.8rem;
+  .history-image-wrapper {
+    order: -1;
   }
   
-  .milestone-title {
-    font-size: 2rem;
+  .floating-image-card {
+    max-width: 100%;
+  }
+  
+  .director-container,
+  .principal-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .principal-container {
+    flex-direction: column;
+  }
+  
+  .director-card,
+  .principal-card {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .about-mv {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
   }
 }
 
 @media (max-width: 768px) {
   .about-hero h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
   
   .about-hero p {
@@ -362,59 +587,30 @@
   }
   
   .history-title {
-    font-size: 2rem;
+    font-size: 1.6rem;
   }
   
-  .history-text {
-    font-size: 0.95rem;
+  .floating-image-card img {
+    height: 280px;
   }
   
-  .director-container {
-    flex-direction: column;
-    text-align: center;
-    gap: 40px;
+  .director-image-wrapper,
+  .principal-image-wrapper {
+    height: 280px;
   }
   
-  .director-card {
-    width: 260px;
-    padding: 25px 15px;
+  .director-overlay h4,
+  .principal-overlay h4 {
+    font-size: 1rem;
   }
   
-  .director-icon {
-    width: 150px;
-    height: 150px;
-  }
-  
-  .director-content {
-    text-align: center;
-    max-width: 100%;
-  }
-  
-  .director-content h2::after {
-    left: 50%;
-    transform: translateX(-50%);
-  }
-  
-  .director-content p {
-    text-align: center;
-  }
-  
-  .director-content p:last-of-type {
-    text-align: center;
-    border-left: none;
-    border-top: 2px solid #d4af37;
-    padding-left: 0;
-    padding-top: 15px;
-  }
-  
-  .about-mv {
-    gap: 25px;
-    padding: 60px 20px;
+  .director-overlay p,
+  .principal-overlay p {
+    font-size: 0.75rem;
   }
   
   .mv-card {
-    padding: 30px 25px;
-    width: 100%;
+    padding: 25px;
   }
   
   .mv-card h2 {
@@ -424,21 +620,18 @@
   .milestone-item {
     flex-direction: column;
     text-align: center;
-    padding: 25px 20px;
   }
   
-  .milestone-item p {
+  .milestone-content p {
     text-align: center;
   }
   
-  .year-box {
-    width: 80px;
-    height: 80px;
-    font-size: 1rem;
+  .stats-container {
+    grid-template-columns: 1fr;
   }
   
-  .milestone-title {
-    font-size: 1.8rem;
+  .stat-box {
+    padding: 20px;
   }
 }
 
@@ -452,88 +645,43 @@
   }
   
   .history-title {
-    font-size: 1.6rem;
-  }
-  
-  .section-tag {
-    font-size: 0.7rem;
-  }
-  
-  .director-card {
-    width: 100%;
-    max-width: 280px;
-  }
-  
-  .director-icon {
-    width: 130px;
-    height: 130px;
-  }
-  
-  .director-card h3 {
-    font-size: 1.2rem;
-  }
-  
-  .director-content h2 {
     font-size: 1.4rem;
   }
   
-  .mv-icon {
-    width: 55px;
-    height: 55px;
+  .history-text {
+    font-size: 0.85rem;
   }
   
-  .mv-icon svg {
-    font-size: 24px;
+  .floating-image-card img {
+    height: 220px;
   }
   
-  .mv-card h2 {
-    font-size: 1.3rem;
+  .director-image-wrapper,
+  .principal-image-wrapper {
+    height: 250px;
   }
   
-  .milestone-item {
-    padding: 20px 15px;
+  .director-info h3,
+  .principal-info h3 {
+    font-size: 1.1rem;
+  }
+  
+  .mv-card p {
+    font-size: 0.85rem;
   }
   
   .year-box {
-    width: 70px;
-    height: 70px;
+    font-size: 1rem;
+    padding: 8px 16px;
+  }
+  
+  .director-overlay h4,
+  .principal-overlay h4 {
     font-size: 0.9rem;
   }
   
-  .milestone-item p {
-    font-size: 0.85rem;
+  .director-overlay p,
+  .principal-overlay p {
+    font-size: 0.7rem;
   }
-}
-
-/* ===== ANIMATIONS ===== */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.about-hero,
-.about-history,
-.about-director,
-.about-mv,
-.about-milestones {
-  animation: fadeInUp 0.6s ease-out forwards;
-}
-
-/* ===== UTILITY CLASSES ===== */
-.text-center {
-  text-align: center;
-}
-
-.mt-4 {
-  margin-top: 1rem;
-}
-
-.mb-4 {
-  margin-bottom: 1rem;
 }

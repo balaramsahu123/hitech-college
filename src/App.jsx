@@ -17,6 +17,7 @@ import ScStDevlopmentComm from './pages/ClubAndCommitt/ScStDevlopmentComm';
 import StudentsGrievanceRedressalCommittee from './pages/ClubAndCommitt/StudentsGrievanceRedressalCommittee';
 import AcademicCommittee from './pages/ClubAndCommitt/AcademicCommittee';
 import WomanHarassment from './pages/ClubAndCommitt/WomanHarassment';
+import RtiCell from './pages/ClubAndCommitt/RtiCell';
 import Examination from './pages/Examination';
 // import FacultyStaff from './pages/FacultyStaff';
 // import StudentLife from './pages/StudentLife';
@@ -34,6 +35,7 @@ import FacultyFeedback from './pages/Feedback/FacultyFeedback';
 import StudentFeedback from './pages/Feedback/StudentFeedback';
 // import FAQs from './pages/FAQs';
  import Contact from './pages/Contact';
+ import Notices from './components/acadamic_component/Notices';
 import './App.css';
 import ScrollToTop from './components/ScrollToTop'
 
@@ -60,6 +62,7 @@ const App = () => {
               <Route path="/StudentsGrievanceRedressalCommittee" element={<StudentsGrievanceRedressalCommittee />} />
               <Route path="/AcademicCommittee" element={<AcademicCommittee />} />
               <Route path="/WomanHarassment" element={<WomanHarassment />} />
+              <Route path="/RtiCell" element={<RtiCell />} />
             
             
             <Route path="/student-life" element={<StudentLife />} />
@@ -68,9 +71,14 @@ const App = () => {
             <Route path="/mandatory-disclosure" element={<Mandatory />} /> 
 
             <Route path="/Faculty" element={<Faculty />} />
+
             <Route path="/placement" element={<Placement />} />
             <Route path="/faculty-feedback" element={<FacultyFeedback />} />
             <Route path="/student-feedback" element={<StudentFeedback />} />
+
+
+            <Route path="/notices" element={<Notices />} />
+            
 
             {/* <Route path="/faculty" element={<FacultyStaff />} />
 

@@ -1,108 +1,503 @@
-/* Section */
+/* ============================================ */
+/* APPROVALS & ACCREDITATIONS CSS */
+/* ============================================ */
+
 .approvals-section {
-  background: #f5f6f8;
-  text-align: center;
+  padding: 60px 5%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  min-height: 100vh;
+  overflow-x: visible;
+  overflow-y: visible;
 }
 
 /* Header */
 .approvals-header {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 300px;
-    width: 100%;
-    text-align: center;
-    background-color: #1f3c5ccc;
+  text-align: center;
+  margin-bottom: 50px;
 }
+
 .approvals-header h1 {
-  font-size: 36px;
-  color: #ffffff;
-  margin-bottom: 10px;
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.approvals-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: #ff7a00;
+  border-radius: 2px;
 }
 
 .approvals-header p {
-  color: #feffff;
-  margin-bottom: 15px;
+  color: #666;
+  font-size: 1rem;
+  margin-top: 20px;
 }
 
 .underline {
   width: 60px;
-  height: 4px;
+  height: 3px;
   background: #ff7a00;
-  margin: 0 auto 40px;
+  margin: 20px auto 0;
   border-radius: 2px;
 }
 
-/* Grid Layout */
+/* Cards Container */
 .approvals-container {
-    padding: 20PX;
-    margin: 30PX 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  max-width: 1100px;
-  margin: auto;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow: visible;
 }
 
 /* Card */
 .approval-card {
-  background: #fff;
+  background: #ffffff;
+  border-radius: 20px;
   padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  transition: 0.3s ease;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+  position: relative;
+  overflow: visible;
+}
+
+.approval-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff7a00, #ff5e00);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.approval-card:hover::before {
+  transform: scaleX(1);
 }
 
 .approval-card:hover {
   transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  border-color: #ffd9b3;
 }
 
-/* Icon */
-.icon {
-  font-size: 30px;
-  color: #ff7a00;
-  margin-bottom: 10px;
+/* Logo Wrapper */
+.approval-logo-wrapper {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+  background: #f8f9fa;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 2px solid #eee;
+  transition: all 0.3s ease;
 }
 
-/* Title */
+.approval-card:hover .approval-logo-wrapper {
+  border-color: #ff7a00;
+  transform: scale(1.05);
+}
+
+.approval-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* Card Content */
 .approval-card h3 {
-  color: #1f3b5c;
-  margin-bottom: 8px;
+  font-size: 1.4rem;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+  font-weight: 700;
 }
 
-/* Description */
-.approval-card p {
-  font-size: 14px;
-  color: #6c7a89;
+.approval-description {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.approval-details {
+  font-size: 0.8rem;
+  color: #888;
   margin-bottom: 15px;
+  line-height: 1.4;
 }
 
-/* Status Badge */
-.status {
-  background: #ffe5d0;
+/* Meta Info */
+.approval-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 10px 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.approval-year {
+  font-size: 0.8rem;
   color: #ff7a00;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 13px;
+  font-weight: 600;
 }
 
-/* ✅ Responsive Design */
+.approval-status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
 
-/* Tablet */
-@media (max-width: 900px) {
-  .approvals-container {
-    grid-template-columns: repeat(2, 1fr);
+.approval-status.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.approval-status.accredited {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.approval-status.affiliated {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.approval-status.recognized {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+/* ============================================ */
+/* APPROVALS DROPDOWN - OPEN ABOVE BUTTON */
+/* ============================================ */
+
+/* Dropdown Container */
+.apr-dropdown-container {
+  position: relative;
+  margin-top: 15px;
+  width: 100%;
+  z-index: 100;
+}
+
+/* Download Button */
+.apr-download-btn {
+  width: 100%;
+  padding: 12px 15px;
+  background: linear-gradient(135deg, #ff7a00, #ff5e00);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.apr-download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 122, 0, 0.3);
+  background: linear-gradient(135deg, #ff5e00, #ff4a00);
+}
+
+.apr-btn-icon {
+  font-size: 1rem;
+}
+
+.apr-dropdown-arrow {
+  font-size: 0.7rem;
+  transition: transform 0.3s ease;
+  margin-left: 5px;
+}
+
+.apr-dropdown-arrow.apr-open {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu - OPEN ABOVE (bottom: 100%) */
+.apr-dropdown-menu {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  margin-bottom: 8px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15), 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  z-index: 9999;
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  border: 1px solid #e0e0e0;
+  animation: aprDropdownFadeInUp 0.25s ease;
+}
+
+@keyframes aprDropdownFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    visibility: hidden;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
   }
 }
 
-/* Mobile */
-@media (max-width: 600px) {
+/* Dropdown Header */
+.apr-dropdown-header {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #ff7a00, #ff5e00);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Dropdown Items */
+.apr-dropdown-item {
+  width: 100%;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.85rem;
+  color: #333;
+  border-bottom: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+.apr-dropdown-item:hover {
+  background: #fff5eb;
+  color: #ff7a00;
+}
+
+.apr-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.apr-year-icon {
+  font-size: 1rem;
+  min-width: 24px;
+}
+
+.apr-year-text {
+  flex: 1;
+  font-weight: 500;
+}
+
+.apr-download-icon {
+  font-size: 0.9rem;
+  opacity: 0.6;
+  transition: all 0.2s ease;
+}
+
+.apr-dropdown-item:hover .apr-download-icon {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* Loading State */
+.apr-dropdown-item.apr-loading {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.apr-loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ff7a00;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: aprSpin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes aprSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* When dropdown is open above, adjust arrow rotation */
+.apr-dropdown-arrow.apr-open {
+  transform: rotate(180deg);
+}
+
+/* For cards near top of page, ensure dropdown doesn't go off screen */
+@media (max-height: 600px) {
+  .apr-dropdown-menu {
+    bottom: auto;
+    top: 100%;
+    margin-bottom: 0;
+    margin-top: 8px;
+    animation: aprDropdownFadeInDown 0.25s ease;
+  }
+  
+  @keyframes aprDropdownFadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Mobile Responsive - Dropdown ABOVE button on mobile too */
+@media (max-width: 768px) {
+  .apr-dropdown-menu {
+    position: absolute;
+    bottom: 100%;
+    top: auto;
+    left: 0;
+    right: 0;
+    transform: none;
+    width: 100%;
+    margin-bottom: 8px;
+    margin-top: 0;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15);
+    animation: aprDropdownFadeInUp 0.25s ease;
+  }
+  
+  .apr-dropdown-item {
+    padding: 10px 14px;
+    font-size: 0.8rem;
+  }
+  
+  .apr-dropdown-header {
+    padding: 10px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .apr-dropdown-item {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+  
+  .apr-dropdown-header {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Ensure card has proper overflow */
+.approval-card {
+  overflow: visible !important;
+  position: relative;
+}
+
+/* Ensure container doesn't cut off dropdown */
+.approvals-container {
+  overflow: visible !important;
+}
+
+.approvals-section {
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+/* Footer Section */
+.approvals-footer {
+  max-width: 800px;
+  margin: 50px auto 0;
+  padding: 30px;
+  background: linear-gradient(135deg, #fff5eb, #ffe8d9);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.footer-note p {
+  margin: 10px 0;
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* General Responsive Styles */
+@media (max-width: 768px) {
+  .approvals-section {
+    padding: 40px 5%;
+  }
+  
+  .approvals-header h1 {
+    font-size: 2rem;
+  }
+  
   .approvals-container {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
-
-  .approvals-header h1 {
-    font-size: 26px;
+  
+  .approval-card {
+    padding: 20px;
   }
 }
+
+@media (max-width: 480px) {
+  .approvals-header h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.approval-card {
+  animation: fadeInUp 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+.approval-card:nth-child(1) { animation-delay: 0.1s; }
+.approval-card:nth-child(2) { animation-delay: 0.2s; }
+.approval-card:nth-child(3) { animation-delay: 0.3s; }
+.approval-card:nth-child(4) { animation-delay: 0.4s; }
+.approval-card:nth-child(5) { animation-delay: 0.5s; }

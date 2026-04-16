@@ -17,7 +17,16 @@ import {
   FaLinkedin,
   FaInstagram,
   FaFilePdf,
-  FaTimes
+  FaTimes,
+  FaInfoCircle,
+  FaClock,
+  FaMapMarkerAlt,
+  FaBell,
+  FaRuler,
+  FaHourglassHalf,
+  FaCertificate,
+  FaBuilding,
+  FaMobileAlt
 } from 'react-icons/fa';
 import { IoMdSchool } from 'react-icons/io';
 import { GiSmartphone } from 'react-icons/gi';
@@ -47,6 +56,62 @@ const Mandatory = () => {
     document.body.style.overflow = 'auto'; 
   };
 
+  // Academic Programs Data
+  const academicPrograms = [
+    { branch: "Computer Science & Engineering", duration: "4 Years", intake: "120", level: "UG" },
+    { branch: "Electronics & Communication Engg.", duration: "4 Years", intake: "90", level: "UG" },
+    { branch: "Mechanical Engineering", duration: "4 Years", intake: "90", level: "UG" },
+    { branch: "Civil Engineering", duration: "4 Years", intake: "60", level: "UG" },
+    { branch: "Electrical Engineering", duration: "4 Years", intake: "60", level: "UG" },
+    { branch: "Computer Application (BCA)", duration: "3 Years", intake: "60", level: "UG" },
+    { branch: "Business Administration (BBA)", duration: "3 Years", intake: "60", level: "UG" },
+    { branch: "M.Tech (AI & ML)", duration: "2 Years", intake: "30", level: "PG" },
+    { branch: "M.Tech (VLSI Design)", duration: "2 Years", intake: "30", level: "PG" },
+    { branch: "MBA (Technology Management)", duration: "2 Years", intake: "60", level: "PG" },
+    { branch: "MCA", duration: "2 Years", intake: "60", level: "PG" },
+    { branch: "Diploma in Engineering", duration: "3 Years", intake: "120", level: "Diploma" }
+  ];
+
+  // Information Corner Data
+  const infoCorner = [
+    { 
+      title: "Exam Schedule", 
+      description: "Even Semester Exams start from April 20, 2026",
+      icon: <FaCalendarAlt />,
+      link: "/examination"
+    },
+    { 
+      title: "Hall Ticket", 
+      description: "Download hall ticket from April 15, 2026",
+      icon: <FaCertificate />,
+      link: "/examination"
+    },
+    { 
+      title: "Results", 
+      description: "Previous semester results announced",
+      icon: <FaGraduationCap />,
+      link: "/examination"
+    },
+    { 
+      title: "Holiday List", 
+      description: "Academic calendar 2025-26 released",
+      icon: <FaClock />,
+      link: "/academics"
+    },
+    { 
+      title: "Fee Structure", 
+      description: "Fee details for 2025-26 available",
+      icon: <FaMoneyBillWave />,
+      link: "/admissions"
+    },
+    { 
+      title: "Scholarships", 
+      description: "Apply for merit & need-based scholarships",
+      icon: <FaCertificate />,
+      link: "/scholarships"
+    }
+  ];
+
   // Data for all sections
   const sections = [
     {
@@ -54,16 +119,44 @@ const Mandatory = () => {
       icon: <FaUniversity className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Hi-tech Institute Of Information Technology was established on 15th August 1990 as a private self-financing institution. The institute is affiliated with State Technological University and holds NAAC Grade 'A' accreditation valid until 2028. AICTE approved since inception, the institute is located at 123 Education Avenue, Knowledge City, State - 400001, India. The official website is <a href="http://hitechjaypore.com" target="_blank" rel="noopener noreferrer" style={{color:'black', textDecoration:'none'}}> hitechjaypore.com </a></p>
+          <p>Hi-tech Institute Of Information Technology was established in the year 2000 as a private self-financing institution. The institute is affiliated with SCTE&VT, Bhubaneswar, Odisha and BPUT, Rourkela. AICTE approved since inception. NAAC Grade 'A' accredited.</p>
+          <div className="info-highlight">
+            <p><strong>🏛️ Corporate Office:</strong> Infront of Vikram Dev Stadium, Parabeda Junction, Jeypore, Koraput - 764001</p>
+            <p><strong>🏢 Administrative Office:</strong> Hi-Tech Nagar, Umeri, Jeypore, Koraput - 764001</p>
+          </div>
         </div>
       )
     },
     {
-      title: "Academic Programs",
+      title: "Academic Programs with Branch, Duration & Intake",
       icon: <FaBookOpen className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Our institution offers a comprehensive range of undergraduate and postgraduate programs. B.Tech programs (4 Years) include Computer Science & Engineering, Electronics & Communication, Mechanical Engineering, Civil Engineering, and Electrical Engineering. M.Tech programs (2 Years) specialize in Artificial Intelligence & Machine Learning, VLSI Design, Structural Engineering, and Thermal Engineering. The MBA program (2 Years) offers specializations in Technology Management, Finance, Marketing, and Human Resources. We also offer PhD programs in Engineering & Applied Sciences and Management Studies, along with Diploma programs (3 Years) in Computer Applications, Electronics, and Mechanical Engineering. The academic calendar follows even semesters from January to May and odd semesters from July to November, with examinations conducted in May and December.</p>
+          <div className="academic-table-wrapper">
+            <table className="academic-table">
+              <thead>
+                <tr>
+                  <th>Program Level</th>
+                  <th>Branch/Specialization</th>
+                  <th>Duration</th>
+                  <th>Intake</th>
+                </tr>
+              </thead>
+              <tbody>
+                {academicPrograms.map((program, idx) => (
+                  <tr key={idx}>
+                    <td>{program.level}</td>
+                    <td>{program.branch}</td>
+                    <td>{program.duration}</td>
+                    <td>{program.intake}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="academic-note">
+            <p><strong>Note:</strong> All programs are approved by AICTE and affiliated with SCTE&VT / BPUT. Curriculum follows latest industry standards and includes mandatory internships.</p>
+          </div>
         </div>
       )
     },
@@ -72,7 +165,27 @@ const Mandatory = () => {
       icon: <FaMoneyBillWave className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Admission process for 2025-26 requires eligibility of 10+2 with 50% marks (45% for reserved categories) for B.Tech programs. Entrance exams accepted include JEE Main, State CET, and University Entrance Test. Application period runs from January 15th to June 30th, 2025, followed by counseling in July 2025 (online and offline modes available). Fee structure per annum for B.Tech is ₹1,45,000, M.Tech is ₹1,20,000, MBA is ₹1,35,000, Diploma is ₹75,000, and PhD is ₹1,00,000. Various scholarships are available including Merit Scholarship (up to 50% fee waiver for top 10% students), SC/ST/OBC Scholarship as per government norms, Economically Weaker Section (EWS) concession up to 25%, and Sports Quota Scholarship for national and state level players.</p>
+          <p><strong>Admission Process 2025-26:</strong> Eligibility requires 10+2 with 50% marks (45% for reserved categories) for UG programs. Entrance exams accepted include JEE Main, State CET, and University Entrance Test. Application period runs from January 15th to June 30th, 2025, followed by counseling in July 2025.</p>
+          <div className="fee-table-wrapper">
+            <table className="fee-table">
+              <thead>
+                <tr>
+                  <th>Program</th>
+                  <th>Annual Fee (₹)</th>
+                  <th>Scholarship Available</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>B.Tech</td><td>₹1,45,000</td><td>Up to 50% Merit Scholarship</td></tr>
+                <tr><td>M.Tech</td><td>₹1,20,000</td><td>Up to 40% Merit Scholarship</td></tr>
+                <tr><td>MBA</td><td>₹1,35,000</td><td>Up to 50% Merit Scholarship</td></tr>
+                <tr><td>BCA/BBA</td><td>₹75,000</td><td>Up to 30% Merit Scholarship</td></tr>
+                <tr><td>Diploma</td><td>₹65,000</td><td>Up to 25% Merit Scholarship</td></tr>
+                <tr><td>PhD</td><td>₹1,00,000</td><td>Research Fellowship Available</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Scholarship Programs:</strong> Merit Scholarship (up to 50% fee waiver), SC/ST/OBC Scholarship as per government norms, Economically Weaker Section (EWS) concession up to 25%, Sports Quota Scholarship, and Defence Category Scholarship.</p>
         </div>
       )
     },
@@ -81,7 +194,10 @@ const Mandatory = () => {
       icon: <FaFlask className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Our research ecosystem includes specialized centers such as Center for Artificial Intelligence & Data Science, Advanced Materials Research Laboratory, Renewable Energy Research Center, IoT & Embedded Systems Lab, and Structural Engineering Testing Facility. Ongoing research projects include AI-based Crop Disease Detection (funded by DST - ₹45 Lakhs), Solar Powered EV Charging Infrastructure (funded by MNRE - ₹60 Lakhs), and Waste to Energy Conversion (industry sponsored - ₹30 Lakhs). We provide consultancy services including Industry Training Programs for Corporate Partners, Software Development & IT Consultancy, Structural Audit & Testing Services, and Energy Audit & Sustainability Consulting. In 2024-25, our research output includes 85+ Scopus/Web of Science indexed papers, 120+ conference papers, 12 patents filed, and 3 patents granted.</p>
+          <p><strong>Research Centers:</strong> Center for Artificial Intelligence & Data Science, Advanced Materials Research Laboratory, Renewable Energy Research Center, IoT & Embedded Systems Lab.</p>
+          <p><strong>Ongoing Research Projects (2025-26):</strong> AI-based Crop Disease Detection (DST funded - ₹45 Lakhs), Solar Powered EV Charging Infrastructure (MNRE funded - ₹60 Lakhs), Waste to Energy Conversion (Industry sponsored - ₹30 Lakhs).</p>
+          <p><strong>Consultancy Services:</strong> Industry Training Programs, Software Development & IT Consultancy, Structural Audit & Testing Services, Energy Audit & Sustainability Consulting.</p>
+          <p><strong>Research Output (2024-25):</strong> 85+ Scopus/Web of Science indexed papers, 120+ conference papers, 12 patents filed, 3 patents granted.</p>
         </div>
       )
     },
@@ -90,7 +206,9 @@ const Mandatory = () => {
       icon: <FaUsers className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Student life at Hi-tech Institute Of Information Technology is vibrant with numerous clubs and societies including Technical Club (Coding, Robotics, Electronics, AI/ML), Cultural Club (Music, Dance, Drama, Fine Arts), Sports Club (Cricket, Football, Basketball, Volleyball, Badminton), Entrepreneurship Cell (Startup incubation, Business plan competitions), and Literary & Debate Society (Debates, Quizzes, Creative writing). Annual events include TECHNOVA 2025 national level technical fest (March 15-17), KALA UTSAV cultural fest (October 10-12), SPORTS MEET 2025 annual athletic meet (January 25-27), and ALUMNI MEET homecoming (December 28). Student support services include Career Counseling & Placement Cell, Mental Health & Wellness Center, Anti-Ragging Committee, Grievance Redressal Cell, and Women Empowerment Cell.</p>
+          <p><strong>Clubs & Societies:</strong> Technical Club (Coding, Robotics, AI/ML), Cultural Club (Music, Dance, Drama), Sports Club (Cricket, Football, Basketball, Volleyball, Badminton), Entrepreneurship Cell, Literary & Debate Society.</p>
+          <p><strong>Annual Events 2025-26:</strong> TECHNOVA (March 15-17) - National Level Technical Fest, KALA UTSAV (October 10-12) - Cultural Fest, SPORTS MEET (January 25-27) - Annual Athletic Meet, ALUMNI MEET (December 28) - Homecoming.</p>
+          <p><strong>Student Support Services:</strong> Career Counseling & Placement Cell, Mental Health & Wellness Center, Anti-Ragging Committee, Grievance Redressal Cell, Women Empowerment Cell.</p>
         </div>
       )
     },
@@ -99,7 +217,34 @@ const Mandatory = () => {
       icon: <FaHandshake className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Our alumni network comprises 12,500+ members worldwide with active alumni chapters in Mumbai, Delhi, Bangalore, Pune, Hyderabad, Dubai, USA, and UK. The annual alumni meet is held on December 28th every year. Notable alumni include Dr. Anjali Sharma (CEO, TechSolve India, Batch 2005), Mr. Rajesh Mehta (Director, Microsoft India, Batch 2003), Ms. Priya Nair (Founder, EduBridge Foundation, Batch 2008), Mr. Vikram Singh (IAS Officer, Gujarat Cadre, Batch 2010), and Dr. Sanjay Gupta (Professor, IIT Bombay, Batch 2002). Alumni benefits include lifetime access to digital library, mentorship opportunities for current students, discount on executive education programs, networking events and career support, and alumni ID card for campus access.</p>
+          <p><strong>Alumni Network:</strong> 12,500+ members worldwide with active chapters in Mumbai, Delhi, Bangalore, Pune, Hyderabad, Dubai, USA, and UK.</p>
+          <p><strong>Notable Alumni:</strong> Dr. Anjali Sharma (CEO, TechSolve India - Batch 2005), Mr. Rajesh Mehta (Director, Microsoft India - Batch 2003), Ms. Priya Nair (Founder, EduBridge Foundation - Batch 2008), Mr. Vikram Singh (IAS Officer - Batch 2010).</p>
+          <p><strong>Alumni Benefits:</strong> Lifetime library access, mentorship opportunities, executive education discounts, networking events, alumni ID card for campus access.</p>
+          <p><strong>Annual Alumni Meet:</strong> December 28th every year.</p>
+        </div>
+      )
+    },
+    {
+      title: "Information Corner",
+      icon: <FaInfoCircle className="section-icon" />,
+      content: (
+        <div className="inner-content">
+          <div className="info-corner-grid">
+            {infoCorner.map((item, idx) => (
+              <div key={idx} className="info-corner-card">
+                <div className="info-corner-icon">{item.icon}</div>
+                <div className="info-corner-text">
+                  <h4>{item.title}</h4>
+                  <p>{item.description}</p>
+                  <a href={item.link} className="info-corner-link">View Details →</a>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="info-corner-notice">
+            <FaBell className="notice-icon" />
+            <p><strong>Latest Update:</strong> Even Semester examinations will commence from April 20, 2026. Hall tickets available for download from April 15, 2026.</p>
+          </div>
         </div>
       )
     },
@@ -108,7 +253,34 @@ const Mandatory = () => {
       icon: <FaEnvelope className="section-icon" />,
       content: (
         <div className="inner-content">
-          <p>Hi-tech Institute Of Information Technology is located at 123 Education Avenue, Knowledge City, State - 400001, India. Contact numbers: Admission Helpline +91-22-1234 5678, Academic Office +91-22-1234 5679, Placement Cell +91-22-1234 5680, Student Affairs +91-22-1234 5681. Email IDs: General Queries info@hotechjaypore.edu, Admissions admissions@hotechjeypore.edu, Placements placements@hitechjeypore.edu, Grievances grievance@ahitechjeypore.edu. Office hours are Monday to Friday 9:00 AM to 5:00 PM, Saturday 9:00 AM to 2:00 PM, Sunday closed. Connect with us on social media: Facebook /Hi-tech Institute Of Information Technology, Twitter @hitechjeypore_inst, LinkedIn /company/hitechjeypore-institute, Instagram @hitechjeypore_institute.</p>
+          <div className="contact-grid">
+            <div className="contact-info-block">
+              <h4><FaBuilding /> Corporate Office</h4>
+              <p>Infront of Vikram Dev Stadium<br />Parabeda Junction<br />Jeypore, Koraput - 764001</p>
+              <p className="contact-phone"><FaPhoneAlt /> Ph: 06854-251731</p>
+              <p className="contact-mobile"><FaMobileAlt /> Mob: 9861039572, 9438236857</p>
+            </div>
+            <div className="contact-info-block">
+              <h4><FaUniversity /> Administrative Office</h4>
+              <p>Hi-Tech Nagar<br />Umeri, Jeypore<br />Koraput - 764001</p>
+              <p className="contact-phone"><FaPhoneAlt /> Ph: 06854-212080, 232112, 232125</p>
+              <p className="contact-mobile"><FaMobileAlt /> Mob: 9238420445, 9861039572</p>
+            </div>
+          </div>
+          <div className="contact-info-block full-width">
+            <h4>✉️ Email & Web</h4>
+            <p><strong>Email:</strong> info@hitechjeypore.edu.in | admissions@hitechjeypore.edu.in</p>
+            <p><strong>Website:</strong> www.hitechjeypore.edu.in</p>
+          </div>
+          <div className="social-links">
+            <h4>Connect With Us</h4>
+            <div className="social-icons">
+              <a href="#"><FaFacebook /></a>
+              <a href="#"><FaTwitter /></a>
+              <a href="#"><FaLinkedin /></a>
+              <a href="#"><FaInstagram /></a>
+            </div>
+          </div>
         </div>
       )
     }
@@ -117,19 +289,19 @@ const Mandatory = () => {
   return (
     <div className="page-wrapper">
       <div className="main-container">
-        {/* Hero Section - Simplified: only heading and content, no stats/badges/icon row */}
+        {/* Hero Section */}
         <div className="hero-section1">
           <div className="hero-overlay1">
             <div className="hero-content1">
               <h1 className="hero-heading1">Hi-tech Institute Of Information Technology</h1>
               <div className="hero-description1">
                 <p className="hero-text1">
-                  Established in 1990, Hi-tech Institute Of Information Technology is a premier NAAC Grade 'A' accredited institution 
-                  dedicated to excellence in engineering, management, and research.
+                  Established in 2000, Hi-tech Institute Of Information Technology is a premier NAAC accredited institution 
+                  dedicated to excellence in engineering, management, and research. Approved by AICTE, affiliated with SCTE&VT & BPUT.
                 </p>
               </div>
               
-              {/* PDF Button */}
+              {/* PDF Button - After Review */}
               <div className="pdf-button-container">
                 <button 
                   className="pdf-view-btn"
@@ -146,7 +318,7 @@ const Mandatory = () => {
         {/* Header */}
         <div className="page-header">
           <h1>📋 Mandatory Disclosures</h1>
-          <p className="header-subtitle">Higher Education Institution Information</p>
+          <p className="header-subtitle">Higher Education Institution Information - As per UGC & AICTE Guidelines</p>
           <div className="header-line"></div>
         </div>
 
@@ -183,12 +355,12 @@ const Mandatory = () => {
         {isPdfModalOpen && (
           <div className="pdf-modal-overlay" onClick={closePdfModal}>
             <div className="pdf-modal-container" onClick={(e) => e.stopPropagation()}>
-              {/* <div className="pdf-modal-header">
+              <div className="pdf-modal-header">
                 <h3>📄 Mandatory Disclosure Document</h3>
                 <button className="pdf-modal-close" onClick={closePdfModal}>
                   <FaTimes />
                 </button>
-              </div> */}
+              </div>
               <div className="pdf-modal-body">
                 <iframe
                   src="/image/mandatory.pdf"

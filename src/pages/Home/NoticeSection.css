@@ -1,0 +1,396 @@
+/* NoticeSection.css */
+
+.atc-notice-section {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.atc-notice-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.atc-notice-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #2c3e50;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.atc-notice-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px;
+}
+
+.atc-notice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.atc-notice-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.atc-notice-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.atc-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+  color: #2c3e50;
+}
+
+.atc-card-title svg {
+  color: #667eea;
+}
+
+/* Notices List Styles */
+.atc-notice-list {
+  margin-bottom: 20px;
+}
+
+.atc-notice-item {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.atc-notice-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+}
+
+.atc-notice-item.active {
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-left: 3px solid #667eea;
+}
+
+.notice-date {
+  font-size: 12px;
+  font-weight: 600;
+  color: #667eea;
+  background: rgba(102, 126, 234, 0.1);
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.notice-title {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.notice-new-badge {
+  background: #e74c3c;
+  color: white;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Academic Calendar Styles */
+.atc-calendar-list {
+  margin-bottom: 20px;
+}
+
+.atc-calendar-session {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.atc-calendar-session:last-child {
+  margin-bottom: 0;
+}
+
+.atc-calendar-session:hover {
+  background: #f1f3f5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-session-header {
+  margin-bottom: 15px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.calendar-session-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.calendar-notice-date {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Events List */
+.calendar-events-list {
+  margin: 15px 0;
+}
+
+.events-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.atc-calendar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.atc-calendar-item:hover {
+  background: #ffffff;
+  transform: translateX(5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.event-date-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #27ae60;
+  background: #e8f5e9;
+  padding: 4px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.event-title {
+  flex: 1;
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+}
+
+.event-status {
+  width: 8px;
+  height: 8px;
+  background: #27ae60;
+  border-radius: 50%;
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+/* Calendar Footer Buttons */
+.calendar-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.calendar-download-btn,
+.calendar-view-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border: none;
+}
+
+.calendar-download-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.calendar-download-btn:hover {
+  background: #229954;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+.calendar-view-btn {
+  background: #3498db;
+  color: white;
+}
+
+.calendar-view-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* Ripple Effect */
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(0);
+  animation: ripple-animation 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple-animation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.calendar-download-btn,
+.calendar-view-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+/* No Calendar Message */
+.no-calendar-message {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Link Styles */
+.atc-link {
+  display: inline-block;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+.atc-link:hover {
+  color: #764ba2;
+  transform: translateX(5px);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .atc-notice-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .atc-notice-section {
+    padding: 40px 0;
+  }
+  
+  .atc-notice-title {
+    font-size: 28px;
+  }
+  
+  .atc-notice-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .atc-notice-card {
+    padding: 20px;
+  }
+  
+  .atc-card-title {
+    font-size: 20px;
+  }
+  
+  .atc-calendar-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .calendar-footer {
+    flex-direction: column;
+  }
+  
+  .calendar-download-btn,
+  .calendar-view-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .atc-notice-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .notice-date {
+    font-size: 10px;
+  }
+  
+  .notice-title {
+    font-size: 13px;
+    width: 100%;
+  }
+  
+  .calendar-session-title {
+    font-size: 14px;
+  }
+}
