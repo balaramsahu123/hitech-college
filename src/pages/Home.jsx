@@ -72,7 +72,7 @@ const Home = () => {
       {/* Hero Section with new photo and tagline */}
       <section className="hero-section">
         <div className="hero-slideshow">
-          <div className="slide active" style={{ backgroundImage: "url('/image/homeimage/hero1.jpeg')" }}></div>
+          <div className="slide active" style={{ backgroundImage: "url('/image/homeimage/hero.jpeg')" }}></div>
           <div className="slide" style={{ backgroundImage: "url('/image/homeimage/hero2.jpeg')" }}></div>
           <div className="slide" style={{ backgroundImage: "url('/image/homeimage/hero3.jpeg')" }}></div>
           <div className="slide" style={{ backgroundImage: "url('/image/homeimage/hero2.jpeg')" }}></div>
@@ -92,7 +92,7 @@ const Home = () => {
               future-ready professionals through innovation, knowledge, and strong ethical values
             </p>
             <div className="hero-buttons">
-              <Link to="/admission">
+              <Link to="/contact">
                 <button className="btn btn-primary">
                   Admission Now <FaArrowRight />
                 </button>
