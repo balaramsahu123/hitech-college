@@ -79,21 +79,7 @@ const Academic = () => {
         <p>World-class academic infrastructure</p>
       </div>
 
-      {/* STATS */}
-      <div className="academic-stats">
-        <div className="stat-card">
-          <span className="stat-number">50,000+</span>
-          <span className="stat-label">Books</span>
-        </div>
-        <div className="stat-card">
-          <span className="stat-number">50+</span>
-          <span className="stat-label">Classrooms</span>
-        </div>
-        <div className="stat-card">
-          <span className="stat-number">20+</span>
-          <span className="stat-label">Labs</span>
-        </div>
-      </div>
+     
 
       {/* GRID */}
       <div className="academic-grid">
