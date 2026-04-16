@@ -281,7 +281,7 @@ marquee {
 
 .dropdown-menu li a {
   display: block;
-  padding: 10px 20px;
+  padding: 5px 20px;
   color: #000000;
   text-decoration: none;
   transition: all 0.3s ease;
@@ -952,7 +952,7 @@ marquee {
 .dropdown-menu li a {
   font-size: 13px !important;
 }
-.dropdown-menu {
+/* .dropdown-menu {
   max-height: 300px;
   overflow-y: auto;
-}
+} */

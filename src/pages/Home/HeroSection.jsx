@@ -2,11 +2,11 @@ import React, { useEffect, useState } from "react";
 import "./HeroSection.css";
 
 const images = [
-  "/images/campus1.jpg",
-  "/images/campus2.jpg",
-  "/images/campus3.jpg",
-  "/images/campus4.jpg",
-  "/images/campus5.jpg",
+  "/image/homeimage/hero.jpeg",
+  "/image/homeimage/hero1.jpeg",
+  "/image/homeimage/hero2.jpeg",
+  "/image/homeimage/hero3.jpeg",
+  "/image/homeimage/hero4.jpeg",
 ];
 
 const HeroSection = () => {
