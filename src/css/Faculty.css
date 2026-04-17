@@ -98,15 +98,20 @@
   gap: 30px;
   padding: 40px;
   background: #f5f6f8;
+
 }
 
-/* ===== ADMIN GRID ===== */
-.admin-grid {
+.faculty-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+
+
+  grid-template-columns: repeat(auto-fit, minmax(260px, 260px));
+
   gap: 30px;
   padding: 40px;
   background: #f5f6f8;
+
+  justify-content: center; 
 }
 
 /* ===== CARD ===== */
@@ -117,6 +122,8 @@
   border-radius: 18px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
   transition: all 0.3s ease;
+  
+
 }
 
 .faculty-card:hover {
