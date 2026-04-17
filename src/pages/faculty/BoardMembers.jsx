@@ -6,7 +6,7 @@ const boardData = [
     id: 1,
     initials: "DR",
     name: "Dr. Deepak Ranjan Dash",
-    role: "principal",
+    role: "Principal ",
     dept: "Board of Management",
     image: ""   // add image if available
   },
@@ -14,7 +14,7 @@ const boardData = [
     id: 2,
     initials: "AP",
     name: "Alokmaya Panigrahi",
-    role: "Vice Chairman",
+    role: "Vice Principal ",
     dept: "Board of Management",
     image: "/assets/faculty/alokmaya.jpg"
   },
