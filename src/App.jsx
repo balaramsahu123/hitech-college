@@ -37,6 +37,7 @@ import Aeie from './pages/faculty/Aeie';
 import Physics from './pages/faculty/Physics';
 import Chemistry from './pages/faculty/Chemistry';
 import Administration from './pages/faculty/Administration';
+import BoardMembers from "./pages/faculty/BoardMembers";
 
 
 import StudentLife from './pages/StudentLife';
@@ -99,6 +100,7 @@ const App = () => {
             <Route path="/faculty/physics" element={<Physics />} />
             <Route path="/faculty/chemistry" element={<Chemistry />} />
             <Route path="/faculty/administration" element={<Administration />} />
+            <Route path="/faculty/boardMembers" element={<BoardMembers />} />
 
             
             <Route path="/placement" element={<Placement />} />

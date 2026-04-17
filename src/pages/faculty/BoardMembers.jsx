@@ -6,7 +6,7 @@ const boardData = [
     id: 1,
     initials: "DR",
     name: "Dr. Deepak Ranjan Dash",
-    role: "Chairman",
+    role: "principal",
     dept: "Board of Management",
     image: ""   // add image if available
   },
