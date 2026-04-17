@@ -222,15 +222,37 @@ body {
   max-width: 1200px;
   margin: 0 auto;
 }
+.atc-highlights{
+  width:100%;
+  
+}
+.atc-highlights-container{
+ width: 90%;
+  position: relative;
+  margin: 0 auto;
+  background-color: #1d3557;
+ padding: 0 60px;
+  clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%);
+}
 
+.atc-highlights-top-cards{
+    display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding:20px 80px;
+  gap: 25px;
+  margin-bottom: 20px;
+
+}
 .atc-about-top-cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 25px;
-  margin-bottom: 60px;
+  margin-bottom: 20px;
+
 }
 
 .atc-about-card {
+  width:80%;
   background: #fff;
   padding: 30px 20px;
   border-radius: 16px;
@@ -336,30 +358,66 @@ body {
   color: #555;
   font-size: 14px;
 }
+@media (max-width: 1440px) {
+  
+  .atc-highlights-top-cards{
+ 
+  padding:20px 80px;
+  gap: 0px;
+ 
+
+}
+
+}
+@MEDIA(max-width:1100px){
+  .atc-highlights-top-cards { 
+    grid-template-columns: repeat(2, 1fr);
+    gap:15px; 
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+  }
+    .atc-highlights-container{
+ width: 100%;
+  /* position: relative;
+  margin: 0 auto; */
+  clip-path: none;
+ 
+ padding: 0 60px;
+  
+}
+}
 
 @media (max-width: 1024px) {
   .atc-about-top-cards { gap: 20px; }
   .atc-about-card { padding: 25px 15px; }
+  
+
 }
 
 @media (max-width: 900px) {
-  .atc-about-top-cards { grid-template-columns: repeat(2, 1fr); }
+
+  .atc-about-top-cards,.atc-highlights-top-cards { grid-template-columns: repeat(2, 1fr); }
   .atc-about-content { grid-template-columns: 1fr; gap: 40px; }
 }
 
 @media (max-width: 768px) {
+  .atc-highlights-top-cards{ grid-template-columns: 1fr; }
   .atc-about { padding: 60px 0; }
   .atc-about-top-cards { gap: 15px; }
   .atc-about-card { padding: 20px 15px; }
   .atc-about-card h3 { font-size: 16px; }
   .atc-about-right { gap: 15px; }
   .atc-about-stat { padding: 25px 15px; }
+   .atc-highlights-top-cards { padding: 30px; }
 }
 
 @media (max-width: 480px) {
-  .atc-about-top-cards { grid-template-columns: 1fr; }
+  .atc-about-top-cards{ grid-template-columns: 1fr; }
   .atc-about-right { grid-template-columns: 1fr; }
   .atc-about-title { font-size: 24px; }
+   .atc-highlights-top-cards { padding: 20px 0px; }
+ 
 }
 
 /* ============================================ */

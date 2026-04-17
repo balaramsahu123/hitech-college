@@ -108,18 +108,24 @@ const Home = () => {
         </div>
       </section> */}
       <HeroSection />
+      <section className="atc-highlights">
+        <div className='atc-highlights-container'>
+          <div className="atc-highlights-top-cards">
+            <div className="atc-about-card"><FaBookOpen className="atc-about-icon" /><h3>15+ Courses</h3><p>UG & PG Programs</p></div>
+            <div className="atc-about-card"><FaUniversity className="atc-about-icon" /><h3>Modern Campus</h3><p>State-of-the-art Facilities</p></div>
+            <div className="atc-about-card"><FaBriefcase className="atc-about-icon" /><h3>90% Placement <Link to="" style={{fontSize:'0.9rem'}}>T&C</Link></h3><p>Top Companies Recruit</p></div>
+            <div className="atc-about-card"><FaAward className="atc-about-icon" /><h3>NAAC Accredited</h3><p>Quality Assured</p></div>
+          </div>
+        </div>
+        
+        </section>
 
 
 
       {/* About Section (Legacy) */}
       <section className="atc-about">
         <div className="atc-about-container">
-          <div className="atc-about-top-cards">
-            <div className="atc-about-card"><FaBookOpen className="atc-about-icon" /><h3>15+ Courses</h3><p>UG & PG Programs</p></div>
-            <div className="atc-about-card"><FaUniversity className="atc-about-icon" /><h3>Modern Campus</h3><p>State-of-the-art Facilities</p></div>
-            <div className="atc-about-card"><FaBriefcase className="atc-about-icon" /><h3>90% Placement <Link to="" style={{fontSize:'0.9rem'}}>T&C</Link></h3><p>Top Companies Recruit</p></div>
-            <div className="atc-about-card"><FaAward className="atc-about-icon" /><h3>NAAC Accredited</h3><p>Quality Assured</p></div>
-          </div>
+          
           <div className="atc-about-content">
             <div className="atc-about-left">
               <span className="atc-about-tag">ABOUT US</span>
