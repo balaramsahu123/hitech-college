@@ -119,7 +119,7 @@ const About = () => {
               </div>
             </div>
             <div className="principal-info">
-              <h3>Dr. S. K. Mishra</h3>
+              <h3>Dr. Deepak Ranjan Dash</h3>
               <p>Principal</p>
             </div>
           </div>
@@ -146,7 +146,7 @@ const About = () => {
             </p>
             <p className="signature">
               — Best Regards<br />
-              <strong>Dr. S. K. Mishra</strong><br />
+              <strong>Dr. Deepak Ranjan Dash</strong><br />
               Principal, HIIT Jeypore
             </p>
           </div>
