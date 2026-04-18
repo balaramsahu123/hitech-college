@@ -83,28 +83,28 @@ const Department = () => {
 
   return (
     <motion.div 
-      className="reports-container"
+      className="dept-reports-container"
       initial="hidden"
       animate="visible"
       variants={containerVariants}
     >
-      <div className="reports-header">
+      <div className="dept-reports-header">
         <motion.div variants={itemVariants}>
-          <h2 className="reports-title">
+          <h2 className="dept-reports-title">
             <FaChartLine /> Our Department
           </h2>
         </motion.div>
-        <motion.p variants={itemVariants} className="reports-subtitle">
+        <motion.p variants={itemVariants} className="dept-reports-subtitle">
           Student Enrollment & Department wise Data Report
         </motion.p>
       </div>
 
       {/* Year Tabs with Motion */}
-      <motion.div className="year-tabs" variants={itemVariants}>
+      <motion.div className="dept-year-tabs" variants={itemVariants}>
         {Object.keys(reportsData).map((year) => (
           <motion.button
             key={year}
-            className={`year-tab ${activeYear === year ? 'active' : ''}`}
+            className={`dept-year-tab ${activeYear === year ? 'dept-active' : ''}`}
             onClick={() => setActiveYear(year)}
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.95 }}
@@ -114,7 +114,7 @@ const Department = () => {
             {year}
             {activeYear === year && (
               <motion.span
-                className="tab-indicator"
+                className="dept-tab-indicator"
                 layoutId="activeYear"
                 transition={{ type: "spring", stiffness: 500, damping: 30 }}
               />
@@ -124,16 +124,16 @@ const Department = () => {
       </motion.div>
 
       {/* Statistics Cards */}
-      <motion.div className="stats-cards" variants={itemVariants}>
+      <motion.div className="dept-stats-cards" variants={itemVariants}>
         <motion.div
-          className="stat-card"
+          className="dept-stat-card"
           variants={cardVariants}
           whileHover="hover"
         >
-          <div className="stat-icon">
+          <div className="dept-stat-icon">
             <FaUniversity />
           </div>
-          <div className="stat-info">
+          <div className="dept-stat-info">
             <h3>Total Sanctioned</h3>
             <motion.p
               key={totals.sanctioned}
@@ -147,14 +147,14 @@ const Department = () => {
         </motion.div>
 
         <motion.div
-          className="stat-card"
+          className="dept-stat-card"
           variants={cardVariants}
           whileHover="hover"
         >
-          <div className="stat-icon">
+          <div className="dept-stat-icon">
             <FaUserGraduate />
           </div>
-          <div className="stat-info">
+          <div className="dept-stat-info">
             <h3>Total Admitted</h3>
             <motion.p
               key={totals.admitted}
@@ -168,14 +168,14 @@ const Department = () => {
         </motion.div>
 
         <motion.div
-          className="stat-card"
+          className="dept-stat-card"
           variants={cardVariants}
           whileHover="hover"
         >
-          <div className="stat-icon">
+          <div className="dept-stat-icon">
             <FaUsers />
           </div>
-          <div className="stat-info">
+          <div className="dept-stat-info">
             <h3>Total Students</h3>
             <motion.p
               key={totals.totalStudents}
@@ -187,33 +187,11 @@ const Department = () => {
             </motion.p>
           </div>
         </motion.div>
-
-        <motion.div
-          className="stat-card"
-          variants={cardVariants}
-          whileHover="hover"
-        >
-          <div className="stat-icon">
-            <FaDoorOpen />
-          </div>
-          <div className="stat-info">
-            <h3>Left</h3>
-            <motion.p
-              key={totals.left}
-              initial={{ scale: 1.2, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ duration: 0.3 }}
-              style={{ color: totals.left > 100 ? '#dc3545' : totals.left > 50 ? '#fd7e14' : '#28a745' }}
-            >
-              {totals.left}
-            </motion.p>
-          </div>
-        </motion.div>
       </motion.div>
 
       {/* Data Table */}
-      <motion.div className="table-wrapper" variants={itemVariants}>
-        <table className="reports-table">
+      <motion.div className="dept-table-wrapper" variants={itemVariants}>
+        <table className="dept-reports-table">
           <thead>
             <tr>
               <th>S.No.</th>
@@ -221,7 +199,6 @@ const Department = () => {
               <th>Sanctioned Strength</th>
               <th>Admitted</th>
               <th>Total Students</th>
-              <th>Left</th>
             </tr>
           </thead>
           <tbody>
@@ -239,37 +216,20 @@ const Department = () => {
                   transition={{ duration: 0.3, delay: index * 0.05 }}
                 >
                   <td>{index + 1}</td>
-                  <td className="dept-name">
+                  <td className="dept-name-cell">
                     <FaBuilding className="dept-icon" />
                     {dept.department}
                   </td>
                   <td>{dept.sanctioned}</td>
                   <td>{dept.admitted}</td>
                   <td>{dept.totalStudents}</td>
-                  <td className={dept.left > 50 ? 'high-left' : dept.left > 20 ? 'medium-left' : ''}>
-                    <div className="left-indicator">
-                      {dept.left > 50 && <FaExclamationTriangle className="warning-icon" />}
-                      {dept.left === 0 && <FaCheckCircle className="success-icon" />}
-                      {dept.left}
-                    </div>
-                    {hoveredRow === index && dept.left > 50 && (
-                      <motion.div
-                        className="tooltip"
-                        initial={{ opacity: 0, y: -10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -10 }}
-                      >
-                        High dropout rate!
-                      </motion.div>
-                    )}
-                  </td>
                 </motion.tr>
               ))}
             </AnimatePresence>
           </tbody>
           <tfoot>
             <motion.tr 
-              className="total-row"
+              className="dept-total-row"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
@@ -278,7 +238,6 @@ const Department = () => {
               <td><strong>{totals.sanctioned}</strong></td>
               <td><strong>{totals.admitted}</strong></td>
               <td><strong>{totals.totalStudents}</strong></td>
-              <td><strong>{totals.left}</strong></td>
             </motion.tr>
           </tfoot>
         </table>
@@ -286,11 +245,11 @@ const Department = () => {
 
       {/* Download Button */}
       <motion.div 
-        className="download-section"
+        className="dept-download-section"
         variants={itemVariants}
       >
         <motion.button 
-          className="download-btn"
+          className="dept-download-btn"
           onClick={() => window.print()}
           whileHover={{ scale: 1.05, y: -2 }}
           whileTap={{ scale: 0.95 }}

@@ -20,7 +20,7 @@ const approvalsData = [
     description: "All India Council for Technical Education",
     details: "Type of Institution: Private | Approved for Engineering, Management & Diploma Programs",
     status: "Approved",
-    logo: "/images/aicte-logo.png",
+    logo: "/image/aicte.jpeg",
     year: "2000",
     pdfLinks: {
       "2022-2023": "/Approvals_pdf/EOA-22-23.pdf",
@@ -34,7 +34,7 @@ const approvalsData = [
     description: "State Council for Technical Education and Vocational Training",
     details: "Bhubaneswar, Odisha | Type of Institution: Private | Approved for Diploma Programs",
     status: "Accredited",
-    logo: "/images/sctevt-logo.png",
+    logo: "/image/sctevt.jpeg",
     year: "2000",
     pdfLinks: {
       "2022-2023": "/Approvals_pdf/sctevt-2022-23.pdf",
@@ -48,7 +48,7 @@ const approvalsData = [
     description: "Biju Patnaik University of Technology",
     details: "Rourkela, Odisha | Type of Institution: Private | Affiliated for B.Tech & M.Tech Programs",
     status: "Affiliated",
-    logo: "/images/bput-logo.png",
+    logo: "/image/bput.png",
     year: "2002",
     pdfLinks: {
       "2022-2023": "/Approvals_pdf/bput-2022-23.pdf",
@@ -62,27 +62,13 @@ const approvalsData = [
     description: "Department of Higher Education",
     details: "Recognized by Government of Odisha | Type of Institution: Private",
     status: "Recognized",
-    logo: "/images/odisha-gov-logo.png",
+    logo: "/image/Government of Odisha.png",
     year: "2000",
     pdfLinks: {
       "2022-2023": "/Approvals_pdf/odisha-gov-2022-23.pdf",
       "2023-2024": "/Approvals_pdf/odisha-gov-2023-24.pdf",
       "2024-2025": "/Approvals_pdf/odisha-gov-2024-25.pdf",
       "2025-2026": "/Approvals_pdf/odisha-gov-2025-26.pdf"
-    }
-  },
-  {
-    title: "UGC",
-    description: "University Grants Commission",
-    details: "Affiliated programs approved by university | 2(f) & 12(B) Status",
-    status: "Approved",
-    logo: "/images/ugc-logo.png",
-    year: "2005",
-    pdfLinks: {
-      "2022-2023": "/Approvals_pdf/ugc-2022-23.pdf",
-      "2023-2024": "/Approvals_pdf/ugc-2023-24.pdf",
-      "2024-2025": "/Approvals_pdf/ugc-2024-25.pdf",
-      "2025-2026": "/Approvals_pdf/ugc-2025-26.pdf"
     }
   }
 ];
