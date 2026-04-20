@@ -31,7 +31,7 @@ function CampusLife() {
     { src: "/collegeimage/college11.jpeg", alt: "loading", icon: FaTree, title: "Green Campus", description: "Lush green environment for peaceful learning", category: "Nature", fullDesc: "Our 50+ acre campus features beautifully landscaped gardens, walking paths, and green spaces that provide a serene environment for learning and relaxation. The botanical garden houses over 100 species of plants and trees." },
     { src: "/collegeimage/college33.jpeg", alt: "loading", icon: FaUniversity, title: "Main Building", description: "Modern architecture with state-of-art facilities", category: "Infrastructure", fullDesc: "The iconic main building features modern architecture, spacious lecture halls, faculty offices, and administrative facilities. Designed to inspire learning and collaboration." },
     { src: "/collegeimage/college22.jpeg", alt: "loading", icon: FaFutbol, title: "Sports Complex", description: "Indoor & outdoor sports facilities", category: "Sports", fullDesc: "Our world-class sports complex includes a cricket ground, football field, basketball courts, tennis courts, swimming pool, and fully equipped gymnasium." },
-    { src: "/collegeimage/library.jpg", alt: "Library", icon: FaBook, title: "Central Library", description: "50,000+ books and digital resources", category: "Academics", fullDesc: "The central library houses over 50,000 books, journals, and digital resources. Features include reading rooms, digital archives, and 24/7 study areas." },
+    { src: "/collegeimage/library.jpg", alt: "loading        ", icon: FaBook, title: "Central Library", description: "50,000+ books and digital resources", category: "Academics", fullDesc: "The central library houses over 50,000 books, journals, and digital resources. Features include reading rooms, digital archives, and 24/7 study areas." },
     //{ src: "/collegeimage/hostel.jpg", alt: "Hostel", icon: FaBed, title: "Students Hostel", description: "Comfortable accommodation for outstation students", category: "Facility", fullDesc: "Separate hostel facilities for boys and girls with modern amenities, nutritious meals, 24/7 security, and recreational areas for comfortable living." },
     //{ src: "/collegeimage/lab-students.jpg", alt: "Computer Lab", icon: FaLaptopCode, title: "Modern Labs", description: "Cutting-edge equipment and technology", category: "Academics", fullDesc: "State-of-the-art laboratories equipped with the latest technology for hands-on learning and research in computer science, electronics, and mechanical engineering." },
     //{ src: "/collegeimage/classroom.jpg", alt: "Classroom", icon: FaChalkboardTeacher, title: "Smart Classrooms", description: "Digital learning with smart boards", category: "Academics", fullDesc: "Smart classrooms equipped with interactive whiteboards, projectors, and high-speed internet to facilitate modern digital learning experiences." },
@@ -261,16 +261,7 @@ function CampusLife() {
                         <div className="card-image-full">
                           <img src={image.src} alt={image.alt} />
                           <div className="card-overlay-middle">
-                            <div className="overlay-middle-content">
-                              <div className="overlay-icon-large">
-                                <image.icon />
-                              </div>
-                              <h3>{image.title}</h3>
-                              <p>{image.description}</p>
-                              <button className="explore-btn">
-                                <FaInfoCircle /> Explore More
-                              </button>
-                            </div>
+                            
                           </div>
                         </div>
                       </div>
