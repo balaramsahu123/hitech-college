@@ -237,7 +237,7 @@ body {
 
 .atc-highlights-top-cards{
     display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   padding:20px 80px;
   gap: 25px;
   margin-bottom: 20px;
@@ -371,7 +371,7 @@ body {
 }
 @MEDIA(max-width:1100px){
   .atc-highlights-top-cards { 
-    grid-template-columns: repeat(2, 1fr);
+    /* grid-template-columns: 1fr; */
     gap:15px; 
     align-items: center;
     justify-content: center;
@@ -397,7 +397,8 @@ body {
 
 @media (max-width: 900px) {
 
-  .atc-about-top-cards,.atc-highlights-top-cards { grid-template-columns: repeat(2, 1fr); }
+  .atc-about-top-cards { grid-template-columns: repeat(2, 1fr); }
+    .atc-highlights-top-cards{ grid-template-columns: 1fr; }
   .atc-about-content { grid-template-columns: 1fr; gap: 40px; }
 }
 

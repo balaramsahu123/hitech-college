@@ -2,11 +2,11 @@ import React, { useEffect, useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import CampusLife from './Home/CampusLife';
 import HeroSection from './Home/HeroSection';
-import { 
-  FaBookOpen, FaUniversity, FaBriefcase, FaAward, FaBell, 
-  FaCalendarAlt, FaHome, FaBook, FaDumbbell, FaFlask, 
-  FaHeart, FaQuoteLeft, FaGraduationCap, FaArrowRight, 
-  FaFacebook, FaInstagram, FaMapMarkerAlt, FaClock, 
+import {
+  FaBookOpen, FaUniversity, FaBriefcase, FaAward, FaBell,
+  FaCalendarAlt, FaHome, FaBook, FaDumbbell, FaFlask,
+  FaHeart, FaQuoteLeft, FaGraduationCap, FaArrowRight,
+  FaFacebook, FaInstagram, FaMapMarkerAlt, FaClock,
   FaBuilding, FaChalkboardTeacher, FaUsers, FaLaptopCode,
   FaGoogle, FaCamera, FaChevronRight, FaAd
 } from "react-icons/fa";
@@ -111,21 +111,21 @@ const Home = () => {
       <section className="atc-highlights">
         <div className='atc-highlights-container'>
           <div className="atc-highlights-top-cards">
-            <div className="atc-about-card"><FaBookOpen className="atc-about-icon" /><h3>15+ Courses</h3><p>UG & PG Programs</p></div>
+            <div className="atc-about-card"><FaBookOpen className="atc-about-icon" /><h3>2 Courses</h3><p>Diploma & Btech</p></div>
             <div className="atc-about-card"><FaUniversity className="atc-about-icon" /><h3>Modern Campus</h3><p>State-of-the-art Facilities</p></div>
-            <div className="atc-about-card"><FaBriefcase className="atc-about-icon" /><h3>90% Placement <Link to="" style={{fontSize:'0.9rem'}}>T&C</Link></h3><p>Top Companies Recruit</p></div>
-            <div className="atc-about-card"><FaAward className="atc-about-icon" /><h3>NAAC Accredited</h3><p>Quality Assured</p></div>
+            <div className="atc-about-card"><FaBriefcase className="atc-about-icon" /><h3>90% Placement <Link to="" style={{ fontSize: '0.9rem' }}>T&C</Link></h3><p>Top Companies Recruit</p></div>
+            {/* <div className="atc-about-card"><FaAward className="atc-about-icon" /><h3>NAAC Accredited</h3><p>Quality Assured</p></div> */}
           </div>
         </div>
-        
-        </section>
+
+      </section>
 
 
 
       {/* About Section (Legacy) */}
       <section className="atc-about">
         <div className="atc-about-container">
-          
+
           <div className="atc-about-content">
             <div className="atc-about-left">
               <span className="atc-about-tag">ABOUT US</span>
@@ -144,14 +144,14 @@ const Home = () => {
       </section>
 
       <CampusLife />
-      
+
 
       {/* Notice Section in Corner + Academic Calendar moved to Academics */}
       <section className="notice-academics-row">
         <NoticeSection />
       </section>
 
-      
+
 
       {/* PLACEMENT TAB (Dedicated Section) */}
       <section className="placement-tab" id="placement">
@@ -178,7 +178,7 @@ const Home = () => {
 
       {/* Testimonials Section (Kept as is) */}
       <section className="testimonials">
-        <div style={{textAlign:'center'}}><p className="sub-title">TESTIMONIALS</p><h2>What Our Students Say</h2></div>
+        <div style={{ textAlign: 'center' }}><p className="sub-title">TESTIMONIALS</p><h2>What Our Students Say</h2></div>
         <div className="testimonial-container">
           {[
             { text: "ATC Institute transformed my career. The faculty support and placement cell helped me land my dream job at a top tech company.", name: "Priya Sharma", course: "B.Tech CSE, 2025", initial: "P" },
@@ -201,7 +201,7 @@ const Home = () => {
         <div className="cta-buttons"><Link to="/contact"><button className="contact-btn">Contact Us</button></Link></div>
       </section>
 
-     
+
     </div>
   );
 };
