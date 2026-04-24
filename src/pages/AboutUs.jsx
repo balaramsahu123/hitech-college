@@ -112,14 +112,14 @@ const About = () => {
             <div className="principal-image-wrapper">
               <img src="/image/principal.jpg" alt="Principal" />
               <div className="principal-overlay">
-                <h4>Dr. S. K. Mishra</h4>
+                <h4>Dr. Deepak Ranjan Dash</h4>
                 <p>Principal</p>
-                <p>Ph.D. in Computer Science</p>
+                <p>M-Tech, PHD</p>
                 <p>20+ Years in Education</p>
               </div>
             </div>
             <div className="principal-info">
-              <h3>Dr. S. K. Mishra</h3>
+              <h3>Dr. Deepak Ranjan Dash</h3>
               <p>Principal</p>
             </div>
           </div>
@@ -146,7 +146,7 @@ const About = () => {
             </p>
             <p className="signature">
               — Best Regards<br />
-              <strong>Dr. S. K. Mishra</strong><br />
+              <strong>Dr. Deepak Ranjan Dash</strong><br />
               Principal, HIIT Jeypore
             </p>
           </div>

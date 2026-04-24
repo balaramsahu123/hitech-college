@@ -75,11 +75,14 @@
 /* ===== TOP FACULTY ===== */
 .top-faculty {
   display: flex;
-  justify-content: center;
-  gap: 40px;
-  padding: 20px 40px;
+  justify-content: center;   
+  gap: 30px;                 
+  padding: 20px;
   background: #f5f6f8;
-  flex-wrap: nowrap;
+
+  flex-wrap: wrap;           
+  max-width: 900px;          
+  margin: 0 auto;            
 }
 
 .top-faculty .faculty-card {

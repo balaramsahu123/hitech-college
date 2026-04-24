@@ -4,35 +4,35 @@ import "../../css/Faculty.css";
 const boardData = [
   {
     id: 1,
-    initials: "DR",
-    name: "Dr. Deepak Ranjan Dash",
-    role: "principal",
+    initials: "AR",
+    name: "CA. N Ananda Rao",
+    role: "Chairman",
     dept: "Board of Management",
-    image: ""   // add image if available
+    image: "/member-img/anand.jpeg.png"
   },
   {
     id: 2,
-    initials: "AP",
-    name: "Alokmaya Panigrahi",
-    role: "Vice Chairman",
+    initials: "DD",
+    name: "Dr. Deepak Ranjan Dash",
+    role: "Director",
     dept: "Board of Management",
-    image: "/assets/faculty/alokmaya.jpg"
+    image: "/member-img/deepak.jpeg.png"
   },
   {
     id: 3,
-    initials: "SM",
-    name: "S. Member Name",
+    initials: "AD",
+    name: "Mrs. Amita Dash",
     role: "Board Member",
-    dept: "Academic Council",
-    image: ""
+    dept: "Board of Management",
+    image: "/member-img/Amita.jpeg.png"
   },
   {
     id: 4,
-    initials: "RM",
-    name: "R. Member Name",
+    initials: "AR",
+    name: "Mrs. Asha Rani",
     role: "Board Member",
-    dept: "Administration",
-    image: ""
+    dept: "Board of Management",
+    image: "/member-img/Asha.jpeg.png"
   }
 ];
 

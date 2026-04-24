@@ -95,7 +95,7 @@
   border-color: #ffd9b3;
 }
 
-/* Logo Wrapper */
+/* Logo Wrapper - Fixed Size Container */
 .approval-logo-wrapper {
   width: 100px;
   height: 100px;
@@ -108,6 +108,7 @@
   overflow: hidden;
   border: 2px solid #eee;
   transition: all 0.3s ease;
+  flex-shrink: 0;
 }
 
 .approval-card:hover .approval-logo-wrapper {
@@ -115,10 +116,31 @@
   transform: scale(1.05);
 }
 
+/* Logo Image - Fixed Height and Width */
 .approval-logo {
   width: 70px;
   height: 70px;
+  min-width: 70px;
+  min-height: 70px;
+  max-width: 70px;
+  max-height: 70px;
   object-fit: contain;
+  display: block;
+}
+
+/* Alternative: If you want logos to fill the wrapper completely */
+.approval-logo-fill {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Alternative: If you want logos to maintain aspect ratio */
+.approval-logo-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
 }
 
 /* Card Content */
@@ -471,11 +493,41 @@
   .approval-card {
     padding: 20px;
   }
+  
+  /* Adjust logo size for mobile */
+  .approval-logo-wrapper {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .approval-logo {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    min-height: 55px;
+    max-width: 55px;
+    max-height: 55px;
+  }
 }
 
 @media (max-width: 480px) {
   .approvals-header h1 {
     font-size: 1.6rem;
+  }
+  
+  /* Adjust logo size for small mobile */
+  .approval-logo-wrapper {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .approval-logo {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+    max-width: 50px;
+    max-height: 50px;
   }
 }
 
@@ -501,3 +553,35 @@
 .approval-card:nth-child(3) { animation-delay: 0.3s; }
 .approval-card:nth-child(4) { animation-delay: 0.4s; }
 .approval-card:nth-child(5) { animation-delay: 0.5s; }
+
+/* Additional utility classes for different logo sizing needs */
+.approval-logo-sm {
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  min-height: 60px;
+  max-width: 60px;
+  max-height: 60px;
+}
+
+.approval-logo-lg {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  min-height: 80px;
+  max-width: 80px;
+  max-height: 80px;
+}
+
+/* For square logos that need to fit in circle */
+.approval-logo-square {
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* For logos with white background */
+.approval-logo-white-bg {
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 12px;
+}
