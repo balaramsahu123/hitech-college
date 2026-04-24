@@ -100,6 +100,33 @@
     font-size: 11px;
   }
 }
+/* HEADER ACTIONS (arrow + download) */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* DOWNLOAD ICON BUTTON */
+.icon-download {
+  width: 34px;
+  height: 34px;
+  background: #f97316;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.icon-download:hover {
+  background: #ea580c;
+  transform: scale(1.1);
+}
 
 
 

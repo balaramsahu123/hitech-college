@@ -4,36 +4,41 @@ import { FaUserTie, FaEnvelope, FaPhone, FaIdCard } from "react-icons/fa";
 const OfficialsTab = () => {
   const examOfficials = [
     {
-      name: "Dr. S. K. Mishra",
-      designation: "Chief Examination Superintendent",
+      name: "ALOK MAYA PANIGRAHI",
+      designation: "VICE -PRINCIPAL",
+      position:"Chief Examination Superintendent",
       email: "exam@hiit.ac.in",
       phone: "+91-12345-67890",
       room: "Room No. 101, Examination Block"
     },
     {
-      name: "Prof. A. K. Das",
-      designation: "Deputy Examination Superintendent",
+      name: "NALINI KANTA PRUSTI",
+      designation: "HOD,ELECTRICAL,ENGG",
+      position:"Deputy Examination Superintendent",
       email: "deputy.exam@hiit.ac.in",
       phone: "+91-12345-67891",
       room: "Room No. 102, Examination Block"
     },
     {
-      name: "Mr. R. K. Patra",
-      designation: "Assistant Examination Superintendent",
+      name: "BASANTA NAHAK",
+      designation: "HOD,AE&I ENGG",
+      position:"Assistant Examination Superintendent",
       email: "assistant.exam@hiit.ac.in",
       phone: "+91-12345-67892",
       room: "Room No. 103, Examination Block"
     },
     {
-      name: "Mrs. S. Mohanty",
-      designation: "Exam Coordinator - Theory",
+      name: "JAGANNATH TRIPATHY",
+      designation: "LECT,PHYSICS",
+      position:"Exam Coordinator - Theory",
       email: "theory.exam@hiit.ac.in",
       phone: "+91-12345-67893",
       room: "Room No. 104, Examination Block"
     },
     {
-      name: "Mr. B. K. Sahoo",
-      designation: "Exam Coordinator - Practical",
+      name: "SHALINI SAHOO",
+      designation: "HOD,CIVIL ENGG",
+      position:"Exam Coordinator - Practical",
       email: "practical.exam@hiit.ac.in",
       phone: "+91-12345-67894",
       room: "Room No. 105, Examination Block"
@@ -57,9 +62,10 @@ const OfficialsTab = () => {
                 <h4>{official.name}</h4>
                 <p className="official-designation">{official.designation}</p>
                 <div className="official-contact">
-                  <span><FaEnvelope /> {official.email}</span>
+                  <span> {official.position}</span>
+                  {/* <span><FaEnvelope /> {official.email}</span>
                   <span><FaPhone /> {official.phone}</span>
-                  <span><FaIdCard /> {official.room}</span>
+                  <span><FaIdCard /> {official.room}</span> */}
                 </div>
               </div>
             </div>

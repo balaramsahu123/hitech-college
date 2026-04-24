@@ -241,6 +241,9 @@ body {
   padding:20px 80px;
   gap: 25px;
   margin-bottom: 20px;
+  align-items: center;
+  margin-left: 50px;
+  
 
 }
 .atc-about-top-cards {
@@ -364,6 +367,7 @@ body {
  
   padding:20px 80px;
   gap: 0px;
+   margin-left: 50px;
  
 
 }
@@ -376,6 +380,7 @@ body {
     align-items: center;
     justify-content: center;
     justify-items: center;
+     margin-left: 0px;
   }
     .atc-highlights-container{
  width: 100%;

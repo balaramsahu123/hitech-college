@@ -21,7 +21,7 @@ const boardData = [
   {
     id: 3,
     initials: "AD",
-    name: "Mrs. Amita Dash",
+    name: "Smt. Amita Dash",
     role: "Board Member",
     dept: "Board of Management",
     image: "/member-img/Amita.jpeg.png"
@@ -29,7 +29,7 @@ const boardData = [
   {
     id: 4,
     initials: "AR",
-    name: "Mrs. Asha Rani",
+    name: "Smt. Asha Rani",
     role: "Board Member",
     dept: "Board of Management",
     image: "/member-img/Asha.jpeg.png"
