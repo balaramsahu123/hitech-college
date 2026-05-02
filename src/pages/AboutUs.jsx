@@ -127,7 +127,7 @@ const About = () => {
            {/* RIGHT CONTENT */}
           <div className="principal-content">
             <div className="quote-icon">
-              <FaQuoteLeft /> Pricipal Message
+              <FaQuoteLeft /> Principal Message
             </div>
             <p>
               Welcome to HIIT, Jeypore, where we transform aspiring minds into accomplished 
