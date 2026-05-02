@@ -10,35 +10,35 @@ const placementData = {
 
     team: [
         {
-            name: "Mr. John Doe",
+            name: "Y Madhuri",
             role: "Placement Officer",
             image: "https://randomuser.me/api/portraits/men/1.jpg",
         },
         {
-            name: "Ms. Priya Sharma",
+            name: "Shyama Prasad Patra",
             role: "Coordinator",
             image: "https://randomuser.me/api/portraits/women/2.jpg",
         },
         {
-            name: "Mr. Rahul Verma",
+            name: "Tofan Kumar Gouda",
             role: "Training Head",
             image: "https://randomuser.me/api/portraits/men/3.jpg",
         },
         {
-            name: "Ms. Anjali Mehta",
+            name: "Subhashree Dash",
             role: "HR Coordinator",
             image: "https://randomuser.me/api/portraits/women/4.jpg",
         },
         {
-            name: "Mr. Amit Das",
+            name: "Shalini Sahoo",
             role: "Placement Assistant",
             image: "https://randomuser.me/api/portraits/men/5.jpg",
         },
-        {
-            name: "Ms. Neha Singh",
-            role: "Soft Skills Trainer",
-            image: "https://randomuser.me/api/portraits/women/6.jpg",
-        },
+        // {
+        //     name: "Ms. Neha Singh",
+        //     role: "Soft Skills Trainer",
+        //     image: "https://randomuser.me/api/portraits/women/6.jpg",
+        // },
     ],
 
     activities: [
@@ -68,23 +68,23 @@ const placementData = {
         "Final Selection",
     ],
 
-   companies: [
-  { name: "TCS", logo: "/companieslogo/tcs.jpg" },
-  { name: "Infosys", logo: "/companieslogo/infosys.jpg" },
-  { name: "Wipro", logo: "/companieslogo/wipro.jpg" },
-  { name: "Capgemini", logo: "/companieslogo/capgemini.jpg" },
-  { name: "Accenture", logo: "/companieslogo/accenture.jpg" },
-  { name: "HCL", logo: "/companieslogo/hcl.jpg" },
-  { name: "IBM", logo: "/companieslogo/ibm.jpg" },
-  { name: "Cognizant", logo: "/companieslogo/cognizant.jpg" },
-  { name: "Tech Mahindra", logo: "/companieslogo/techmahindra.jpg" },
-  { name: "Amazon", logo: "/companieslogo/amazon.jpg" },
-  { name: "Google", logo: "/companieslogo/google.jpg" },
-  { name: "Microsoft", logo: "/companieslogo/microsoft.jpg" },
-  { name: "Deloitte", logo: "/companieslogo/deloitte.jpg" },
-  { name: "Oracle", logo: "/companieslogo/oracle.jpg" },
-  { name: "SAP", logo: "/companieslogo/sap.jpg" },
-],
+    companies: [
+        { name: "TCS", logo: "/companieslogo/tcs.jpg" },
+        { name: "Infosys", logo: "/companieslogo/infosys.jpg" },
+        { name: "Wipro", logo: "/companieslogo/wipro.jpg" },
+        { name: "Capgemini", logo: "/companieslogo/capgemini.jpg" },
+        { name: "Accenture", logo: "/companieslogo/accenture.jpg" },
+        { name: "HCL", logo: "/companieslogo/hcl.jpg" },
+        { name: "IBM", logo: "/companieslogo/ibm.jpg" },
+        { name: "Cognizant", logo: "/companieslogo/cognizant.jpg" },
+        { name: "Tech Mahindra", logo: "/companieslogo/techmahindra.jpg" },
+        { name: "Amazon", logo: "/companieslogo/amazon.jpg" },
+        { name: "Google", logo: "/companieslogo/google.jpg" },
+        { name: "Microsoft", logo: "/companieslogo/microsoft.jpg" },
+        { name: "Deloitte", logo: "/companieslogo/deloitte.jpg" },
+        { name: "Oracle", logo: "/companieslogo/oracle.jpg" },
+        { name: "SAP", logo: "/companieslogo/sap.jpg" },
+    ],
 };
 
 const Placement = () => {
@@ -109,25 +109,28 @@ const Placement = () => {
             </section>
 
             {/* TEAM */}
+            {/* TEAM TABLE */}
             <section className="placement-team">
-                <h2 className="placement-heading">Meet Our Placement Team</h2>
+                <h2 className="placement-heading">Placement Section</h2>
 
-                <div className="team-grid">
-                    {placementData.team.map((member, index) => (
-                        <div key={index} className="team-card-row">
+                <div className="placement-table-container">
+                    <table className="placement-table">
+                        <thead>
+                            <tr>
+                                <th>SL NO</th>
+                                <th>NAME</th>
+                            </tr>
+                        </thead>
 
-                            <div className="team-image">
-                                <img src={member.image} alt={member.name} />
-                            </div>
-
-                            <div className="team-content">
-                                <h3>{member.name}</h3>
-                                <p className="role">{member.role}</p>
-
-                            </div>
-
-                        </div>
-                    ))}
+                        <tbody>
+                            {placementData.team.map((member, index) => (
+                                <tr key={index}>
+                                    <td>{index + 1}</td>
+                                    <td>{member.name.toUpperCase()}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
                 </div>
             </section>
             {/* ACTIVITIES */}
@@ -158,30 +161,30 @@ const Placement = () => {
             </section>
 
             {/* RECRUITERS */}
-          <section className="placement-companies">
-  <h2>Our Top Recruiters</h2>
+            <section className="placement-companies">
+                <h2>Our Top Recruiters</h2>
 
-  <div className="logo-slider">
-    <div className="logo-track">
+                <div className="logo-slider">
+                    <div className="logo-track">
 
-      {placementData.companies.map((company, index) => (
-        <div key={index} className="logo-item">
-          <img src={company.logo} alt={company.name} />
-          <p>{company.name}</p>
-        </div>
-      ))}
+                        {placementData.companies.map((company, index) => (
+                            <div key={index} className="logo-item">
+                                <img src={company.logo} alt={company.name} />
+                                <p>{company.name}</p>
+                            </div>
+                        ))}
 
-      {/* DUPLICATE for smooth loop */}
-      {placementData.companies.map((company, index) => (
-        <div key={"dup-" + index} className="logo-item">
-          <img src={company.logo} alt={company.name} />
-          <p>{company.name}</p>
-        </div>
-      ))}
+                        {/* DUPLICATE for smooth loop */}
+                        {placementData.companies.map((company, index) => (
+                            <div key={"dup-" + index} className="logo-item">
+                                <img src={company.logo} alt={company.name} />
+                                <p>{company.name}</p>
+                            </div>
+                        ))}
 
-    </div>
-  </div>
-</section>
+                    </div>
+                </div>
+            </section>
 
         </div>
     );

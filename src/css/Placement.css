@@ -271,3 +271,37 @@
   font-size: 14px;
   font-weight: 500;
 }
+/* TABLE SECTION */
+.placement-table-container {
+  max-width: 600px;
+  margin: 40px auto;
+  overflow-x: auto;
+}
+
+.placement-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.placement-table th {
+  background: #1a3a4f;
+  padding: 12px;
+  border: 1px solid #333;
+  font-weight: 600;
+  color:#fff;
+}
+
+.placement-table td {
+  padding: 10px;
+  border: 1px solid #333;
+  background: #f9fafb;
+  color:black;
+}
+
+/* Heading center */
+.placement-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
