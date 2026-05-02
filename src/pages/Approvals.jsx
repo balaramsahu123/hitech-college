@@ -26,7 +26,8 @@ const approvalsData = [
       "2022-2023": "/Approvals_pdf/EOA-22-23.pdf",
       "2023-2024": "/Approvals_pdf/EOA-2023-24.pdf",
       "2024-2025": "/Approvals_pdf/EOA-2024-25.pdf",
-      "2025-2026": "/Approvals_pdf/EOA-2025-26.pdf"
+      "2025-2026": "/Approvals_pdf/EOA-2025-26.pdf",
+      "2026-2027": "/Approvals_pdf/EOA- 2026-2027.PDF"
     }
   },
   {
