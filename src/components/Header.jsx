@@ -320,6 +320,7 @@ const Header = () => {
                     <li><Link to="/AcademicCommittee" onClick={closeMenu} style={{ color: 'black' }}>Academic Committee</Link></li>
                     <li><Link to="/WomanHarassment" onClick={closeMenu} style={{ color: 'black' }}>Woman Harassment Committee</Link></li>
                     <li><Link to="/RtiCell" onClick={closeMenu} style={{ color: 'black' }}>RTI Cell</Link></li>
+                    <li><Link to="/StudentCounsellingCell" onClick={closeMenu} style={{ color: 'black' }}>StudentCounsellingCell</Link></li>
 
                   </ul>
                 </li>
