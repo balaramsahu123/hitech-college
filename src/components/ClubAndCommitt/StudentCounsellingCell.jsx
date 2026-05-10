@@ -24,7 +24,7 @@ const GrievenceCommittee = () => {
 
   return (
     <div className="committee-table-container">
-      <h2 className="table-title">Grievance Committee</h2>
+      <h2 className="table-title">STUDENT COUNSELLING COMMITTEE</h2>
 
       <div className="table-wrapper">
         <table className="committee-table">
