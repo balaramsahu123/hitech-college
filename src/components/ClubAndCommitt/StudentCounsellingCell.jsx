@@ -17,7 +17,7 @@ const GrievenceCommittee = () => {
     {
       id: 3,
       name: "Mrs.Pratikhya Satapathy",
-      designation: "3	Mrs.Pratikhya Satapathy	Student Counsellor/Faculty	Member Secretary, HI-Tech Institute of Information & Technology,Jeypore",
+      designation: "Mrs.Pratikhya Satapathy	Student Counsellor/Faculty	Member Secretary, HI-Tech Institute of Information & Technology,Jeypore",
       position: "Member Secretary",
     }
   ];
