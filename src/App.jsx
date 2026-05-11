@@ -16,6 +16,7 @@ import Iqac from './pages/ClubAndCommitt/Iqac';
 import ScStDevlopmentComm from './pages/ClubAndCommitt/ScStDevlopmentComm';
 import StudentsGrievanceRedressalCommittee from './pages/ClubAndCommitt/StudentsGrievanceRedressalCommittee';
 import AcademicCommittee from './pages/ClubAndCommitt/AcademicCommittee';
+import StudentCounsellingCell from './pages/ClubAndCommitt/StudentCounsellingCell';
 import WomanHarassment from './pages/ClubAndCommitt/WomanHarassment';
 import RtiCell from './pages/ClubAndCommitt/RtiCell';
 import Examination from './pages/Examination';
@@ -79,6 +80,7 @@ const App = () => {
               <Route path="/AcademicCommittee" element={<AcademicCommittee />} />
               <Route path="/WomanHarassment" element={<WomanHarassment />} />
               <Route path="/RtiCell" element={<RtiCell />} />
+              <Route path="/StudentCounsellingCell" element={<StudentCounsellingCell />} />
             
             
             <Route path="/student-life" element={<StudentLife />} />
