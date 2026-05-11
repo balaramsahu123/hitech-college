@@ -421,3 +421,565 @@
 .dept-table-wrapper::-webkit-scrollbar-thumb:hover {
   background: #555;
 }
+/* Department.css - Add these styles */
+
+/* View Toggle Buttons */
+.dept-view-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #e2e8f0;
+  background: white;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: #667eea;
+  color: white;
+}
+
+.toggle-btn:hover:not(.active) {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+/* Yearly Table Styles */
+.dept-yearly-table th,
+.dept-yearly-table td {
+  text-align: center;
+}
+
+.dept-yearly-table .dept-name-cell {
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.strength-cell {
+  font-weight: 600;
+  text-align: center;
+}
+
+.first-year {
+  color: #3b82f6;
+  background: #eff6ff;
+}
+
+.second-year {
+  color: #10b981;
+  background: #ecfdf5;
+}
+
+.third-year {
+  color: #f59e0b;
+  background: #fffbeb;
+}
+
+.total-cell {
+  color: #8b5cf6;
+  background: #f5f3ff;
+  font-weight: 700;
+}
+
+.grand-total-card .dept-stat-icon {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+.grand-total-text {
+  color: #f59e0b !important;
+  font-size: 1.8rem !important;
+  font-weight: 800 !important;
+}
+
+/* Summary Bars */
+.dept-summary-bars {
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dept-summary-bars h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #1e293b;
+  margin-bottom: 1.25rem;
+}
+
+.summary-bars-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.summary-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bar-label {
+  width: 80px;
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.bar-wrapper {
+  flex: 1;
+  background: #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 40px;
+}
+
+.bar-fill {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 1rem;
+  border-radius: 12px;
+  transition: width 0.5s ease;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.bar-fill span {
+  color: white;
+}
+
+.first-year-bar {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+}
+
+.second-year-bar {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.third-year-bar {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+/* Table Note */
+.table-note {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+/* Semester View Enhancements */
+.dept-stat-sub {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  margin: 0.25rem 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dept-view-toggle {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .toggle-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .dept-yearly-table {
+    font-size: 0.8rem;
+  }
+  
+  .dept-yearly-table th,
+  .dept-yearly-table td {
+    padding: 0.5rem;
+  }
+  
+  .summary-bar-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .bar-label {
+    width: auto;
+  }
+  
+  .bar-wrapper {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .dept-stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .dept-yearly-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Department.css - Add these styles */
+
+/* Main Year Tabs */
+.dept-year-tabs-main {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.dept-year-tab-main {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dept-year-tab-main:hover {
+  border-color: #667eea;
+  color: #667eea;
+  transform: translateY(-2px);
+}
+
+.dept-year-tab-main.dept-active-main {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: #667eea;
+  color: white;
+}
+
+.dept-tab-indicator-main {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+}
+
+/* Semester Tabs */
+.dept-semester-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.dept-semester-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.dept-semester-tab:hover {
+  background: #e2e8f0;
+  color: #667eea;
+}
+
+.dept-semester-tab.dept-active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* View Toggle Buttons */
+.dept-view-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #e2e8f0;
+  background: white;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: #667eea;
+  color: white;
+}
+
+.toggle-btn:hover:not(.active) {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+/* Statistics Cards */
+.dept-stats-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dept-stat-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #eef2ff;
+}
+
+.dept-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dept-stat-icon {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.grand-total-card .dept-stat-icon {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+.dept-stat-info h3 {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin: 0 0 0.25rem 0;
+  font-weight: 500;
+}
+
+.dept-stat-info p {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.dept-stat-sub {
+  font-size: 0.7rem !important;
+  color: #94a3b8 !important;
+  margin-top: 0.25rem !important;
+  font-weight: 400 !important;
+}
+
+.grand-total-text {
+  color: #f59e0b !important;
+}
+
+/* Table Styles */
+.dept-table-wrapper {
+  background: white;
+  border-radius: 20px;
+  padding: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dept-table-header {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eef2ff;
+}
+
+.dept-table-header h3 {
+  font-size: 1rem;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.table-note {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+.dept-reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dept-reports-table thead th {
+  text-align: left;
+  padding: 1rem 0.75rem;
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.dept-reports-table tbody td {
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid #eef2ff;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.dept-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+}
+
+.dept-icon {
+  color: #667eea;
+  font-size: 0.9rem;
+}
+
+.strength-cell {
+  font-weight: 600;
+  text-align: center;
+}
+
+.first-year {
+  color: #3b82f6;
+  background: #eff6ff;
+}
+
+.second-year {
+  color: #10b981;
+  background: #ecfdf5;
+}
+
+.third-year {
+  color: #f59e0b;
+  background: #fffbeb;
+}
+
+.total-cell {
+  color: #8b5cf6;
+  background: #f5f3ff;
+  font-weight: 700;
+}
+
+.dept-total-row {
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.dept-total-row td {
+  padding: 1rem 0.75rem;
+  border-top: 2px solid #e2e8f0;
+}
+
+/* Download Button */
+.dept-download-section {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.dept-download-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.dept-download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .dept-stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .dept-year-tabs-main,
+  .dept-semester-tabs,
+  .dept-view-toggle {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .dept-year-tab-main,
+  .dept-semester-tab,
+  .toggle-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .dept-stats-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .dept-reports-table {
+    font-size: 0.8rem;
+  }
+  
+  .dept-reports-table th,
+  .dept-reports-table td {
+    padding: 0.5rem;
+  }
+}

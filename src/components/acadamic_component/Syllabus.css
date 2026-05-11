@@ -1,169 +1,339 @@
+/* Syllabus.css - Add these styles */
+
 .syllabus-section {
-  padding: 30px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background: transparent;
+  min-height: 100vh;
 }
 
-.syllabus-section h2 {
-  color: #1f4e6d;
-  margin-bottom: 20px;
+.syllabus-header-main {
+  text-align: center;
+  margin-bottom: 2.5rem;
 }
 
-/* CARD */
+.syllabus-header-main h2 {
+  font-size: 2rem;
+  color: #1a3c5e;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.syllabus-header-main p {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+.syllabus-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .syllabus-card {
-  background: #fff;
-  border-radius: 12px;
-  margin-bottom: 15px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   overflow: hidden;
+  transition: all 0.3s ease;
 }
 
-/* HEADER */
+.syllabus-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
 .syllabus-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  padding: 1.25rem 1.5rem;
   cursor: pointer;
+  background: white;
+  transition: background 0.2s ease;
+}
+
+.syllabus-header:hover {
+  background: #f8f9fa;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.book-icon {
+  color: #0d6efd;
+  font-size: 1.3rem;
 }
 
 .syllabus-header h4 {
   margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
 }
 
-.syllabus-header p {
-  margin: 0;
-  font-size: 12px;
-  color: #777;
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
-/* ARROW */
+.icon-download {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #0d6efd;
+  text-decoration: none;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  background: #e7f1ff;
+}
+
+.icon-download:hover {
+  background: #0d6efd;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.icon-download.disabled {
+  background: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}
+
+.download-text {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
 .arrow {
-  font-size: 18px;
-  transition: 0.3s;
+  font-size: 1.3rem;
+  color: #adb5bd;
+  transition: transform 0.3s ease;
+  display: inline-block;
 }
 
 .arrow.open {
   transform: rotate(180deg);
+  color: #0d6efd;
 }
 
-/* CONTENT */
-.syllabus-content {
-  padding: 20px;
-  border-top: 1px solid #eee;
+/* Dropdown Content */
+.syllabus-dropdown-content {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  border-top: 1px solid #e9ecef;
+  background: #fefefe;
+  animation: slideDown 0.3s ease-out;
 }
 
-/* SEMESTER */
-.semester-block {
-  margin-bottom: 15px;
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.semester-block h5 {
-  margin-bottom: 8px;
+.syllabus-description {
+  margin: 1.25rem 0 1rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid #0d6efd;
 }
 
-/* SUBJECT PILLS */
-.subjects {
+.syllabus-description p {
+  margin: 0;
+  color: #495057;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.syllabus-subjects {
+  margin-bottom: 1.25rem;
+}
+
+.syllabus-subjects h5 {
+  margin: 0 0 0.75rem 0;
+  color: #2c3e50;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.subjects-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 0.6rem;
 }
 
-.subject-pill {
-  background: #eef2f5;
-  padding: 6px 10px;
+.subject-tag {
+  background: #e7f1ff;
+  color: #0d6efd;
+  padding: 0.3rem 0.8rem;
   border-radius: 20px;
-  font-size: 12px;
-}
-
-/* DOWNLOAD BUTTON */
-.download-btn {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 10px 15px;
-  background: #eef2f5;
-  border-radius: 8px;
-  text-decoration: none;
-  color: #1f4e6d;
+  font-size: 0.8rem;
   font-weight: 500;
+  transition: all 0.2s ease;
 }
 
-.download-btn:hover {
-  background: #dde3e8;
+.subject-tag:hover {
+  background: #0d6efd;
+  color: white;
+  transform: scale(1.02);
 }
 
-/* RESPONSIVE */
-@media (max-width: 600px) {
-  .subjects {
-    gap: 5px;
-  }
-
-  .subject-pill {
-    font-size: 11px;
-  }
+.syllabus-download-area {
+  background: linear-gradient(135deg, #e8f0fe 0%, #d4e4fc 100%);
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
-/* HEADER ACTIONS (arrow + download) */
-.header-actions {
+
+.download-info {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.75rem;
 }
 
-/* DOWNLOAD ICON BUTTON */
-.icon-download {
-  width: 34px;
-  height: 34px;
-  background: #f97316;
-  color: #fff;
-  border-radius: 50%;
+.pdf-icon {
+  color: #dc3545;
+  font-size: 2rem;
+}
+
+.download-text-content {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 13px;
-  transition: 0.3s;
+  flex-direction: column;
 }
 
-/* HOVER EFFECT */
-.icon-download:hover {
-  background: #ea580c;
-  transform: scale(1.1);
+.download-text-content strong {
+  color: #1a3c5e;
+  font-size: 0.9rem;
 }
 
-
-
-
-
-/* SEMESTER GRID */
-.semester-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
+.download-text-content span {
+  font-size: 0.7rem;
+  color: #6c757d;
 }
 
-/* SEM CARD */
-.semester-card {
-  background: #eef2f5;
-  padding: 12px;
+.download-button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
   border-radius: 8px;
-  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
   text-decoration: none;
-  color: #1f4e6d;
-  font-size: 14px;
-  transition: 0.3s;
+  transition: all 0.2s ease;
 }
 
-.semester-card:hover {
-  background: #dde3e8;
+.download-button:hover {
+  background: #0b5ed7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
 }
 
-/* RESPONSIVE */
+.download-button.disabled {
+  background: #adb5bd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.download-button.disabled:hover {
+  background: #adb5bd;
+  transform: none;
+  box-shadow: none;
+}
+
+.syllabus-footer-note {
+  padding-top: 0.75rem;
+  margin-top: 0.5rem;
+  border-top: 1px dashed #dee2e6;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+.link-icon {
+  font-size: 0.7rem;
+  opacity: 0.7;
+}
+
+.syllabus-footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  border-top: 1px solid #dee2e6;
+}
+
+.syllabus-footer p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+/* Responsive */
 @media (max-width: 768px) {
-  .semester-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .syllabus-section {
+    padding: 1rem;
+  }
+
+  .syllabus-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .syllabus-download-area {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .download-info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .subjects-grid {
+    justify-content: center;
+  }
+
+  .syllabus-dropdown-content {
+    padding: 0 1rem 1rem 1rem;
   }
 }
 
 @media (max-width: 480px) {
-  .semester-grid {
-    grid-template-columns: 1fr;
+  .syllabus-header h4 {
+    font-size: 0.9rem;
+  }
+
+  .subject-tag {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
   }
 }
