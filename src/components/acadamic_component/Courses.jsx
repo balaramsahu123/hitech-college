@@ -35,7 +35,7 @@ const Courses = () => {
 
     {
       id: 'ece',
-      name: 'Electronics & Communication Engg.',
+      name: 'Electrical Engineering',
       icon: <FaMicrochip />
     },
 
@@ -53,16 +53,9 @@ const Courses = () => {
 
     {
       id: 'cse-ds',
-      name: 'CSE (Data Science)',
+      name: 'Civil Engineering',
       icon: <FaDatabase />
     },
-
-    {
-      id: 'cse-cyber',
-      name: 'CSE (Cyber Security)',
-      icon: <FaShieldAlt />
-    },
-
     // {
     //   id: 'diploma-cse',
     //   name: 'Diploma in CSE',
