@@ -111,7 +111,7 @@ const Placement = () => {
             {/* TEAM */}
             {/* TEAM TABLE */}
             <section className="placement-team">
-                <h2 className="placement-heading">Placement Section</h2>
+                <h2 className="placement-heading">Meet Our Team</h2>
 
                 <div className="placement-table-container">
                     <table className="placement-table">
