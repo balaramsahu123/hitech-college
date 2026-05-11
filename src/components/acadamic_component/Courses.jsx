@@ -27,10 +27,11 @@ const Courses = () => {
 
   // ACTIVE COURSES
   const branches = [
+   
     {
-      id: 'cse',
-      name: 'Computer Science & Engineering',
-      icon: <FaLaptopCode />
+      id: 'cse-ds',
+      name: 'Civil Engineering',
+      icon: <FaDatabase />
     },
 
     {
@@ -50,12 +51,13 @@ const Courses = () => {
       name: 'Ae & I',
       icon: <FaBrain />
     },
-
-    {
-      id: 'cse-ds',
-      name: 'Civil Engineering',
-      icon: <FaDatabase />
+     {
+      id: 'cse',
+      name: 'Computer Science  Engineering',
+      icon: <FaLaptopCode />
     },
+
+  
     // {
     //   id: 'diploma-cse',
     //   name: 'Diploma in CSE',
@@ -65,7 +67,7 @@ const Courses = () => {
 
   const courseData = {
     cse: {
-      name: "Computer Science & Engineering",
+      name: "Computer Science  Engineering",
       duration: "4 Years (8 Semesters)",
       eligibility:
         "10+2 with Physics, Mathematics & Chemistry/Computer Science with minimum 50% marks",
@@ -117,7 +119,7 @@ const Courses = () => {
     },
 
     ece: {
-      name: "Electronics & Communication Engineering",
+      name: "Electrical Engineering",
 
       duration: "4 Years (8 Semesters)",
 
@@ -211,7 +213,7 @@ const Courses = () => {
     },
 
     'cse-ai': {
-      name: "CSE (Artificial Intelligence & Machine Learning)",
+      name: " Ae & I",
 
       duration: "4 Years (8 Semesters)",
 
@@ -256,44 +258,50 @@ const Courses = () => {
     },
 
     'cse-ds': {
-      name: "CSE (Data Science)",
+      name: "Civil Engineering",
 
       duration: "4 Years (8 Semesters)",
 
       eligibility:
-        "10+2 with Physics, Mathematics & Computer Science with minimum 50% marks",
+    "10+2 with Physics, Chemistry & Mathematics with minimum 50% marks",
 
       objective:
-        "To prepare students in data analysis and big data technologies.",
+    "To prepare students with strong technical knowledge in planning, designing, constructing, and maintaining infrastructure projects such as buildings, roads, bridges, dams, and transportation systems.",
 
       keySubjects: [
-        "Data Analytics",
-        "Python",
-        "Machine Learning",
-        "Big Data",
-        "Statistics"
+        "Structural Engineering",
+    "Surveying",
+    "Geotechnical Engineering",
+    "Transportation Engineering",
+    "Environmental Engineering"
       ],
 
       career: [
-        "Data Scientist",
-        "Data Analyst",
-        "Business Analyst"
+        "Civil Engineer",
+    "Site Engineer",
+    "Structural Engineer",
+    "Construction Manager",
+    "Project Engineer"
       ],
 
       strength: [
-        "Data Labs",
-        "Industry projects",
-        "Hands-on learning"
+       "Modern Survey Labs",
+    "Industrial Site Visits",
+    "Practical Field Training",
+    "Experienced Faculty",
+    "Project-Based Learning"
       ],
 
       topRecruiters: [
-        "Accenture",
-        "Amazon",
-        "IBM"
+       "L&T",
+    "Tata Projects",
+    "Shapoorji Pallonji",
+    "DLF",
+    "Gammon India"
       ],
 
-      averagePackage: "5 - 8 LPA",
-      highestPackage: "22 LPA"
+      averagePackage: "4 - 7 LPA",
+  highestPackage: "18 LPA"
     },
 
     'cse-cyber': {
