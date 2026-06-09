@@ -1,6 +1,6 @@
 import "./ScStDevlopmentComm.css";
 
-const ScStDevlopmentComm = () => {
+const WomanHarassmentCommittee = () => {
   const members = [
     {
       id: 1,
@@ -37,7 +37,7 @@ const ScStDevlopmentComm = () => {
 
   return (
     <div className="committee-table-container">
-      <h2 className="table-title">Special Committee for Scheduled Castes and Scheduled Tribes Development</h2>
+      <h2 className="table-title">Woman Harassment Committee</h2>
 
       <div className="table-wrapper">
         <table className="committee-table">
@@ -66,4 +66,4 @@ const ScStDevlopmentComm = () => {
   );
 };
 
-export default ScStDevlopmentComm;  
+export default WomanHarassmentCommittee;  

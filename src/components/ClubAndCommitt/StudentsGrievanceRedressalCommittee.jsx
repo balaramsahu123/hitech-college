@@ -31,7 +31,7 @@ const ScStDevlopmentComm = () => {
 
   return (
     <div className="committee-table-container">
-      <h2 className="table-title">Special Committee for Scheduled Castes and Scheduled Tribes Development</h2>
+      <h2 className="table-title">Students Grievance Redressal Committee</h2>
 
       <div className="table-wrapper">
         <table className="committee-table">

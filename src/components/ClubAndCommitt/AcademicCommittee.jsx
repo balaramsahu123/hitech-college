@@ -1,6 +1,6 @@
-import "./AntiraggingCommitt.css";
+import "./AcademicCommittee.css";
 
-const AntiraggingCommitt = () => {
+const AcademicCommittee = () => {
   const members = [
     {
       id: 1,
@@ -42,7 +42,7 @@ const AntiraggingCommitt = () => {
 
   return (
     <div className="committee-table-container">
-      <h2 className="table-title">Anti-Ragging Committee</h2>
+      <h2 className="table-title">Academic Committee</h2>
 
       <div className="table-wrapper">
         <table className="committee-table">
@@ -71,4 +71,4 @@ const AntiraggingCommitt = () => {
   );
 };
 
-export default AntiraggingCommitt;  
+export default AcademicCommittee;  
