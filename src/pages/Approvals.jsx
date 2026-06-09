@@ -44,20 +44,20 @@ const approvalsData = [
       "2025-2026": "/Approvals_pdf/sctevt-2025-26.pdf"
     }
   },
-  {
-    title: "BPUT",
-    description: "Biju Patnaik University of Technology",
-    details: "Rourkela, Odisha | Type of Institution: Private | Affiliated for B.Tech & M.Tech Programs",
-    status: "Affiliated",
-    logo: "/image/bput.png",
-    year: "2002",
-    pdfLinks: {
-      "2022-2023": "/Approvals_pdf/bput-2022-23.pdf",
-      "2023-2024": "/Approvals_pdf/bput-2023-24.pdf",
-      "2024-2025": "/Approvals_pdf/bput-2024-25.pdf",
-      "2025-2026": "/Approvals_pdf/bput-2025-26.pdf"
-    }
-  },
+  // {
+  //   title: "BPUT",
+  //   description: "Biju Patnaik University of Technology",
+  //   details: "Rourkela, Odisha | Type of Institution: Private | Affiliated for B.Tech & M.Tech Programs",
+  //   status: "Affiliated",
+  //   logo: "/image/bput.png",
+  //   year: "2002",
+  //   pdfLinks: {
+  //     "2022-2023": "/Approvals_pdf/bput-2022-23.pdf",
+  //     "2023-2024": "/Approvals_pdf/bput-2023-24.pdf",
+  //     "2024-2025": "/Approvals_pdf/bput-2024-25.pdf",
+  //     "2025-2026": "/Approvals_pdf/bput-2025-26.pdf"
+  //   }
+  // },
   {
     title: "Government of Odisha",
     description: "Department of Higher Education",

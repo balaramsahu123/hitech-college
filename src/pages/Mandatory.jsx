@@ -59,16 +59,16 @@ const Mandatory = () => {
   // Academic Programs Data
   const academicPrograms = [
     { branch: "Computer Science & Engineering", duration: "4 Years", intake: "120", level: "UG" },
-    { branch: "Electronics & Communication Engg.", duration: "4 Years", intake: "90", level: "UG" },
+    // { branch: "Electronics & Communication Engg.", duration: "4 Years", intake: "90", level: "UG" },
     { branch: "Mechanical Engineering", duration: "4 Years", intake: "90", level: "UG" },
     { branch: "Civil Engineering", duration: "4 Years", intake: "60", level: "UG" },
     { branch: "Electrical Engineering", duration: "4 Years", intake: "60", level: "UG" },
-    { branch: "Computer Application (BCA)", duration: "3 Years", intake: "60", level: "UG" },
-    { branch: "Business Administration (BBA)", duration: "3 Years", intake: "60", level: "UG" },
-    { branch: "M.Tech (AI & ML)", duration: "2 Years", intake: "30", level: "PG" },
-    { branch: "M.Tech (VLSI Design)", duration: "2 Years", intake: "30", level: "PG" },
-    { branch: "MBA (Technology Management)", duration: "2 Years", intake: "60", level: "PG" },
-    { branch: "MCA", duration: "2 Years", intake: "60", level: "PG" },
+    // { branch: "Computer Application (BCA)", duration: "3 Years", intake: "60", level: "UG" },
+    // { branch: "Business Administration (BBA)", duration: "3 Years", intake: "60", level: "UG" },
+    // { branch: "M.Tech (AI & ML)", duration: "2 Years", intake: "30", level: "PG" },
+    // { branch: "M.Tech (VLSI Design)", duration: "2 Years", intake: "30", level: "PG" },
+    // { branch: "MBA (Technology Management)", duration: "2 Years", intake: "60", level: "PG" },
+    // { branch: "MCA", duration: "2 Years", intake: "60", level: "PG" },
     { branch: "Diploma in Engineering", duration: "3 Years", intake: "120", level: "Diploma" }
   ];
 
@@ -178,10 +178,8 @@ const Mandatory = () => {
               <tbody>
                 <tr><td>B.Tech</td><td>₹1,45,000</td><td>Up to 50% Merit Scholarship</td></tr>
                 <tr><td>M.Tech</td><td>₹1,20,000</td><td>Up to 40% Merit Scholarship</td></tr>
-                <tr><td>MBA</td><td>₹1,35,000</td><td>Up to 50% Merit Scholarship</td></tr>
                 <tr><td>BCA/BBA</td><td>₹75,000</td><td>Up to 30% Merit Scholarship</td></tr>
                 <tr><td>Diploma</td><td>₹65,000</td><td>Up to 25% Merit Scholarship</td></tr>
-                <tr><td>PhD</td><td>₹1,00,000</td><td>Research Fellowship Available</td></tr>
               </tbody>
             </table>
           </div>
@@ -264,7 +262,7 @@ const Mandatory = () => {
               <h4><FaUniversity /> Administrative Office</h4>
               <p>Hi-Tech Nagar<br />Umeri, Jeypore<br />Koraput - 764001</p>
               <p className="contact-phone"><FaPhoneAlt /> Ph: 06854-212080, 232112, 232125</p>
-              <p className="contact-mobile"><FaMobileAlt /> Mob: 9238420445, 9861039572</p>
+              <p className="contact-mobile"><FaMobileAlt /> Mob: 9238420445</p>
             </div>
           </div>
           <div className="contact-info-block full-width">

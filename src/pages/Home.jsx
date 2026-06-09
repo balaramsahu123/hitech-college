@@ -164,15 +164,15 @@ const Home = () => {
             <div className="stat-item"><Counter target={90} suffix="%" /><p>Placement Rate</p></div>
             <div className="stat-item"><Counter target={35} suffix=" LPA" /><p>Highest Package</p></div>
           </div>
-          <div className="placement-companies">
+          {/* <div className="placement-companies">
             <h3>Our Recruiters</h3>
             <div className="company-logos">
               <img src="/logos/tcs.png" alt="TCS" /><img src="/logos/infosys.png" alt="Infosys" />
               <img src="/logos/wipro.png" alt="Wipro" /><img src="/logos/microsoft.png" alt="Microsoft" />
               <img src="/logos/amazon.png" alt="Amazon" /><img src="/logos/techmahindra.png" alt="Tech Mahindra" />
             </div>
-          </div>
-          <Link to="/placement"><button className="placement-btn">View Full Placement Details →</button></Link>
+          </div> */}
+          {/* <Link to="/placement"><button className="placement-btn">View Full Placement Details →</button></Link> */}
         </div>
       </section>
 

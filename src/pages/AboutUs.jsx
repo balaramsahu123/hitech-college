@@ -197,12 +197,12 @@ const About = () => {
             </div>
           </div>
 
-          <div className="milestone-item">
+          {/* <div className="milestone-item">
             <div className="year-box">2005</div>
             <div className="milestone-content">
               <p>Introduced Management programs; expanded to 10 departments</p>
             </div>
-          </div>
+          </div> */}
 
           <div className="milestone-item">
             <div className="year-box">2010</div>
@@ -211,12 +211,12 @@ const About = () => {
             </div>
           </div>
 
-          <div className="milestone-item">
+          {/* <div className="milestone-item">
             <div className="year-box">2015</div>
             <div className="milestone-content">
               <p>Received NAAC accreditation with 'A' grade</p>
             </div>
-          </div>
+          </div> */}
 
           <div className="milestone-item">
             <div className="year-box">2020</div>

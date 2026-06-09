@@ -3,35 +3,35 @@ import { FaFileAlt, FaBell, FaDownload } from "react-icons/fa";
 
 const NotificationsTab = () => {
   const results = [
-    {
-      title: "B.Tech Semester 6 Results — April 2026",
-      date: "Apr 8, 2026",
-      status: "Available",
-      link: "/results/btech-sem6.pdf"
-    },
-    {
-      title: "MBA Semester 2 Results — March 2026",
-      date: "Mar 25, 2026",
-      status: "Available",
-      link: "/results/mba-sem2.pdf"
-    },
-    {
-      title: "MCA Semester 4 Results — March 2026",
-      date: "Mar 20, 2026",
-      status: "Available",
-      link: "/results/mca-sem4.pdf"
-    },
-    {
-      title: "B.Tech Semester 5 Results — January 2026",
-      date: "Jan 15, 2026",
-      status: "Available",
-      link: "/results/btech-sem5.pdf"
-    },
+    // {
+    //   title: "B.Tech Semester 6 Results — April 2026",
+    //   date: "Apr 8, 2026",
+    //   status: "Available",
+    //   link: "/results/btech-sem6.pdf"
+    // },
+    // {
+    //   title: "MBA Semester 2 Results — March 2026",
+    //   date: "Mar 25, 2026",
+    //   status: "Available",
+    //   link: "/results/mba-sem2.pdf"
+    // },
+    // {
+    //   title: "MCA Semester 4 Results — March 2026",
+    //   date: "Mar 20, 2026",
+    //   status: "Available",
+    //   link: "/results/mca-sem4.pdf"
+    // },
+    // {
+    //   title: "B.Tech Semester 5 Results — January 2026",
+    //   date: "Jan 15, 2026",
+    //   status: "Available",
+    //   link: "/results/btech-sem5.pdf"
+    // },
     {
       title: "Diploma Semester 4 Results — December 2025",
       date: "Dec 20, 2025",
       status: "Available",
-      link: "/results/diploma-sem4.pdf"
+      link: "https://sctevtexams.in"
     }
   ];
 
